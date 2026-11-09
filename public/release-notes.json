@@ -1,6 +1,111 @@
 {
-  "generatedAt": "2026-11-02T17:49:10.328Z",
+  "generatedAt": "2026-11-09T11:22:55.425Z",
   "entries": [
+    {
+      "version": "2.1.25",
+      "date": "2026-11-09",
+      "at": "2026-11-09T18:20:00+07:00",
+      "title": "Multi-tab leader election & visited-tab containment sync",
+      "bullets": [
+        "Sync shared hub-ui and hub-identity multi-tab leader election and HubVisitedTabPanel content-visibility containment"
+      ],
+      "kind": "improve",
+      "userTitle": "Multi-tab leader election & visited-tab containment sync",
+      "userSummary": "",
+      "userHighlights": [
+        "Sync shared hub-ui and hub-identity multi-tab leader election and Hub Visited Tab Panel content-v…"
+      ]
+    },
+    {
+      "version": "2.1.24",
+      "date": "2026-11-09",
+      "at": "2026-11-09T02:17:00+07:00",
+      "title": "Perf: standardize Vite Chokidar runtime & sibling tool exclusions",
+      "bullets": [
+        "Standardize Vite watch.ignored predicate and 30m idle/HMR guard via hubAppVersionPlugin."
+      ],
+      "kind": "improve",
+      "userTitle": "Standardize Vite Chokidar runtime & sibling tool exclusions",
+      "userSummary": "",
+      "userHighlights": [
+        "Standardize Vite watch.ignored predicate and 30m idle HMR guard via hub App Version Plugin."
+      ]
+    },
+    {
+      "version": "2.1.23",
+      "date": "2026-11-04",
+      "at": "2026-11-04T01:28:00+07:00",
+      "title": "Search SSOT: accent-insensitive search for LdpDirectoryScreen",
+      "bullets": [
+        "Use searchTextIncludes from @tool-workspace/hub-ui in LdpDirectoryScreen."
+      ],
+      "kind": "improve",
+      "userTitle": "Search shared UI: accent-insensitive search for Ldp Directory Screen",
+      "userSummary": "",
+      "userHighlights": [
+        "Use search Text Includes from @tool-workspace hub-ui in Ldp Directory Screen."
+      ]
+    },
+    {
+      "version": "2.1.22",
+      "date": "2026-11-03",
+      "at": "2026-11-03T17:01:00+07:00",
+      "title": "Canonicalize site.config.json origin to *.infi28.com and sync Stealth v9.2.144 release",
+      "bullets": [
+        "Updated all P0008 site.config.json origin URLs to canonical *.infi28.com and synced stealth v9.2.144 release metadata."
+      ],
+      "kind": "improve",
+      "userTitle": "Canonicalize site.config.json origin to *.infi28.com and sync Stealth…",
+      "userSummary": "",
+      "userHighlights": [
+        "Updated all P0008 site.config.json origin URLs to canonical *.infi28.com and synced stealth v9.2.…"
+      ]
+    },
+    {
+      "version": "2.1.21",
+      "date": "2026-11-03",
+      "at": "2026-11-03T05:39:00+07:00",
+      "title": "Link @tool-workspace/hub-identity via workspace:* canonical junction",
+      "bullets": [
+        "Switched @tool-workspace/hub-identity from file: copy to workspace:@dev/hub-identity@* canonical symlink/junction."
+      ],
+      "kind": "improve",
+      "userTitle": "Link @tool-workspace hub-identity via workspace:* canonical junction",
+      "userSummary": "",
+      "userHighlights": [
+        "Switched @tool-workspace hub-identity from file: copy to workspace:@dev hub-identity@* canonical…"
+      ]
+    },
+    {
+      "version": "2.1.20",
+      "date": "2026-11-03",
+      "at": "2026-11-03T04:42:00+07:00",
+      "title": "Link @tool-workspace/hub-ui via workspace:* canonical junction",
+      "bullets": [
+        "Switched @tool-workspace/hub-ui from physical .pnpm file: copy to workspace:* canonical symlink/junction (15/15 Hub-UI SSOT)."
+      ],
+      "kind": "improve",
+      "userTitle": "Link @tool-workspace hub-ui via workspace:* canonical junction",
+      "userSummary": "",
+      "userHighlights": [
+        "Switched @tool-workspace hub-ui from physical .pnpm file: copy to workspace:* canonical symlink j…"
+      ]
+    },
+    {
+      "version": "2.1.19",
+      "date": "2026-11-03",
+      "at": "2026-11-03T04:21:00+07:00",
+      "title": "Standardize Section directory cell typography & sync Vietnamese Inter SSOT",
+      "bullets": [
+        "Removed font-mono override on section-directory-cells.tsx blocks column and synced self-hosted Inter vietnamese + latin-ext woff2 assets."
+      ],
+      "kind": "improve",
+      "userTitle": "Standardize Section directory cell typography & sync Vietnamese Inter…",
+      "userSummary": "",
+      "userHighlights": [
+        "Removed font-mono override on blocks column and synced self-hosted Inter vietnamese + latin-ext w…"
+      ]
+    },
     {
       "version": "2.1.18",
       "date": "2026-11-02",
@@ -74,111 +179,6 @@
       "userSummary": "",
       "userHighlights": [
         "Sync Hub-UI mobile Filter Bar 2-row search + Display icon row, hidden tab header meta, and distin…"
-      ]
-    },
-    {
-      "version": "2.1.13",
-      "date": "2026-10-29",
-      "at": "2026-10-29T17:18:00+07:00",
-      "title": "Mobile Filter & Display popover viewport clamping",
-      "bullets": [
-        "Adopt @infi/hub-ui mobile popover clamping and flip-above positioning for 320x568 devices"
-      ],
-      "kind": "improve",
-      "userTitle": "Mobile Filter & Display popover viewport clamping",
-      "userSummary": "",
-      "userHighlights": [
-        "Adopt @infi hub-ui mobile popover clamping and flip-above positioning for 320x568 devices"
-      ]
-    },
-    {
-      "version": "2.1.12",
-      "date": "2026-10-29",
-      "at": "2026-10-29T01:46:00+07:00",
-      "title": "AppErrorBoundary HMR & popstate auto-recovery",
-      "bullets": [
-        "Added vite:afterUpdate, popstate, 800ms DEV auto-retry, Retry button, and recordHubCaughtBoundaryError telemetry to AppErrorBoundary."
-      ],
-      "kind": "improve",
-      "userTitle": "App Error Boundary HMR & popstate auto-recovery",
-      "userSummary": "",
-      "userHighlights": [
-        "Added vite:after Update, popstate, 800ms DEV auto-retry, Retry button, and record Hub Caught Boun…"
-      ]
-    },
-    {
-      "version": "2.1.11",
-      "date": "2026-10-29",
-      "at": "2026-10-29T01:02:00+07:00",
-      "title": "Capture real 2x WebP screenshots and deploy P0003-SITE & P0009-SITE to Lenovo",
-      "bullets": [
-        "Added capture.mjs and full VI/EN content for stealth (P0003-SITE) and livestream (P0009-SITE), provisioned Cloudflare Tunnel & Nginx, and deployed all sites."
-      ],
-      "kind": "improve",
-      "userTitle": "Capture real 2x Web P screenshots and deploy P0003-SITE & P0009-SITE…",
-      "userSummary": "",
-      "userHighlights": [
-        "Added and full VI EN content for stealth and livestream , provisioned Cloudflare Tunnel & Nginx,…"
-      ]
-    },
-    {
-      "version": "2.1.10",
-      "date": "2026-10-29",
-      "at": "2026-10-29T00:24:00+07:00",
-      "title": "Add stealth (P0003-SITE) and livestream (P0009-SITE) landing sites",
-      "bullets": [
-        "Scaffolded and configured sites/stealth (stealth.infi.io.vn) and sites/livestream (livestream.infi.io.vn) on P0008 Landing Platform with GitHub Release installer + SHA-256 sync."
-      ],
-      "kind": "improve",
-      "userTitle": "Add stealth and livestream landing sites",
-      "userSummary": "",
-      "userHighlights": [
-        "Scaffolded and configured sites stealth and sites livestream on P0008 Landing Platform with Git H…"
-      ]
-    },
-    {
-      "version": "2.1.9",
-      "date": "2026-10-29",
-      "at": "2026-10-29T00:15:00+07:00",
-      "title": "Sync manifest release asset & SHA-256 into P0008 landing sites",
-      "bullets": [
-        "Updated engine/site.mjs and sections/download-hero/section.html to read release.latestPublished.asset (downloadUrl, size, sha256, feedUrl) from tool.manifest.json and render SHA-256 verification badge on download pages."
-      ],
-      "kind": "improve",
-      "userTitle": "Sync manifest release asset & SHA-256 into P0008 landing sites",
-      "userSummary": "",
-      "userHighlights": [
-        "Updated and sections download-hero section.html to read release.latest Published.asset from tool.…"
-      ]
-    },
-    {
-      "version": "2.1.8",
-      "date": "2026-10-28",
-      "at": "2026-10-28T21:09:00+07:00",
-      "title": "Standardize LdpSidebar onto HubSidebarNavList SSOT",
-      "bullets": [
-        "Migrated LdpSidebar from manual NAV_ITEMS.map to shared HubSidebarNavList + NAV_STRUCTURE"
-      ],
-      "kind": "improve",
-      "userTitle": "Standardize Ldp Sidebar onto Hub Sidebar Nav List shared UI",
-      "userSummary": "",
-      "userHighlights": [
-        "Migrated Ldp Sidebar from manual NAV ITEMS.map to shared Hub Sidebar Nav List + NAV STRUCTURE"
-      ]
-    },
-    {
-      "version": "2.1.7",
-      "date": "2026-10-27",
-      "at": "2026-10-27T19:53:00+07:00",
-      "title": "Upgrade P0006 Video Lab landing page (Studio Loop FX, Reup, Smart Cut, Mixer, Encode, v6.1.84)",
-      "bullets": [
-        "Upgrade sites/videolab to cover all 6 workspaces (Studio with 20-minute Loop FX & Ping-Pong motion, Reup AI downloader/transforms, Smart Cut 1-to-N, Mixer, Encode, System) with 19 steps, 7 chapters, 9 features, 6 FAQs, and real 3840x2160 WebP screenshots."
-      ],
-      "kind": "improve",
-      "userTitle": "Upgrade P0006 Video Lab landing page",
-      "userSummary": "",
-      "userHighlights": [
-        "Upgrade sites videolab to cover all 6 workspaces with 19 steps, 7 chapters, 9 features, 6 FAQs, a…"
       ]
     }
   ]

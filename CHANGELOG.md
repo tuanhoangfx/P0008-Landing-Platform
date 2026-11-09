@@ -1,5 +1,53 @@
 # Changelog
 
+## 2026-11-09 - Multi-tab leader election & visited-tab containment sync
+
+- Version: `2.1.25`
+- Timestamp: 2026-11-09 18:20 (UTC+7)
+- Type: Patch
+- Status: Verified
+
+### Changes
+
+- Sync shared hub-ui and hub-identity multi-tab leader election and HubVisitedTabPanel content-visibility containment
+
+### Verification
+
+- verify-multi-tab-leader-ssot PASS
+
+---
+## 2026-11-09 - Perf: standardize Vite Chokidar runtime & sibling tool exclusions
+
+- Version: `2.1.24`
+- Timestamp: 2026-11-09 02:17 (UTC+7)
+- Type: Patch
+- Status: Verified
+
+### Changes
+
+- Standardize Vite watch.ignored predicate and 30m idle/HMR guard via hubAppVersionPlugin.
+
+### Verification
+
+- node Tool/scripts/verify-vite-daemon-fleet-ssot.mjs
+
+---
+## 2026-11-04 - Search SSOT: accent-insensitive search for LdpDirectoryScreen
+
+- Version: `2.1.23`
+- Timestamp: 2026-11-04 01:28 (UTC+7)
+- Type: Patch
+- Status: Verified
+
+### Changes
+
+- Use searchTextIncludes from @tool-workspace/hub-ui in LdpDirectoryScreen.
+
+### Verification
+
+- unit-tests
+
+---
 ## 2026-11-03 - Canonicalize site.config.json origin to *.infi28.com and sync Stealth v9.2.144 release
 
 - Version: `2.1.22`
