@@ -1,0 +1,337 @@
+{
+  "heroShot": "profiles-overview",
+  "highlights": [
+    "profiles-overview",
+    "profile-modal",
+    "workflow-editor",
+    "workflow-store",
+    "system-extensions",
+    "system-backup"
+  ],
+  "pipeline": [
+    {
+      "chapter": "install",
+      "color": "#a78bfa"
+    },
+    {
+      "chapter": "workflows",
+      "color": "#38bdf8"
+    },
+    {
+      "chapter": "system",
+      "color": "#34d399"
+    }
+  ],
+  "vi": {
+    "meta": {
+      "title": "Stealth Browser Console — Quản lý đa hồ sơ chống phát hiện CloakBrowser, Proxy & Workflow tự động hóa trên Windows",
+      "description": "Stealth Browser Console giúp khởi tạo và vận hành hàng trăm hồ sơ trình duyệt chống phát hiện CloakBrowser độc lập với Proxy riêng, đồng bộ Cookie/2FA qua E0002 Browser Operator và tự động hóa Workflow đa luồng.",
+      "ogTitle": "Stealth Browser Console — Trình duyệt chống phát hiện & Tự động hóa đa hồ sơ trên Windows",
+      "ogDescription": "Cô lập vân tay phần cứng CloakBrowser, Proxy HTTP/SOCKS5 từng hồ sơ, đồng bộ Cookie/2FA và chạy Workflow CDP nền."
+    },
+    "hero": {
+      "pill": "Windows · CloakBrowser Anti-Detect · Workflow · CDP Bridge",
+      "title": "Một bảng điều khiển cho",
+      "titleEm": "hàng trăm hồ sơ trình duyệt độc lập",
+      "lead": "Khởi tạo các phiên CloakBrowser tách biệt hoàn toàn về vân tay phần cứng, gắn Proxy riêng từng hồ sơ, đồng bộ Cookie/2FA tức thì với E0002 Browser Operator và chạy kịch bản Workflow tự động hóa đa luồng.",
+      "primary": "Tải Stealth Browser Console (.exe)",
+      "secondary": "Xem hướng dẫn",
+      "stepsSuffix": "bước"
+    },
+    "stats": [
+      {
+        "count": 100,
+        "suffix": "%",
+        "label": "cô lập vân tay & thư mục hồ sơ"
+      },
+      {
+        "text": "HTTP / SOCKS5",
+        "label": "Proxy & kiểm tra IP từng hồ sơ"
+      },
+      {
+        "text": "E0001 + E0002",
+        "label": "Watermark & Cookie/2FA Bridge"
+      },
+      {
+        "text": "Headless CDP",
+        "label": "Tự động hóa nền không chiếm chuột"
+      }
+    ],
+    "pipelineHead": {
+      "eyebrow": "Cách hoạt động",
+      "title": "Ba phân hệ chuyên biệt.",
+      "titleEm": "Một luồng vận hành khép kín.",
+      "lead": "Từ khởi tạo hồ sơ CloakBrowser gắn Proxy, chạy kịch bản tự động hóa Workflow đến quản trị tiện ích mở rộng và sao lưu dữ liệu an toàn."
+    },
+    "pipelineNodes": [
+      {
+        "body": "Tạo hồ sơ CloakBrowser trong tab Profiles với vân tay Canvas/WebGL/Audio riêng, gắn Proxy HTTP/SOCKS5 và phân nhóm rõ ràng.",
+        "out": "Mở trình duyệt cô lập →"
+      },
+      {
+        "body": "Soạn kịch bản trong Workflow Editor hoặc lấy mẫu từ Workflow Store để chạy tự động hóa hàng loạt hồ sơ qua cổng CDP.",
+        "out": "Tự động hóa đa luồng →"
+      },
+      {
+        "body": "Đồng bộ Cookie/2FA với Data Box (P0020) qua tiện ích E0002, gắn nhãn hồ sơ bằng E0001 và sao lưu an toàn trong System.",
+        "out": "An toàn tuyệt đối ✓"
+      }
+    ],
+    "featuresHead": {
+      "eyebrow": "Tính năng",
+      "title": "Cô lập phần cứng,",
+      "titleEm": "tự động hóa tốc độ cao.",
+      "lead": "Mọi công cụ quản trị tài khoản đa nền tảng, chống liên kết chéo và điều khiển trình duyệt tự động được hợp nhất trong Stealth Browser Console."
+    },
+    "guideHead": {
+      "eyebrow": "Hướng dẫn nhanh",
+      "title": "Từ cài đặt đến",
+      "titleEm": "dàn hồ sơ tự động hóa.",
+      "lead": "Cuộn xuống để đi qua từng màn hình — ảnh chụp thực tế từ ứng dụng.",
+      "more": "Xem đủ {n} bước hướng dẫn →"
+    },
+    "videoHead": {
+      "eyebrow": "Video hướng dẫn",
+      "title": "Xem một lượt,",
+      "titleEm": "làm chủ ngay.",
+      "lead": "Hướng dẫn trực quan từng phân hệ Profiles, Workflow và System."
+    },
+    "faqHead": {
+      "eyebrow": "Hỏi đáp",
+      "title": "Câu hỏi thường gặp"
+    },
+    "cta": {
+      "title": "Sẵn sàng cài đặt Stealth Browser Console?",
+      "body": "Bộ cài Windows 64-bit tích hợp sẵn nhân CloakBrowser, E0001 Profile Watermark, E0002 Browser Operator và tự động cập nhật 1 chạm trên thanh Header.",
+      "primary": "Tải Stealth Browser Console",
+      "secondary": "Hướng dẫn cài đặt"
+    },
+    "guidePage": {
+      "title": "Hướng dẫn sử dụng Stealth Browser Console (Profiles, Workflow, Extensions) — từng bước, có ảnh thật",
+      "description": "Hướng dẫn Stealth Browser Console từng bước: cài đặt, tạo hồ sơ CloakBrowser gắn Proxy, chạy kịch bản Workflow tự động hóa và quản lý tiện ích E0001/E0002.",
+      "ogTitle": "Hướng dẫn sử dụng Stealth Browser Console",
+      "eyebrow": "Hướng dẫn",
+      "stepsSuffix": "bước",
+      "h1": "Làm chủ Stealth Browser Console",
+      "h1Em": "trong vài phút.",
+      "lead": "Ba chương ngắn theo đúng thứ tự công việc: Hồ sơ CloakBrowser, Tự động hóa Workflow và Quản trị Hệ thống & Tiện ích.",
+      "videoEyebrow": "Video đầy đủ",
+      "videoTitle": "Xem toàn bộ trong vài phút",
+      "videoLead": "",
+      "stepsEyebrow": "Tất cả các bước",
+      "stepsTitle": "Toàn bộ hành trình,",
+      "stepsTitleEm": "một trang."
+    },
+    "downloadPage": {
+      "title": "Tải Stealth Browser Console (CloakBrowser · Proxy · Workflow) cho Windows",
+      "description": "Tải bộ cài Stealth Browser Console mới nhất cho Windows 10/11 64-bit. Đã kèm nhân CloakBrowser, E0001/E0002 và tự động cập nhật 1 chạm.",
+      "h1": "Tải Stealth Browser Console",
+      "latest": "Bản mới nhất",
+      "primary": "Tải bộ cài (.exe)",
+      "all": "Tất cả phiên bản",
+      "note": "Bấm nút để tải. File được tải trực tiếp từ GitHub Releases kèm mã băm SHA-256 và hỗ trợ tự động cập nhật ngay trong ứng dụng.",
+      "install": [
+        {
+          "title": "Chạy file `Stealth-Browser-Console-Setup-….exe`",
+          "body": "Nếu Windows SmartScreen hiện cảnh báo, bấm *More info → Run anyway*."
+        },
+        {
+          "title": "Làm theo trình cài đặt",
+          "body": "Bộ cài tự động thiết lập Engine `:4999`, nhân CloakBrowser cùng biểu tượng trên Desktop và Start Menu."
+        },
+        {
+          "title": "Mở Stealth Browser Console",
+          "body": "Khởi động ứng dụng: thanh bên trái có **Profiles**, **Workflow** và **System** sẵn sàng tạo hồ sơ và chạy tự động hóa."
+        }
+      ],
+      "reqs": [
+        {
+          "label": "Hệ điều hành",
+          "value": "Windows 10 / 11 · 64-bit"
+        },
+        {
+          "label": "Đi kèm",
+          "value": "CloakBrowser · E0001 Watermark · E0002 Operator"
+        },
+        {
+          "label": "Mạng & Tự động hóa",
+          "value": "HTTP / SOCKS5 Proxy · Headless CDP · Workflow Engine"
+        },
+        {
+          "label": "Cập nhật",
+          "value": "1-Click Auto-Update trên thanh Header"
+        }
+      ],
+      "guideLink": "Xem hướng dẫn có ảnh →"
+    },
+    "rail": {
+      "top": "Giới thiệu",
+      "pipeline": "Cách hoạt động",
+      "features": "Tính năng",
+      "guide": "Hướng dẫn",
+      "video": "Video",
+      "faq": "Hỏi đáp",
+      "download": "Tải về",
+      "chapters": "Các chương",
+      "steps": "Tất cả các bước",
+      "chapterSteps": "Các bước",
+      "allChapters": "← Tất cả chương"
+    }
+  },
+  "en": {
+    "meta": {
+      "title": "Stealth Browser Console — Anti-Detect CloakBrowser Profiles, Proxy & Workflow Automation for Windows",
+      "description": "Stealth Browser Console manages hundreds of isolated anti-detect CloakBrowser profiles with per-profile proxies, E0002 Cookie/2FA sync, and multi-threaded CDP workflows on Windows.",
+      "ogTitle": "Stealth Browser Console — Anti-Detect Browser & Workflow Automation on Windows",
+      "ogDescription": "Hardware-isolated CloakBrowser fingerprints, per-profile HTTP/SOCKS5 proxies, Cookie/2FA bridge, and headless CDP workflows."
+    },
+    "hero": {
+      "pill": "Windows · CloakBrowser Anti-Detect · Workflow · CDP Bridge",
+      "title": "One desktop console for",
+      "titleEm": "hundreds of isolated browser profiles",
+      "lead": "Launch hardware-isolated CloakBrowser sessions with dedicated proxies, sync Cookies & 2FA instantly via E0002 Browser Operator, and execute parallel multi-profile automation workflows.",
+      "primary": "Download Stealth Browser Console (.exe)",
+      "secondary": "Read the guide",
+      "stepsSuffix": "steps"
+    },
+    "stats": [
+      {
+        "count": 100,
+        "suffix": "%",
+        "label": "isolated fingerprint & profile storage"
+      },
+      {
+        "text": "HTTP / SOCKS5",
+        "label": "per-profile proxy & live IP check"
+      },
+      {
+        "text": "E0001 + E0002",
+        "label": "Watermark & Cookie/2FA Bridge"
+      },
+      {
+        "text": "Headless CDP",
+        "label": "zero-focus background automation"
+      }
+    ],
+    "pipelineHead": {
+      "eyebrow": "How it works",
+      "title": "Three focused workspaces.",
+      "titleEm": "One seamless flow.",
+      "lead": "From creating proxy-backed CloakBrowser profiles and running multi-profile Workflows to managing extensions and backups."
+    },
+    "pipelineNodes": [
+      {
+        "body": "Create CloakBrowser profiles in the Profiles tab with dedicated Canvas/WebGL/Audio fingerprints, HTTP/SOCKS5 proxies, and group tags.",
+        "out": "Launch isolated sessions →"
+      },
+      {
+        "body": "Build scripts in Workflow Editor or install templates from Workflow Store to automate batches of profiles over CDP.",
+        "out": "Parallel automation →"
+      },
+      {
+        "body": "Sync Cookies/2FA with Data Box (P0020) via E0002, badge windows with E0001 Watermark, and back up profile states in System.",
+        "out": "Protected & portable ✓"
+      }
+    ],
+    "featuresHead": {
+      "eyebrow": "Features",
+      "title": "Hardware isolation,",
+      "titleEm": "high-speed automation.",
+      "lead": "Everything you need for multi-account management, anti-fingerprinting, and headless browser orchestration in one console."
+    },
+    "guideHead": {
+      "eyebrow": "Quick guide",
+      "title": "From install to",
+      "titleEm": "your automated profile fleet.",
+      "lead": "Scroll to walk through each screen — every screenshot comes from the app itself.",
+      "more": "See all {n} steps →"
+    },
+    "videoHead": {
+      "eyebrow": "Video tutorial",
+      "title": "Watch once,",
+      "titleEm": "follow along.",
+      "lead": "Visual walkthrough of Profiles, Workflows, and System."
+    },
+    "faqHead": {
+      "eyebrow": "FAQ",
+      "title": "Frequently asked questions"
+    },
+    "cta": {
+      "title": "Ready to install Stealth Browser Console?",
+      "body": "Windows 64-bit installer with CloakBrowser engine, E0001 Profile Watermark, and E0002 Browser Operator included. Supports 1-click auto-updates from the Header.",
+      "primary": "Download Stealth Browser Console",
+      "secondary": "Install guide"
+    },
+    "guidePage": {
+      "title": "Stealth Browser Console guide (Profiles, Workflow, Extensions) — step by step, with real screenshots",
+      "description": "Step-by-step Stealth Browser Console guide: install, create proxy-backed CloakBrowser profiles, run Workflow automation, and manage E0001/E0002 extensions.",
+      "ogTitle": "Stealth Browser Console guide",
+      "eyebrow": "Guide",
+      "stepsSuffix": "steps",
+      "h1": "Learn Stealth Browser Console",
+      "h1Em": "in minutes.",
+      "lead": "Three short chapters in the order you'll use them: CloakBrowser Profiles, Workflow Automation, and System & Extensions.",
+      "videoEyebrow": "Full video",
+      "videoTitle": "The whole tour in a few minutes",
+      "videoLead": "",
+      "stepsEyebrow": "All steps",
+      "stepsTitle": "The whole journey,",
+      "stepsTitleEm": "on one page."
+    },
+    "downloadPage": {
+      "title": "Download Stealth Browser Console (CloakBrowser · Proxy · Workflow) for Windows",
+      "description": "Get the latest Stealth Browser Console installer for Windows 10/11 64-bit. CloakBrowser engine and E0001/E0002 bundled, with 1-click auto-updates.",
+      "h1": "Download Stealth Browser Console",
+      "latest": "Latest release",
+      "primary": "Download installer (.exe)",
+      "all": "All versions",
+      "note": "The file downloads straight from GitHub Releases with SHA-256 verification and supports 1-click in-app auto-updates.",
+      "install": [
+        {
+          "title": "Run `Stealth-Browser-Console-Setup-….exe`",
+          "body": "If Windows SmartScreen warns you, click *More info → Run anyway*."
+        },
+        {
+          "title": "Follow the installer",
+          "body": "Automatically configures the `:4999` local engine, CloakBrowser runtime, and Desktop/Start Menu shortcuts."
+        },
+        {
+          "title": "Open Stealth Browser Console",
+          "body": "Launch the app: the left sidebar holds **Profiles**, **Workflow**, and **System** ready to go."
+        }
+      ],
+      "reqs": [
+        {
+          "label": "System",
+          "value": "Windows 10 / 11 · 64-bit"
+        },
+        {
+          "label": "Included",
+          "value": "CloakBrowser · E0001 Watermark · E0002 Operator"
+        },
+        {
+          "label": "Network & Automation",
+          "value": "HTTP / SOCKS5 Proxy · Headless CDP · Workflow Engine"
+        },
+        {
+          "label": "Updates",
+          "value": "1-Click Header Auto-Update"
+        }
+      ],
+      "guideLink": "See the illustrated guide →"
+    },
+    "rail": {
+      "top": "Overview",
+      "pipeline": "How it works",
+      "features": "Features",
+      "guide": "Guide",
+      "video": "Video",
+      "faq": "FAQ",
+      "download": "Download",
+      "chapters": "Chapters",
+      "steps": "All steps",
+      "chapterSteps": "Steps",
+      "allChapters": "← All chapters"
+    }
+  }
+}

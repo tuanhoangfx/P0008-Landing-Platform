@@ -1,5 +1,21 @@
 # Changelog
 
+## 2026-11-11 - Sync companion landing sites & shared Hub-UI directory chrome
+
+- Version: `2.1.26`
+- Timestamp: 2026-11-11 04:21 (UTC+7)
+- Type: Patch
+- Status: Verified
+
+### Changes
+
+- Sync stealth/livestream/sync/videolab landing site assets, LdpDirectoryScreen section groups, and shared Hub-UI updates
+
+### Verification
+
+- tsc --noEmit && node scripts/audit-sites.mjs
+
+---
 ## 2026-11-09 - Multi-tab leader election & visited-tab containment sync
 
 - Version: `2.1.25`

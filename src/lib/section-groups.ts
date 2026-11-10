@@ -4,7 +4,7 @@
  */
 const GROUPS: Record<string, { label: string; emoji: string }> = {
   "Đầu trang": { label: "Header", emoji: "🧭" },
-  "Giới thiệu": { label: "Intro", emoji: "✨" },
+  "Giới thiệu": { label: "Intro", emoji: "⚡" },
   "Hướng dẫn": { label: "Guide", emoji: "📘" },
   Media: { label: "Media", emoji: "🎬" },
   "Chuyển đổi": { label: "Conversion", emoji: "🎯" },

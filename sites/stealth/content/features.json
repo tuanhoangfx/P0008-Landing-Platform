@@ -1,0 +1,56 @@
+[
+  {
+    "id": "cloakbrowser-isolation",
+    "icon": "shield",
+    "title_vi": "Cô lập vân tay phần cứng CloakBrowser",
+    "body_vi": "Mỗi hồ sơ vận hành trong một thư mục dữ liệu độc lập với thông số Canvas, WebGL, AudioContext, Font, WebRTC, Múi giờ và User-Agent riêng biệt — ngăn chặn hoàn toàn việc liên kết chéo giữa các tài khoản.",
+    "title_en": "CloakBrowser Hardware Fingerprint Isolation",
+    "body_en": "Every profile runs in an isolated user-data directory with dedicated Canvas, WebGL, AudioContext, Fonts, WebRTC, Timezone, and User-Agent parameters — preventing cross-account correlation.",
+    "source": "host/cloak-launcher.mjs"
+  },
+  {
+    "id": "per-profile-proxy",
+    "icon": "layers",
+    "title_vi": "Proxy HTTP / SOCKS5 & Kiểm tra IP tức thì",
+    "body_vi": "Gắn Proxy tĩnh hoặc xoay (`HTTP`, `HTTPS`, `SOCKS5` có xác thực) cho từng hồ sơ hoặc nhập hàng loạt. Kiểm tra IP lối ra, quốc gia và múi giờ trước khi mở trình duyệt chỉ với 1 cú nhấp chuột.",
+    "title_en": "Per-Profile HTTP / SOCKS5 Proxy & Live IP Check",
+    "body_en": "Assign authenticated `HTTP`, `HTTPS`, or `SOCKS5` proxies individually or in bulk. Verify exit IP, country, and timezone before launching the browser in one click.",
+    "source": "src/features/profiles/ProfileModal.tsx"
+  },
+  {
+    "id": "bundled-extensions",
+    "icon": "bolt",
+    "title_vi": "Tích hợp sẵn E0001 Watermark & E0002 Operator",
+    "body_vi": "**E0001 Profile Watermark** hiển thị mã hồ sơ trực tiếp trên thanh tiêu đề/trang web để tránh nhầm lẫn; **E0002 Browser Operator** đồng bộ hai chiều Cookie, 2FA TOTP và thông tin đăng nhập với **Data Box (P0020)**.",
+    "title_en": "Bundled E0001 Watermark & E0002 Browser Operator",
+    "body_en": "**E0001 Profile Watermark** badges the active profile code right inside the viewport, while **E0002 Browser Operator** syncs Cookies, 2FA TOTP, and credentials two-way with **Data Box (P0020)**.",
+    "source": "src/features/system/extensions/ExtensionsTab.tsx"
+  },
+  {
+    "id": "workflow-automation",
+    "icon": "timeline",
+    "title_vi": "Workflow Editor & Kho mẫu kịch bản",
+    "body_vi": "Thiết kế kịch bản thao tác tự động không cần viết code hoặc chọn mẫu từ **Workflow Store** để chạy đồng loạt trên hàng chục hồ sơ, theo dõi trực tiếp tiến độ ở cột **History / Console**.",
+    "title_en": "Visual Workflow Editor & Template Store",
+    "body_en": "Design no-code automation flows or install ready-made scripts from the **Workflow Store** to execute across dozens of profiles simultaneously with live **History / Console** telemetry.",
+    "source": "src/features/workflow/WorkflowScreen.tsx"
+  },
+  {
+    "id": "headless-agent-pool",
+    "icon": "cpu",
+    "title_vi": "Headless CDP Agent Pool không chiếm chuột",
+    "body_vi": "Hỗ trợ dải hồ sơ nền (`9990–9999`) và header `X-Stealth-Agent-Smoke: 1` cho phép các công cụ AI và kịch bản Playwright kết nối qua CDP ở chế độ nền mà không làm gián đoạn cửa sổ bạn đang làm việc.",
+    "title_en": "Zero-Focus Headless CDP Agent Pool",
+    "body_en": "Dedicated background profile leases (`9990–9999`) and `X-Stealth-Agent-Smoke: 1` let AI agents and Playwright scripts attach over CDP headlessly without stealing mouse or window focus.",
+    "source": "Tool/scripts/lib/stealth-playwright-page.mjs"
+  },
+  {
+    "id": "backup-autoupdate",
+    "icon": "folder",
+    "title_vi": "Sao lưu an toàn & Cập nhật 1 chạm",
+    "body_vi": "Xuất/nhập danh sách hồ sơ, Cookie và tiện ích mở rộng dễ dàng trong **System → Backup**. Khi có bản phát hành mới trên GitHub Releases, nâng cấp trực tiếp từ thanh Header chỉ với 1 cú bấm.",
+    "title_en": "Safe Profile Backup & 1-Click Auto-Update",
+    "body_en": "Export and restore profiles, cookies, and extension packs under **System → Backup**. Upgrade to new GitHub Releases in one click right from the Header bar.",
+    "source": "src/features/system/backup/BackupTab.tsx"
+  }
+]

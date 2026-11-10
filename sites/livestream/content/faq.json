@@ -1,0 +1,26 @@
+[
+  {
+    "q": "Tôi có cần tự cài đặt FFmpeg hoặc OBS Studio trên máy tính không?",
+    "a": "Không. Bộ cài **Auto Livestream 24/7 Setup (.exe)** đã đóng gói sẵn nhân `ffmpeg.exe` tối ưu bên trong. Ứng dụng truyền luồng trực tiếp tới máy chủ RTMP mà không cần chạy OBS Studio, giúp tiết kiệm tối đa CPU và RAM khi chạy nhiều kênh cùng lúc.",
+    "q_en": "Do I need to install FFmpeg or OBS Studio separately?",
+    "a_en": "No. **Auto Livestream 24/7 Setup (.exe)** bundles `ffmpeg.exe` out of the box and streams directly to RTMP ingest servers without OBS Studio, keeping CPU and RAM usage minimal across multiple channels."
+  },
+  {
+    "q": "Làm sao để phát lặp danh sách nhiều video 24/7 không bị ngắt?",
+    "a": "Trong cấu hình kênh tại tab **Streams**, bạn có thể chọn nhiều tệp video trên máy hoặc nhiều liên kết từ **Drive Library**, sau đó chọn chế độ **Sequential** (phát tuần tự hết danh sách rồi lặp lại từ đầu) hoặc **Random** (trộn ngẫu nhiên).",
+    "q_en": "How do I loop multiple videos continuously 24/7?",
+    "a_en": "In a channel's settings under **Streams**, select multiple local files or multiple items from **Drive Library**, then choose **Sequential** (in-order loop) or **Random** (shuffled loop)."
+  },
+  {
+    "q": "Điều gì xảy ra nếu máy chủ RTMP chính của YouTube bị gián đoạn?",
+    "a": "Mỗi kênh đều cấu hình sẵn **Primary RTMP URL** (`rtmp://a.rtmp.youtube.com/live2`) và **Backup RTMP URL** (`rtmp://b.rtmp.youtube.com/live2?backup=1`). Hệ thống giám sát tiến trình sẽ tự động chuyển sang máy chủ dự phòng và ghi nhận vào bảng **History / Console**.",
+    "q_en": "What happens if YouTube's primary RTMP ingest drops?",
+    "a_en": "Each channel includes both a **Primary RTMP URL** (`rtmp://a.rtmp.youtube.com/live2`) and a **Backup RTMP URL** (`rtmp://b.rtmp.youtube.com/live2?backup=1`). The stream watchdog automatically fails over and logs the event in **History / Console**."
+  },
+  {
+    "q": "Làm sao để cập nhật khi có phiên bản mới?",
+    "a": "Khi có bản phát hành mới trên GitHub Releases, huy hiệu phiên bản trên thanh **Header** sẽ báo cập nhật để bạn tải về và khởi động lại ứng dụng chỉ với 1 cú nhấp chuột.",
+    "q_en": "How do I update when a new release is published?",
+    "a_en": "Whenever a new release lands on GitHub Releases, the version chip in the app **Header** lets you download and restart in one click."
+  }
+]

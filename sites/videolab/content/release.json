@@ -1,7 +1,8 @@
 {
-  "tag": "v6.1.92",
-  "url": "https://github.com/tuanhoangfx/Video-Lab-Releases/releases/download/v6.1.92/Video.Lab.Setup.6.1.92.exe",
-  "size": "246 MB",
-  "date": "2026-10-28",
-  "feedUrl": "https://github.com/tuanhoangfx/Video-Lab-Releases/releases/download/v6.1.92/latest.yml"
+  "tag": "v6.1.173",
+  "url": "https://github.com/tuanhoangfx/Video-Lab-Releases/releases/download/v6.1.173/Video-Lab-Setup-6.1.173.exe",
+  "size": "248 MB",
+  "date": "2026-11-10",
+  "sha256": "4ba86d4afc0e1bbde84e3c5456e3fae0f02f6e22802cf09ad5c37f2b651a227d",
+  "feedUrl": "https://github.com/tuanhoangfx/Video-Lab-Releases/releases/download/v6.1.173/latest.yml"
 }

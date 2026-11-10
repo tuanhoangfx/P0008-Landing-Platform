@@ -1,0 +1,35 @@
+[
+  {
+    "id": "install",
+    "order": 0,
+    "color": "#a78bfa",
+    "title_vi": "Cài đặt & Hồ sơ",
+    "kicker_vi": "Bắt đầu",
+    "summary_vi": "Tải bộ cài Stealth Browser Console, khởi tạo hàng trăm hồ sơ CloakBrowser tách biệt với Proxy, vân tay phần cứng và tiện ích E0001/E0002 tích hợp sẵn.",
+    "title_en": "Install & Profiles",
+    "kicker_en": "Get started",
+    "summary_en": "Download Stealth Browser Console and create isolated CloakBrowser profiles with custom proxies, hardware fingerprints, and bundled E0001/E0002 extensions."
+  },
+  {
+    "id": "workflows",
+    "order": 1,
+    "color": "#38bdf8",
+    "title_vi": "Workflow & Store",
+    "kicker_vi": "Tự động hóa",
+    "summary_vi": "Soạn kịch bản tự động hóa kéo-thả hoặc chọn mẫu từ Workflow Store, chạy hàng loạt hồ sơ song song và điều khiển trình duyệt nền qua CDP.",
+    "title_en": "Workflows & Store",
+    "kicker_en": "Automation",
+    "summary_en": "Author visual automation scripts or pick templates from the Workflow Store, execute multi-profile queues in parallel, and drive headless CDP sessions."
+  },
+  {
+    "id": "system",
+    "order": 2,
+    "color": "#34d399",
+    "title_vi": "Extensions & Backup",
+    "kicker_vi": "Hệ thống",
+    "summary_vi": "Quản lý tiện ích nội bộ (E0001 Profile Watermark, E0002 Browser Operator), kho Chrome Web Store và sao lưu dữ liệu hồ sơ/Cookie an toàn.",
+    "title_en": "Extensions & Backup",
+    "kicker_en": "System",
+    "summary_en": "Manage built-in extensions (E0001 Profile Watermark, E0002 Browser Operator), Chrome Web Store extensions, and safe profile/Cookie backups."
+  }
+]

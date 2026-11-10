@@ -1,0 +1,104 @@
+{
+  "id": "claude-org-id",
+  "title": "How to Get Your Claude Organization ID",
+  "targetUrl": "https://claude.ai/new",
+  "stealthProfile": "0241",
+  "viewport": { "width": 1920, "height": 1080 },
+  "outAssetsDir": "Tool/P0022-Infi-Store/public/guides/claude-org-id",
+  "workDir": "Tool/P0022-Infi-Store/.work/claude-org-id-11labs",
+  "orgIdSample": "3eace775-2a84-4ae9-88e5-12df7107d315",
+  "bgmVolume": 0.26,
+  "steps": [
+    {
+      "id": "step-1-settings",
+      "badge": "01 / 03",
+      "label": "Open Account menu → Settings (Ctrl+Shift+,)",
+      "accent": "#d97757",
+      "shotFile": "step-1-settings.webp",
+      "enSub": "Click your account menu at the bottom-left and select Settings."
+    },
+    {
+      "id": "step-2-account",
+      "badge": "02 / 03",
+      "label": "Select Account in the left Settings navigation",
+      "accent": "#38bdf8",
+      "shotFile": "step-2-account.webp",
+      "enSub": "In the left navigation column of Settings, select the Account tab."
+    },
+    {
+      "id": "step-3-org-id",
+      "badge": "03 / 03",
+      "label": "Click Copy on Organization ID (Red Box)",
+      "accent": "#ef4444",
+      "shotFile": "step-3-org-id.webp",
+      "enSub": "Locate the Organization ID row inside the red box and click Copy."
+    }
+  ],
+  "variants": [
+    {
+      "id": "v1",
+      "name": "Mẫu 1 · Rachel ♀ (Calm Studio · Bento Split)",
+      "voiceId": "21m00Tcm4TlvDq8ikWAM",
+      "voiceLabel": "Rachel · ElevenLabs Calm ♀",
+      "layoutMode": "bento",
+      "bgmVolume": 0.25,
+      "lines": [
+        "Mở menu tài khoản ở góc dưới bên trái màn hình, sau đó chọn Settings.",
+        "Tại cột menu bên trái của phần cài đặt, bạn nhấp vào tab Account.",
+        "Nhìn xuống dòng Organization ID, bấm biểu tượng sao chép để lấy mã ngay."
+      ]
+    },
+    {
+      "id": "v2",
+      "name": "Mẫu 2 · George ♂ (Warm Storyteller · Cinema Stage)",
+      "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+      "voiceLabel": "George · ElevenLabs Warm ♂",
+      "layoutMode": "cinema",
+      "bgmVolume": 0.27,
+      "lines": [
+        "Để lấy mã định danh Claude, hãy bấm vào hồ sơ góc trái và mở Settings.",
+        "Tiếp theo, bạn chuyển sang thẻ Account ở thanh điều hướng bên trái.",
+        "Ngay tại mục Organization ID, bấm nút Copy mã UUID và gửi cho Infi Store."
+      ]
+    },
+    {
+      "id": "v3",
+      "name": "Mẫu 3 · Jessica ♀ (Upbeat Expressive · P0008 Scrollytelling)",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "voiceLabel": "Jessica · ElevenLabs Expressive ♀",
+      "layoutMode": "scrolly",
+      "bgmVolume": 0.26,
+      "lines": [
+        "Chỉ mất mười lăm giây để lấy Organization ID! Đầu tiên mở menu góc trái, chọn Settings.",
+        "Bước hai, chọn ngay mục Account trong danh sách cài đặt bên trái.",
+        "Cuối cùng, nhấn biểu tượng Copy cạnh dòng Organization ID là hoàn tất!"
+      ]
+    },
+    {
+      "id": "v4",
+      "name": "Mẫu 4 · Brian ♂ (Deep Narration · Dual Workbench)",
+      "voiceId": "nPczCjzI2devNBz1zQrb",
+      "voiceLabel": "Brian · ElevenLabs Narration ♂",
+      "layoutMode": "workbench",
+      "bgmVolume": 0.24,
+      "lines": [
+        "Hướng dẫn lấy Organization ID trên Claude. Bước một: Mở bảng tài khoản và chọn Settings.",
+        "Bước hai: Chọn thẻ Account để hiển thị thông tin định danh tài khoản.",
+        "Bước ba: Sao chép chuỗi UUID tại dòng Organization ID trong khung đánh dấu đỏ."
+      ]
+    },
+    {
+      "id": "v5",
+      "name": "Mẫu 5 · Matilda ♀ (Warm Consultant · Storyboard Deck)",
+      "voiceId": "XrExE9yKIg1WjnnlVkGX",
+      "voiceLabel": "Matilda · ElevenLabs Consultant ♀",
+      "layoutMode": "storyboard",
+      "bgmVolume": 0.26,
+      "lines": [
+        "Để tìm Organization ID trên Claude, hãy bấm tên tài khoản góc dưới trái rồi mở Settings.",
+        "Ở cột bên trái màn hình, bạn nhấp chọn mục Account.",
+        "Tại dòng Organization ID, chỉ cần bấm nút sao chép ở khung màu đỏ là xong nhé."
+      ]
+    }
+  ]
+}

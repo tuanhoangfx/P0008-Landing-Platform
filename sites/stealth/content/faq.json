@@ -1,0 +1,26 @@
+[
+  {
+    "q": "Các hồ sơ trong Stealth Browser Console được cô lập như thế nào?",
+    "a": "Mỗi hồ sơ sử dụng một thư mục dữ liệu riêng biệt trên ổ đĩa cùng cấu hình vân tay phần cứng (**Canvas**, **WebGL**, **Audio**, **WebRTC**, **Timezone**, **User-Agent**) và **Proxy** độc lập. Không có dữ liệu Cookie, LocalStorage hay bộ nhớ đệm nào bị dùng chung giữa các hồ sơ.",
+    "q_en": "How are profiles isolated in Stealth Browser Console?",
+    "a_en": "Each profile lives in its own disk directory with dedicated hardware fingerprint parameters (**Canvas**, **WebGL**, **Audio**, **WebRTC**, **Timezone**, **User-Agent**) and its own **Proxy**. Cookies, LocalStorage, and caches are never shared across profiles."
+  },
+  {
+    "q": "Tiện ích E0001 và E0002 đi kèm dùng để làm gì?",
+    "a": "**E0001 Profile Watermark** gắn nhãn mã số và tên hồ sơ ngay góc trình duyệt giúp bạn nhận diện nhanh khi mở hàng chục cửa sổ. **E0002 Browser Operator** kết nối trực tiếp với **Data Box (P0020)** để nạp/xuất Cookie, tự điền tài khoản và lấy mã 2FA chỉ với 1 cú nhấp.",
+    "q_en": "What do the bundled E0001 and E0002 extensions do?",
+    "a_en": "**E0001 Profile Watermark** displays the profile code and name inside the browser viewport so you never mix up open windows. **E0002 Browser Operator** bridges directly with **Data Box (P0020)** for 1-click Cookie import/export, credential autofill, and 2FA code generation."
+  },
+  {
+    "q": "Tôi có thể điều khiển trình duyệt bằng Playwright / CDP mà không bị chiếm chuột không?",
+    "a": "Có. Stealth Browser Console hỗ trợ chế độ chạy nền (**Headless Agent Pool** `9990–9999` hoặc cờ `X-Stealth-Agent-Smoke: 1`). Các kịch bản tự động hóa hoặc AI Agent có thể mở tab nền và điều khiển qua WebSocket CDP mà không làm bật cửa sổ đè lên màn hình làm việc của bạn.",
+    "q_en": "Can I automate profiles via Playwright / CDP without stealing window focus?",
+    "a_en": "Yes. Stealth Browser Console provides a **Headless Agent Pool** (`9990–9999` or `X-Stealth-Agent-Smoke: 1`) so Playwright scripts and AI agents can attach over WebSocket CDP in the background without stealing mouse or window focus."
+  },
+  {
+    "q": "Làm sao để cập nhật khi có phiên bản mới?",
+    "a": "Ứng dụng kiểm tra bản phát hành mới trực tiếp từ GitHub Releases. Khi có bản cập nhật, nút phiên bản trên thanh **Header** sẽ sáng lên để bạn tải và khởi động lại trong 1 cú nhấp chuột mà không ảnh hưởng tới dữ liệu hồ sơ.",
+    "q_en": "How do I update when a new version is released?",
+    "a_en": "The console checks GitHub Releases automatically. When a new version is available, click the version badge in the **Header** to download and restart in one click while keeping all profile data intact."
+  }
+]

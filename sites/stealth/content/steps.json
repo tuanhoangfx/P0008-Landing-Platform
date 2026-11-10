@@ -1,0 +1,62 @@
+[
+  {
+    "id": "profiles-overview",
+    "chapter": "install",
+    "order": 0,
+    "title_vi": "Quản lý hàng trăm hồ sơ CloakBrowser độc lập",
+    "body_vi": "Chạy bộ cài **Stealth-Browser-Console-Setup.exe** trên Windows. Màn hình **Profiles** hiển thị toàn bộ danh sách hồ sơ theo nhóm, trạng thái trình duyệt đang mở, địa chỉ IP/Proxy, thẻ ghi chú và nhật ký **History / Console** trực tiếp ở cột phải.",
+    "title_en": "Manage hundreds of isolated CloakBrowser profiles",
+    "body_en": "Run **Stealth-Browser-Console-Setup.exe** on Windows. The **Profiles** screen organizes every profile by group, live browser state, proxy IP, notes, and a real-time **History / Console** rail on the right.",
+    "shot": "shots/profiles-overview.webp"
+  },
+  {
+    "id": "profile-modal",
+    "chapter": "install",
+    "order": 1,
+    "title_vi": "Khởi tạo hồ sơ với Proxy & vân tay phần cứng riêng",
+    "body_vi": "Bấm **+ New** để cấu hình Proxy (`HTTP / SOCKS5`), kiểm tra IP lối ra tức thì, tùy chỉnh User-Agent, WebGL, Canvas, WebRTC, Múi giờ và gắn các tiện ích mở rộng mặc định trước khi mở trình duyệt.",
+    "title_en": "Configure per-profile Proxy & hardware fingerprints",
+    "body_en": "Click **+ New** to assign an `HTTP / SOCKS5` proxy, verify exit IP geolocation in one click, customize User-Agent, WebGL, Canvas, WebRTC and timezone, and attach default extensions before launch.",
+    "shot": "shots/profile-modal.webp"
+  },
+  {
+    "id": "workflow-editor",
+    "chapter": "workflows",
+    "order": 2,
+    "title_vi": "Thiết kế kịch bản tự động hóa trong Workflow Editor",
+    "body_vi": "Chuyển sang **Workflow → Editor** để xây dựng chuỗi thao tác tự động (điều hướng URL, nhấp chuột, nhập liệu, trích xuất dữ liệu, đồng bộ Cookie/2FA) và chạy thử trực tiếp trên hồ sơ đã chọn.",
+    "title_en": "Author automation flows in Workflow Editor",
+    "body_en": "Switch to **Workflow → Editor** to build multi-step browser actions (navigate, click, type, extract data, sync Cookies/2FA) and test-run them live against selected profiles.",
+    "shot": "shots/workflow-editor.webp"
+  },
+  {
+    "id": "workflow-store",
+    "chapter": "workflows",
+    "order": 3,
+    "title_vi": "Kho mẫu kịch bản Workflow Store dùng ngay",
+    "body_vi": "Mở **Workflow → Store** để cài đặt các mẫu kịch bản có sẵn cho nuôi tài khoản, kiểm tra trạng thái đăng nhập, thu thập dữ liệu và vận hành trình duyệt nền (`Headless Agent Pool`) không chiếm chuột.",
+    "title_en": "Ready-to-run templates in Workflow Store",
+    "body_en": "Open **Workflow → Store** to install prebuilt templates for account warm-up, session health checks, data scraping, and zero-focus headless CDP execution.",
+    "shot": "shots/workflow-store.webp"
+  },
+  {
+    "id": "system-extensions",
+    "chapter": "system",
+    "order": 4,
+    "title_vi": "Quản lý tiện ích E0001, E0002 & Chrome Web Store",
+    "body_vi": "Trong **System → Extensions**, bật/tắt nhanh **E0001 Profile Watermark**, **E0002 Browser Operator** (đồng bộ Cookie & 2FA với Data Box P0020) hoặc thêm bất kỳ tiện ích nào từ Chrome Web Store cho từng nhóm hồ sơ.",
+    "title_en": "Manage E0001, E0002 & Chrome Web Store extensions",
+    "body_en": "Under **System → Extensions**, toggle **E0001 Profile Watermark**, **E0002 Browser Operator** (Cookie & 2FA bridge to Data Box P0020), or install Chrome Web Store extensions across profile groups.",
+    "shot": "shots/system-extensions.webp"
+  },
+  {
+    "id": "system-backup",
+    "chapter": "system",
+    "order": 5,
+    "title_vi": "Sao lưu hồ sơ & Tự động cập nhật 1 chạm",
+    "body_vi": "**System → Backup** cho phép xuất/nhập toàn bộ cấu hình hồ sơ, thư mục dữ liệu CloakBrowser và kiểm tra trạng thái Engine `:4999`, kèm nút cập nhật phiên bản mới 1 chạm ngay trên thanh Header.",
+    "title_en": "Profile backup & 1-Click Header Auto-Update",
+    "body_en": "**System → Backup** lets you export/import profile states, inspect CloakBrowser storage paths and `:4999` engine health, and update the app in one click from the Header.",
+    "shot": "shots/system-backup.webp"
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "id": "install",
+    "order": 0,
+    "color": "#a78bfa",
+    "title_vi": "Kênh phát 24/7",
+    "kicker_vi": "Streams & RTMP",
+    "summary_vi": "Tạo và vận hành đồng thời nhiều luồng phát trực tiếp YouTube RTMP 24/7 với khóa luồng được che bảo mật, tự động chuyển sang máy chủ RTMP dự phòng và hẹn giờ lên sóng.",
+    "title_en": "24/7 Streams",
+    "kicker_en": "Streams & RTMP",
+    "summary_en": "Create and run multiple concurrent 24/7 YouTube RTMP broadcast channels with masked stream keys, backup RTMP failover, and scheduled auto-start."
+  },
+  {
+    "id": "library",
+    "order": 1,
+    "color": "#34d399",
+    "title_vi": "Thư viện Video",
+    "kicker_vi": "Google Drive & Local",
+    "summary_vi": "Kết nối danh sách phát từ Google Drive hoặc thư mục ổ cứng cục bộ, tự động quét độ phân giải/thời lượng bằng FFmpeg và phát lặp tuần tự hoặc ngẫu nhiên không ngắt quãng.",
+    "title_en": "Video Library",
+    "kicker_en": "Google Drive & Local",
+    "summary_en": "Link Google Drive playlists or local disk folders, probe duration/resolution metadata with FFmpeg, and loop sequentially or randomly 24/7."
+  },
+  {
+    "id": "system",
+    "order": 2,
+    "color": "#38bdf8",
+    "title_vi": "FFmpeg & Hệ thống",
+    "kicker_vi": "System & Auto-Update",
+    "summary_vi": "Kiểm tra nhân FFmpeg đóng gói sẵn trong bộ cài, theo dõi lịch sử phiên phát trực tiếp và cập nhật ứng dụng 1 chạm ngay trên thanh Header.",
+    "title_en": "FFmpeg & System",
+    "kicker_en": "System & Auto-Update",
+    "summary_en": "Inspect the bundled FFmpeg runtime, review broadcast session history, and update the app in one click from the Header."
+  }
+]

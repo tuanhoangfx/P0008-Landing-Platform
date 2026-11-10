@@ -42,7 +42,7 @@
     "ssot": "docs/LANDING-PLATFORM-SSOT.md"
   },
   "release": {
-    "version": "2.1.25",
+    "version": "2.1.26",
     "readiness": [
       "build",
       "audit-sites",
@@ -78,10 +78,10 @@
     "gate": "node Tool/P0008-Landing-Platform/scripts/audit-sites.mjs"
   },
   "versions": {
-    "current": "2.1.25",
+    "current": "2.1.26",
     "latestPublished": "2.1.8"
   },
-  "manifestUpdatedAt": "2026-11-09T11:20:03.654Z",
+  "manifestUpdatedAt": "2026-11-10T21:21:10.110Z",
   "commands": {
     "dev": "pnpm dev",
     "build": "pnpm build:home",

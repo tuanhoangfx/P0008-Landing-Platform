@@ -1,0 +1,56 @@
+[
+  {
+    "id": "multi-channel-rtmp",
+    "icon": "bolt",
+    "title_vi": "Đa luồng YouTube RTMP 24/7 độc lập",
+    "body_vi": "Chạy song song nhiều kênh phát trực tiếp trên cùng một máy tính. Mỗi kênh có tiến trình FFmpeg riêng, bộ đếm thời lượng trực tiếp (`Live Elapsed`) và nút **Start / Stop / Schedule** độc lập.",
+    "title_en": "Concurrent Multi-Channel 24/7 RTMP",
+    "body_en": "Run multiple livestream channels simultaneously on one machine. Each channel operates in an isolated FFmpeg process with live uptime tracking and independent **Start / Stop / Schedule** controls.",
+    "source": "src/features/streams/StreamsScreen.tsx"
+  },
+  {
+    "id": "drive-and-local-playlists",
+    "icon": "folder",
+    "title_vi": "Nguồn phát linh hoạt: Google Drive & Ổ đĩa cục bộ",
+    "body_vi": "Phát trực tiếp từ danh sách tệp video trên ổ cứng (`MP4`, `MKV`, `MOV`) hoặc dán liên kết tệp/thư mục **Google Drive** trong **Drive Library** với chế độ lặp tuần tự (**Sequential**) hoặc ngẫu nhiên (**Random**).",
+    "title_en": "Google Drive & Local Disk Playlists",
+    "body_en": "Broadcast from local video files (`MP4`, `MKV`, `MOV`) or link **Google Drive** files and folders in **Drive Library** with **Sequential** or **Random** continuous looping.",
+    "source": "src/features/drive/DriveLibraryScreen.tsx"
+  },
+  {
+    "id": "backup-rtmp-failover",
+    "icon": "shield",
+    "title_vi": "Bảo mật Stream Key & Tự động chuyển Backup RTMP",
+    "body_vi": "Khóa luồng RTMP luôn được che bảo mật (`••••`) trên màn hình để an toàn khi quay màn hình/chia sẻ. Khi máy chủ RTMP chính gặp sự cố, hệ thống tự động kết nối sang **Backup RTMP URL** (`?backup=1`).",
+    "title_en": "Masked Stream Keys & Backup RTMP Failover",
+    "body_en": "Stream keys remain masked (`••••`) by default for screen-sharing safety. If the primary ingest drops, the watchdog automatically fails over to the **Backup RTMP URL** (`?backup=1`).",
+    "source": "src/features/streams/actions.ts"
+  },
+  {
+    "id": "ffmpeg-metadata-probe",
+    "icon": "shuffle",
+    "title_vi": "Quét Metadata Quick / Deep bằng FFmpeg",
+    "body_vi": "Kiểm tra trước độ phân giải, thời lượng, codec và dung lượng của từng video Google Drive bằng chế độ **Quick Probe** hoặc **Deep Probe** để đảm bảo luồng phát không bị lỗi định dạng giữa chừng.",
+    "title_en": "Quick & Deep FFmpeg Metadata Probing",
+    "body_en": "Pre-verify resolution, duration, codec, and file size of every Google Drive video using **Quick** or **Deep** FFmpeg probes so corrupt or mismatched clips never interrupt a live broadcast.",
+    "source": "src/App.tsx probeLibraryUrls"
+  },
+  {
+    "id": "scheduled-broadcasts",
+    "icon": "timeline",
+    "title_vi": "Hẹn giờ tự động lên sóng & Nhật ký trực tiếp",
+    "body_vi": "Đặt lịch ngày giờ lên sóng tự động (**Scheduled Mode**) cho các khung giờ vàng và theo dõi từng dòng log FFmpeg cùng lịch sử các phiên chạy trong cột **History / Console**.",
+    "title_en": "Scheduled Auto-Start & Live Telemetry Rail",
+    "body_en": "Arm **Scheduled Mode** timers for prime-time premieres and inspect real-time FFmpeg stdout logs alongside past broadcast sessions in the right **History / Console** rail.",
+    "source": "src/features/streams/StreamsDirectoryTable.tsx"
+  },
+  {
+    "id": "bundled-ffmpeg-autoupdate",
+    "icon": "cpu",
+    "title_vi": "Đóng gói sẵn FFmpeg & Cập nhật 1 chạm",
+    "body_vi": "Không cần cài đặt FFmpeg hay cấu hình biến môi trường `PATH` thủ công. Bộ cài Windows đã tích hợp sẵn nhân FFmpeg và hỗ trợ tự động cập nhật 1 chạm từ thanh Header.",
+    "title_en": "Bundled FFmpeg & 1-Click Auto-Update",
+    "body_en": "Zero manual FFmpeg setup or `PATH` tweaking required. The Windows installer ships with FFmpeg out of the box and updates in one click right from the Header bar.",
+    "source": "electron/main.cjs · package.json"
+  }
+]

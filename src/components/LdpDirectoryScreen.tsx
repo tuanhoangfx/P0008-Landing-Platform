@@ -26,6 +26,7 @@ import {
   buildDirectoryColumns,
   hubDirectoryListResetKey,
   hubDirectoryTableClass,
+  searchTextIncludes,
   useDirectoryTableSort,
   useHubDirectorySelection,
   useHubTablePageSize,
@@ -138,8 +139,8 @@ export function LdpDirectoryScreen<T, K extends string>(props: LdpDirectoryScree
   const visibleFilters = useMemo(() => filters.filter((f) => visibleFilterKeys.has(f.key)), [filters, visibleFilterKeys]);
 
   const filtered = useMemo(() => {
-    const q = search.query.trim().toLowerCase();
-    return rows.filter((row) => (!q || haystack(row).toLowerCase().includes(q)) && matches(row, filterValues));
+    const q = search.query.trim();
+    return rows.filter((row) => (!q || searchTextIncludes(haystack(row), q)) && matches(row, filterValues));
   }, [rows, search.query, haystack, matches, filterValues]);
 
   const { sortKey, sortDir, onSort, sorted } = useDirectoryTableSort<K, T>(

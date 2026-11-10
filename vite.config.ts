@@ -99,6 +99,37 @@ export default defineConfig({
     port: 3008,
     strictPort: true,
     fs: { allow: [toolRoot, devRoot] },
+    watch: {
+      ignored: (p: string) => {
+        const norm = p.replace(/\\/g, "/");
+        if (
+          norm.includes("/node_modules/") ||
+          norm.includes("/data/") ||
+          norm.includes("/logs/") ||
+          norm.includes("/dist/") ||
+          norm.includes("/dist-desktop/") ||
+          norm.includes("/release/") ||
+          norm.includes("/out/") ||
+          norm.includes("/.cache/") ||
+          norm.includes("/.ship/") ||
+          norm.includes("/.git/") ||
+          norm.includes("/.runtime/") ||
+          norm.endsWith("/tool.manifest.json") ||
+          norm.endsWith("/CHANGELOG.md") ||
+          norm.endsWith("/.vite-active-lease.txt") ||
+          norm.endsWith(".log") ||
+          norm.endsWith(".pid") ||
+          norm.endsWith(".state.json") ||
+          norm.endsWith(".env.json")
+        ) {
+          return true;
+        }
+        if (norm.includes("/Tool/") && !norm.includes("/Tool/P0008-Landing-Platform")) {
+          return true;
+        }
+        return false;
+      },
+    },
   },
   preview: { host: "127.0.0.1", port: 4108 },
 });

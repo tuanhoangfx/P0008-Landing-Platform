@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="{{lang}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="app-version" content="{{siteVersion}}">
+  <title>Privacy Policy — Folder Sync · {{siteName}}</title>
+  <meta name="description" content="Privacy Policy and Google API Services User Data Policy disclosure for Folder Sync and Desk Console.">
+  <link rel="canonical" href="{{canonical}}">
+  <!--@lang-head-->
+  <meta property="og:image" content="{{siteUrl}}og.png">
+  <meta name="theme-color" content="#07080f">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <script type="module" src="/@engine/pages/download.js"></script>
+  <style>
+    .legal-wrap { max-width: 860px; margin: 0 auto; padding: 7rem 1.5rem 5rem; color: #d6dcf0; line-height: 1.72; }
+    .legal-wrap h1 { font-size: clamp(1.85rem, 3.2vw, 2.5rem); color: #fff; margin: 0 0 0.5rem; letter-spacing: -0.02em; }
+    .legal-meta { color: #94a3b8; font-size: 0.92rem; margin-bottom: 2.25rem; padding-bottom: 1.25rem; border-bottom: 1px solid rgba(255,255,255,0.08); }
+    .legal-card { background: rgba(16, 185, 129, 0.08); border: 1px solid rgba(16, 185, 129, 0.28); border-radius: 12px; padding: 1.15rem 1.35rem; margin: 1.5rem 0 2rem; color: #d1fae5; }
+    .legal-wrap h2 { font-size: 1.25rem; color: #f8fafc; margin: 2rem 0 0.65rem; }
+    .legal-wrap p, .legal-wrap li { color: #cbd5e1; font-size: 0.98rem; }
+    .legal-wrap ul { padding-left: 1.35rem; margin: 0.5rem 0 1.25rem; }
+    .legal-wrap li { margin-bottom: 0.45rem; }
+    .legal-wrap code { background: rgba(255,255,255,0.07); padding: 0.12rem 0.4rem; border-radius: 5px; font-size: 0.88em; color: #e2e8f0; }
+    .legal-wrap a { color: #7dd3fc; text-decoration: underline; }
+  </style>
+</head>
+<body class="page-download">
+<!--@header-->
+
+<main id="main" class="legal-wrap">
+  <h1>Privacy Policy (Chính sách bảo mật)</h1>
+  <p class="legal-meta">
+    Application: <strong>Folder Sync · Desk Console</strong> (<a href="https://sync.infi.io.vn/intro/">https://sync.infi.io.vn/intro/</a>) · Effective &amp; Last Updated: October 27, 2026
+  </p>
+
+  <div class="legal-card">
+    <strong>Google API Services User Data Policy — Limited Use Disclosure:</strong><br>
+    Folder Sync / Desk Console's use and transfer to any other app of information received from Google APIs will adhere to the
+    <a href="https://developers.google.com/terms/api-services-user-data-policy#additional_requirements_for_specific_api_scopes" target="_blank" rel="noopener">Google API Services User Data Policy</a>,
+    including the Limited Use requirements. All Google Drive synchronization runs 100% locally on your own Windows computer; no Google Drive files or OAuth tokens are ever uploaded to our servers.
+  </div>
+
+  <h2>1. Overview &amp; Local-First Architecture</h2>
+  <p>
+    <strong>Folder Sync</strong> (distributed inside <strong>Desk Console</strong> at <code>https://sync.infi.io.vn/intro/</code>) is a local desktop utility for Windows that synchronizes folders directly between your computer's local storage and your own Google Drive account(s), alongside a local clipboard manager (Clips).
+  </p>
+  <p>
+    Unlike cloud-relayed sync services, Folder Sync operates strictly on a <strong>direct device-to-Google</strong> architecture. Your files, folder trees, and OAuth tokens stay on your computer and communicate directly with Google's official API endpoints (<code>https://www.googleapis.com/drive/v3/</code> and <code>https://oauth2.googleapis.com/token</code>).
+  </p>
+
+  <h2>2. Google User Data We Access</h2>
+  <p>When you click <strong>Sign in</strong> or <strong>+ New</strong> on the Drives screen and grant permission through Google OAuth 2.0, the application requests the following scope:</p>
+  <ul>
+    <li><code>https://www.googleapis.com/auth/drive</code> — Required so the local synchronization engine (<code>rclone bisync</code> / <code>sync</code>) can list existing folders on your Google Drive, compare file modification times and checksums, and mirror changes between the local folder you choose and the Google Drive folder you choose.</li>
+    <li><strong>Account Identity &amp; Quota Metadata:</strong> Your Google Drive email address, display name, and Drive storage usage/limit (via Drive <code>about.get</code>) so the Drives table can identify which Google account is linked to each sync job and warn you before a disk/quota overflow occurs.</li>
+  </ul>
+
+  <h2>3. How We Use and Store Your Data</h2>
+  <ul>
+    <li><strong>100% Local Token Storage:</strong> Your OAuth 2.0 access token and refresh token are returned via loopback redirect (<code>http://127.0.0.1:53682/</code>) directly to the application running on your PC and stored exclusively in your local Windows user profile (<code>%APPDATA%\desk-console\rclone.conf</code>).</li>
+    <li><strong>No External Server Collection:</strong> We do <strong>not</strong> collect, transmit, proxy, or store your Google OAuth tokens, Google Drive files, folder names, or clipboard items on any external server operated by us.</li>
+    <li><strong>No Advertising or AI Training:</strong> Google user data is never sold, never shared with third parties, never used for targeted advertising, and never used to train artificial intelligence or machine learning models.</li>
+  </ul>
+
+  <h2>4. Data Retention, Revocation &amp; Deletion</h2>
+  <ul>
+    <li>You have full control over your stored credentials and synchronized folders at all times on your PC.</li>
+    <li>To remove an account inside the application, open <strong>Drive Sync → Drives</strong>, select the account, and click <strong>Delete</strong>. This permanently removes the account's OAuth token from your local <code>rclone.conf</code> file.</li>
+    <li>You can also revoke Folder Sync's access at any time directly from your Google Account security settings at <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">https://myaccount.google.com/permissions</a>.</li>
+  </ul>
+
+  <h2>5. Tóm tắt Tiếng Việt (Vietnamese Summary)</h2>
+  <ul>
+    <li><strong>Đồng bộ trực tiếp trên máy của bạn:</strong> Folder Sync / Desk Console chạy trực tiếp trên máy tính Windows của bạn. Tệp tin và thư mục được đồng bộ thẳng giữa ổ cứng của bạn và tài khoản Google Drive của bạn thông qua kết nối chính thức của Google.</li>
+    <li><strong>Không lưu trữ trên máy chủ trung gian:</strong> Token đăng nhập Google OAuth (<code>127.0.0.1:53682</code>) và dữ liệu tệp của bạn chỉ được lưu cục bộ trên máy tính của bạn (<code>%APPDATA%\desk-console</code>), tuyệt đối không gửi về bất kỳ máy chủ bên thứ ba nào.</li>
+    <li><strong>Thu hồi quyền bất cứ lúc nào:</strong> Bạn có thể xóa tài khoản ngay trong tab <strong>Drives</strong> của ứng dụng hoặc gỡ quyền truy cập tại <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">Quản lý quyền tài khoản Google</a>.</li>
+  </ul>
+
+  <h2>6. Contact Information</h2>
+  <p>
+    If you have any questions about this Privacy Policy or our Google OAuth integration, please contact us via <a href="https://sync.infi.io.vn/intro/">https://sync.infi.io.vn/intro/</a> or email <code>support@infi28.com</code>.
+  </p>
+</main>
+
+<!--@footer-->
+</body>
+</html>

@@ -1,0 +1,335 @@
+{
+  "heroShot": "streams-overview",
+  "highlights": [
+    "streams-overview",
+    "stream-detail",
+    "library-overview",
+    "system-overview"
+  ],
+  "pipeline": [
+    {
+      "chapter": "install",
+      "color": "#a78bfa"
+    },
+    {
+      "chapter": "library",
+      "color": "#34d399"
+    },
+    {
+      "chapter": "system",
+      "color": "#38bdf8"
+    }
+  ],
+  "vi": {
+    "meta": {
+      "title": "Auto Livestream 24/7 — Phát trực tiếp YouTube RTMP đa kênh liên tục từ Google Drive & Ổ cứng trên Windows",
+      "description": "Auto Livestream 24/7 giúp vận hành đồng thời nhiều kênh phát trực tiếp YouTube RTMP 24/7 từ nguồn video Google Drive hoặc ổ đĩa cục bộ, tích hợp sẵn FFmpeg, tự động lặp danh sách phát và chuyển luồng RTMP dự phòng.",
+      "ogTitle": "Auto Livestream 24/7 — Bảng điều khiển phát trực tiếp RTMP 24/7 trên Windows",
+      "ogDescription": "Phát trực tiếp nhiều kênh YouTube 24/7 từ Google Drive & ổ cứng, kèm sẵn FFmpeg, hẹn giờ tự động và RTMP dự phòng."
+    },
+    "hero": {
+      "pill": "Windows · 24/7 YouTube RTMP · Google Drive & Local · Bundled FFmpeg",
+      "title": "Vận hành dàn kênh",
+      "titleEm": "phát trực tiếp 24/7 không gián đoạn",
+      "lead": "Kết nối nguồn video từ Google Drive hoặc ổ cứng máy tính, lặp danh sách phát tuần tự hoặc ngẫu nhiên, tự động chuyển sang máy chủ RTMP dự phòng khi mất kết nối và giám sát trực tiếp từng luồng FFmpeg trong một bảng điều khiển duy nhất.",
+      "primary": "Tải Auto Livestream 24/7 (.exe)",
+      "secondary": "Xem hướng dẫn",
+      "stepsSuffix": "bước"
+    },
+    "stats": [
+      {
+        "text": "24/7",
+        "label": "phát lặp liên tục không ngắt quãng"
+      },
+      {
+        "text": "Drive + Local",
+        "label": "nguồn video đám mây & ổ đĩa cục bộ"
+      },
+      {
+        "text": "Backup RTMP",
+        "label": "tự động chuyển máy chủ dự phòng"
+      },
+      {
+        "count": 100,
+        "suffix": "%",
+        "label": "đóng gói sẵn FFmpeg trong bộ cài"
+      }
+    ],
+    "pipelineHead": {
+      "eyebrow": "Cách hoạt động",
+      "title": "Ba bước gọn nhẹ.",
+      "titleEm": "Lên sóng 24/7.",
+      "lead": "Chuẩn bị nguồn video trong Library, gắn khóa RTMP cho kênh trong Streams và để nhân FFmpeg tự động giữ luồng phát liên tục ngày đêm."
+    },
+    "pipelineNodes": [
+      {
+        "body": "Thêm video từ ổ cứng hoặc quét thư mục Google Drive trong tab Library; kiểm tra nhanh độ phân giải và thời lượng bằng FFmpeg.",
+        "out": "Chọn nguồn phát cho kênh →"
+      },
+      {
+        "body": "Dán khóa luồng RTMP (được che bảo mật), chọn chế độ lặp Sequential / Random và bấm Start hoặc hẹn giờ phát tự động.",
+        "out": "Phát trực tiếp 24/7 →"
+      },
+      {
+        "body": "Theo dõi thông số FPS/Bitrate trực tiếp trên bảng History / Console, tự động chuyển sang Backup RTMP nếu mạng chập chờn.",
+        "out": "Ổn định ngày đêm ✓"
+      }
+    ],
+    "featuresHead": {
+      "eyebrow": "Tính năng",
+      "title": "Nhẹ máy tính,",
+      "titleEm": "bền bỉ suốt ngày đêm.",
+      "lead": "Được thiết kế chuyên biệt cho các kênh nhạc Lofi, thiên nhiên, tài liệu và radio phát trực tiếp 24/7 mà không cần treo phần mềm dựng hình nặng nề."
+    },
+    "guideHead": {
+      "eyebrow": "Hướng dẫn nhanh",
+      "title": "Từ cài đặt đến",
+      "titleEm": "luồng phát 24/7 đầu tiên.",
+      "lead": "Cuộn xuống để đi qua từng màn hình — ảnh chụp thực tế từ ứng dụng.",
+      "more": "Xem đủ {n} bước hướng dẫn →"
+    },
+    "videoHead": {
+      "eyebrow": "Video hướng dẫn",
+      "title": "Xem một lượt,",
+      "titleEm": "lên sóng ngay.",
+      "lead": "Hướng dẫn chi tiết cách tạo kênh, kết nối Google Drive và giám sát luồng RTMP."
+    },
+    "faqHead": {
+      "eyebrow": "Hỏi đáp",
+      "title": "Câu hỏi thường gặp"
+    },
+    "cta": {
+      "title": "Sẵn sàng phát trực tiếp 24/7?",
+      "body": "Bộ cài Windows 64-bit đã đóng gói sẵn FFmpeg. Cài đặt trong vài giây, dán Stream Key và bắt đầu phát trực tiếp ngay lập tức.",
+      "primary": "Tải Auto Livestream 24/7",
+      "secondary": "Hướng dẫn cài đặt"
+    },
+    "guidePage": {
+      "title": "Hướng dẫn sử dụng Auto Livestream 24/7 (Streams, Drive Library, System) — từng bước, có ảnh thật",
+      "description": "Hướng dẫn Auto Livestream 24/7 từng bước: cài đặt, tạo kênh phát RTMP, kết nối nguồn video Google Drive / Local và giám sát log FFmpeg 24/7.",
+      "ogTitle": "Hướng dẫn sử dụng Auto Livestream 24/7",
+      "eyebrow": "Hướng dẫn",
+      "stepsSuffix": "bước",
+      "h1": "Làm chủ Auto Livestream 24/7",
+      "h1Em": "trong năm phút.",
+      "lead": "Ba chương ngắn theo đúng thứ tự công việc: Kênh phát Streams, Thư viện Drive Library và Hệ thống FFmpeg.",
+      "videoEyebrow": "Video đầy đủ",
+      "videoTitle": "Xem toàn bộ trong vài phút",
+      "videoLead": "",
+      "stepsEyebrow": "Tất cả các bước",
+      "stepsTitle": "Toàn bộ hành trình,",
+      "stepsTitleEm": "một trang."
+    },
+    "downloadPage": {
+      "title": "Tải Auto Livestream 24/7 (YouTube RTMP · Google Drive · FFmpeg) cho Windows",
+      "description": "Tải bộ cài Auto Livestream 24/7 mới nhất cho Windows 10/11 64-bit. Đã kèm FFmpeg, phát lặp 24/7 từ Google Drive & ổ cứng, hỗ trợ tự động cập nhật 1 chạm.",
+      "h1": "Tải Auto Livestream 24/7",
+      "latest": "Bản mới nhất",
+      "primary": "Tải bộ cài (.exe)",
+      "all": "Tất cả phiên bản",
+      "note": "Bấm nút để tải. File được tải trực tiếp từ GitHub Releases kèm mã băm SHA-256 và hỗ trợ tự động cập nhật ngay trong ứng dụng.",
+      "install": [
+        {
+          "title": "Chạy file `P0009-Auto-Livestream-Setup-….exe`",
+          "body": "Nếu Windows SmartScreen hiện cảnh báo, bấm *More info → Run anyway*."
+        },
+        {
+          "title": "Làm theo trình cài đặt",
+          "body": "Bộ cài đã đóng gói sẵn `ffmpeg.exe` bên trong và tự tạo biểu tượng trên Desktop cùng Start Menu."
+        },
+        {
+          "title": "Mở Auto Livestream 24/7",
+          "body": "Thêm nguồn video ở **Library** hoặc chọn tệp trên máy trong **Streams**, dán Stream Key và bấm **Start** để lên sóng."
+        }
+      ],
+      "reqs": [
+        {
+          "label": "Hệ điều hành",
+          "value": "Windows 10 / 11 · 64-bit"
+        },
+        {
+          "label": "Đi kèm",
+          "value": "FFmpeg Bundled Runtime · RTMP Watchdog"
+        },
+        {
+          "label": "Nguồn phát",
+          "value": "Google Drive Playlists · Local MP4/MKV Loop"
+        },
+        {
+          "label": "Cập nhật",
+          "value": "1-Click Auto-Update trên thanh Header"
+        }
+      ],
+      "guideLink": "Xem hướng dẫn có ảnh →"
+    },
+    "rail": {
+      "top": "Giới thiệu",
+      "pipeline": "Cách hoạt động",
+      "features": "Tính năng",
+      "guide": "Hướng dẫn",
+      "video": "Video",
+      "faq": "Hỏi đáp",
+      "download": "Tải về",
+      "chapters": "Các chương",
+      "steps": "Tất cả các bước",
+      "chapterSteps": "Các bước",
+      "allChapters": "← Tất cả chương"
+    }
+  },
+  "en": {
+    "meta": {
+      "title": "Auto Livestream 24/7 — Multi-Channel YouTube RTMP Broadcasting from Google Drive & Local Disk on Windows",
+      "description": "Auto Livestream 24/7 runs multiple concurrent 24/7 YouTube RTMP streams from Google Drive playlists or local disk folders with bundled FFmpeg, seamless looping, and backup RTMP failover.",
+      "ogTitle": "Auto Livestream 24/7 — Continuous RTMP Broadcast Console for Windows",
+      "ogDescription": "Stream multiple 24/7 YouTube channels from Google Drive & local files with bundled FFmpeg, scheduling, and backup RTMP failover."
+    },
+    "hero": {
+      "pill": "Windows · 24/7 YouTube RTMP · Google Drive & Local · Bundled FFmpeg",
+      "title": "Run your entire fleet of",
+      "titleEm": "24/7 livestreams without interruption",
+      "lead": "Connect video playlists from Google Drive or local disk, loop tracks sequentially or randomly, fail over automatically to backup RTMP servers, and monitor every FFmpeg stream in one lightweight console.",
+      "primary": "Download Auto Livestream 24/7 (.exe)",
+      "secondary": "Read the guide",
+      "stepsSuffix": "steps"
+    },
+    "stats": [
+      {
+        "text": "24/7",
+        "label": "continuous seamless playlist looping"
+      },
+      {
+        "text": "Drive + Local",
+        "label": "cloud & local disk media sources"
+      },
+      {
+        "text": "Backup RTMP",
+        "label": "automatic ingest failover"
+      },
+      {
+        "count": 100,
+        "suffix": "%",
+        "label": "FFmpeg bundled out of the box"
+      }
+    ],
+    "pipelineHead": {
+      "eyebrow": "How it works",
+      "title": "Three simple steps.",
+      "titleEm": "On air 24/7.",
+      "lead": "Prepare media in Library, assign an RTMP key in Streams, and let the bundled FFmpeg watchdog keep your broadcast running around the clock."
+    },
+    "pipelineNodes": [
+      {
+        "body": "Add local videos or scan Google Drive folders in the Library tab; probe resolution and duration with FFmpeg.",
+        "out": "Assign media to a channel →"
+      },
+      {
+        "body": "Paste your masked RTMP Stream Key, pick Sequential or Random looping, and click Start or schedule an auto-start time.",
+        "out": "Broadcast 24/7 →"
+      },
+      {
+        "body": "Monitor live FPS/bitrate telemetry in the History / Console rail with automatic Backup RTMP failover.",
+        "out": "Always on air ✓"
+      }
+    ],
+    "featuresHead": {
+      "eyebrow": "Features",
+      "title": "Low CPU footprint,",
+      "titleEm": "round-the-clock reliability.",
+      "lead": "Purpose-built for 24/7 Lofi music, ambience, documentary, and radio channels without the overhead of heavy scene compositors."
+    },
+    "guideHead": {
+      "eyebrow": "Quick guide",
+      "title": "From install to",
+      "titleEm": "your first 24/7 broadcast.",
+      "lead": "Scroll to walk through each screen — every screenshot comes from the app itself.",
+      "more": "See all {n} steps →"
+    },
+    "videoHead": {
+      "eyebrow": "Video tutorial",
+      "title": "Watch once,",
+      "titleEm": "go live in minutes.",
+      "lead": "Step-by-step walkthrough of Streams, Drive Library, and System."
+    },
+    "faqHead": {
+      "eyebrow": "FAQ",
+      "title": "Frequently asked questions"
+    },
+    "cta": {
+      "title": "Ready to broadcast 24/7?",
+      "body": "Windows 64-bit installer with FFmpeg bundled inside. Install in seconds, paste your Stream Key, and go live immediately.",
+      "primary": "Download Auto Livestream 24/7",
+      "secondary": "Install guide"
+    },
+    "guidePage": {
+      "title": "Auto Livestream 24/7 guide (Streams, Drive Library, System) — step by step, with real screenshots",
+      "description": "Step-by-step Auto Livestream 24/7 guide: install, configure RTMP channels, connect Google Drive or local playlists, and monitor 24/7 FFmpeg logs.",
+      "ogTitle": "Auto Livestream 24/7 guide",
+      "eyebrow": "Guide",
+      "stepsSuffix": "steps",
+      "h1": "Learn Auto Livestream 24/7",
+      "h1Em": "in five minutes.",
+      "lead": "Three short chapters in the order you'll use them: Streams, Drive Library, and System.",
+      "videoEyebrow": "Full video",
+      "videoTitle": "The whole tour in a few minutes",
+      "videoLead": "",
+      "stepsEyebrow": "All steps",
+      "stepsTitle": "The whole journey,",
+      "stepsTitleEm": "on one page."
+    },
+    "downloadPage": {
+      "title": "Download Auto Livestream 24/7 (YouTube RTMP · Google Drive · FFmpeg) for Windows",
+      "description": "Get the latest Auto Livestream 24/7 installer for Windows 10/11 64-bit. FFmpeg included, 24/7 looping from Google Drive & local disk, with 1-click auto-updates.",
+      "h1": "Download Auto Livestream 24/7",
+      "latest": "Latest release",
+      "primary": "Download installer (.exe)",
+      "all": "All versions",
+      "note": "The file downloads straight from GitHub Releases with SHA-256 verification and supports 1-click in-app auto-updates.",
+      "install": [
+        {
+          "title": "Run `P0009-Auto-Livestream-Setup-….exe`",
+          "body": "If Windows SmartScreen warns you, click *More info → Run anyway*."
+        },
+        {
+          "title": "Follow the installer",
+          "body": "Automatically unpacks the bundled `ffmpeg.exe` engine and creates Desktop and Start Menu shortcuts."
+        },
+        {
+          "title": "Open Auto Livestream 24/7",
+          "body": "Add video sources in **Library** or pick local files in **Streams**, paste your Stream Key, and click **Start**."
+        }
+      ],
+      "reqs": [
+        {
+          "label": "System",
+          "value": "Windows 10 / 11 · 64-bit"
+        },
+        {
+          "label": "Included",
+          "value": "FFmpeg Bundled Runtime · RTMP Watchdog"
+        },
+        {
+          "label": "Media Sources",
+          "value": "Google Drive Playlists · Local MP4/MKV Loop"
+        },
+        {
+          "label": "Updates",
+          "value": "1-Click Header Auto-Update"
+        }
+      ],
+      "guideLink": "See the illustrated guide →"
+    },
+    "rail": {
+      "top": "Overview",
+      "pipeline": "How it works",
+      "features": "Features",
+      "guide": "Guide",
+      "video": "Video",
+      "faq": "FAQ",
+      "download": "Download",
+      "chapters": "Chapters",
+      "steps": "All steps",
+      "chapterSteps": "Steps",
+      "allChapters": "← All chapters"
+    }
+  }
+}
