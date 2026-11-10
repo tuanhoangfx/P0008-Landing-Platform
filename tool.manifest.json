@@ -49,9 +49,9 @@
       "gate"
     ],
     "latestPublished": {
-      "tag": "v2.1.8",
-      "url": "https://github.com/tuanhoangfx/P0008-Landing-Platform/releases/tag/v2.1.8",
-      "publishedAt": "2026-10-28T17:14:49.267Z"
+      "tag": "v2.1.26",
+      "url": "https://github.com/tuanhoangfx/P0008-Landing-Platform/releases/tag/v2.1.26",
+      "publishedAt": "2026-11-10T22:34:49.282Z"
     }
   },
   "ship": {
@@ -79,9 +79,9 @@
   },
   "versions": {
     "current": "2.1.26",
-    "latestPublished": "2.1.8"
+    "latestPublished": "2.1.26"
   },
-  "manifestUpdatedAt": "2026-11-10T21:21:10.110Z",
+  "manifestUpdatedAt": "2026-11-10T22:34:49.282Z",
   "commands": {
     "dev": "pnpm dev",
     "build": "pnpm build:home",

@@ -6,6 +6,7 @@
 - Timestamp: 2026-11-11 04:21 (UTC+7)
 - Type: Patch
 - Status: Verified
+- Release: https://ldp.infi28.com
 
 ### Changes
 

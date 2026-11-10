@@ -1,6 +1,21 @@
 {
-  "generatedAt": "2026-11-09T11:22:55.425Z",
+  "generatedAt": "2026-11-10T22:34:50.423Z",
   "entries": [
+    {
+      "version": "2.1.26",
+      "date": "2026-11-11",
+      "at": "2026-11-11T04:21:00+07:00",
+      "title": "Sync companion landing sites & shared Hub-UI directory chrome",
+      "bullets": [
+        "Sync stealth/livestream/sync/videolab landing site assets, LdpDirectoryScreen section groups, and shared Hub-UI updates"
+      ],
+      "kind": "improve",
+      "userTitle": "Sync companion landing sites & shared Hub-UI directory chrome",
+      "userSummary": "",
+      "userHighlights": [
+        "Sync stealth livestream sync videolab landing site assets, Ldp Directory Screen section groups, a…"
+      ]
+    },
     {
       "version": "2.1.25",
       "date": "2026-11-09",
@@ -164,21 +179,6 @@
       "userSummary": "",
       "userHighlights": [
         "Keep Search and Toolbar on Row 1 on mobile and cap default unselected Row 2 filters to 2."
-      ]
-    },
-    {
-      "version": "2.1.14",
-      "date": "2026-10-29",
-      "at": "2026-10-29T22:23:00+07:00",
-      "title": "Mobile FilterBar 2-row searchbar + distinct semantic filter icons",
-      "bullets": [
-        "Sync Hub-UI mobile FilterBar 2-row search + Display icon row, hidden tab header meta, and distinct semantic filter trigger icons."
-      ],
-      "kind": "improve",
-      "userTitle": "Mobile Filter Bar 2-row searchbar + distinct semantic filter icons",
-      "userSummary": "",
-      "userHighlights": [
-        "Sync Hub-UI mobile Filter Bar 2-row search + Display icon row, hidden tab header meta, and distin…"
       ]
     }
   ]
