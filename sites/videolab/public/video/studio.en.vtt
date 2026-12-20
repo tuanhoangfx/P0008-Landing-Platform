@@ -1,0 +1,53 @@
+WEBVTT
+
+1
+00:00:00.350 --> 00:00:05.040
+Chapter one: Studio — turn images and a script into a narrated video.
+
+2
+00:00:06.117 --> 00:00:08.625
+Open Settings to pick your aspect ratio.
+
+3
+00:00:08.575 --> 00:00:14.495
+Here we select 9:16 for vertical video, and Fit mode so slide durations automatically match the voiceover.
+
+4
+00:00:15.617 --> 00:00:18.597
+Click Upload to import images into your library.
+
+5
+00:00:18.547 --> 00:00:24.396
+Video Lab accepts PNG, JPG, and WebP files — or you can import an entire folder at once.
+
+6
+00:00:25.495 --> 00:00:28.558
+Select all images, then click Add to Keyframe.
+
+7
+00:00:28.508 --> 00:00:32.328
+Each image becomes a scene on the timeline in exact order.
+
+8
+00:00:33.429 --> 00:00:35.796
+Paste your narration into the Script panel.
+
+9
+00:00:35.746 --> 00:00:39.791
+Video Lab automatically counts words and estimates the spoken duration for you.
+
+10
+00:00:40.907 --> 00:00:42.932
+Search and choose a voiceover model.
+
+11
+00:00:42.882 --> 00:00:47.398
+Over 300 neural voices across dozens of languages are built in — here we pick Vietnamese Hoai My.
+
+12
+00:00:48.629 --> 00:00:50.182
+Click Export.
+
+13
+00:00:50.132 --> 00:00:55.899
+Video Lab synthesizes the voiceover, aligns every scene, and exports a ready-to-publish MP4 file.

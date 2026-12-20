@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.220 --> 00:00:05.680
+Chương ba: Quản lý tiện ích mở rộng E0001, E0002, sao lưu dữ liệu và tự động cập nhật một chạm.
+
+2
+00:00:06.454 --> 00:00:15.675
+Mục System Extensions tích hợp sẵn tiện ích E0001 hiển thị nhãn hồ sơ và E0002 đồng bộ Cookie, mã 2FA với Data Box P0020.
+
+3
+00:00:16.458 --> 00:00:23.929
+Cuối cùng, mục System Backup giúp sao lưu toàn bộ cấu hình hồ sơ, kiểm tra sức khỏe nhân trình duyệt và lấy link cập nhật phiên bản mới một chạm ngay trên thanh tiêu đề.

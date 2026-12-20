@@ -3,7 +3,7 @@
  * Scaffold a site on the shared engine (the only supported way to start a product landing).
  *
  *   node Tool/P0008-Landing-Platform/scripts/new-site.mjs --id sync --name "Folder Sync" \
- *     --product P0009 --origin https://sync.infi.io.vn [--base /intro/] [--template product-guide] \
+ *     --product P0009 --origin https://sync.infi28.com [--base /intro/] [--template product-guide] \
  *     [--mount] [--registry-key P0009-INTRO]
  *
  * --mount: the domain root is already the product's own app (another registry entry). The site is

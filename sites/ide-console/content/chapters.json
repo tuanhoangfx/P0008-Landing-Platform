@@ -1,0 +1,35 @@
+[
+  {
+    "id": "accounts",
+    "order": 0,
+    "color": "#a78bfa",
+    "title_vi": "Kho Tài khoản & Stealth OAuth",
+    "kicker_vi": "Bắt đầu",
+    "summary_vi": "Cài đặt IDE Console, gom hơn 200 tài khoản Antigravity, Cursor, Claude Code, Gemini CLI và Codex Gateway vào một bảng điều khiển mã hóa AES-256-GCM kèm điểm sức khỏe healthScore 0–100.",
+    "title_en": "Unified Vault & Stealth OAuth",
+    "kicker_en": "Get started",
+    "summary_en": "Install IDE Console and unify 200+ Antigravity, Cursor, Claude Code, Gemini CLI, and Codex Gateway accounts into an AES-256-GCM encrypted directory with composite 0–100 healthScore ranking."
+  },
+  {
+    "id": "quota",
+    "order": 1,
+    "color": "#38bdf8",
+    "title_vi": "Hạn mức 5h/Tuần & 9Router",
+    "kicker_vi": "Giám sát & Điều phối",
+    "summary_vi": "Thăm dò hạn mức thực tế 3 bước Google CloudCode và OpenAI Codex wham/usage theo yêu cầu, kích hoạt cửa sổ làm mới 5 giờ bằng 1-token SSE và cân bằng thứ tự ưu tiên failover trên 9Router.",
+    "title_en": "5h/Weekly Quota & 9Router",
+    "kicker_en": "Telemetry & Routing",
+    "summary_en": "Probe 3-stage Google CloudCode and OpenAI Codex wham/usage windows on demand, trigger 5-hour quota reset windows via 1-token SSE pings, and rebalance 9Router failover priorities."
+  },
+  {
+    "id": "sessions",
+    "order": 2,
+    "color": "#34d399",
+    "title_vi": "Chuyển phiên & Cổng Upstream",
+    "kicker_vi": "Vận hành Đa IDE",
+    "summary_vi": "Chuyển phiên đăng nhập trực tiếp vào SQLite state.vscdb / ~/.codex/auth.json trong dưới 300ms, đồng bộ bộ kỹ năng đa IDE và kiểm duyệt bản cập nhật giao thức CRITICAL_SYSTEM_ONLY.",
+    "title_en": "Session Switch & Upstream Gate",
+    "kicker_en": "Multi-IDE Ops",
+    "summary_en": "Inject active sessions into SQLite state.vscdb and ~/.codex/auth.json in under 300ms, mirror cross-IDE skills/MCP configs, and audit CRITICAL_SYSTEM_ONLY upstream protocol commits."
+  }
+]

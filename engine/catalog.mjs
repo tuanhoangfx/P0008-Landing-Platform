@@ -15,6 +15,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { build } from "vite";
 import { createContent, esc, sectionsOf } from "./render.mjs";
+import { probeDuration } from "./recorder/media.mjs";
 import { makeShotVariants } from "./shots.mjs";
 import { baseViteConfig, latestRelease, listSites, loadSite, pageFor, platformRoot, sectionsDir, sitePlugin, versionOf } from "./site.mjs";
 
@@ -150,8 +151,27 @@ const rel = (p) => path.relative(platformRoot, p).replace(/\\/g, "/");
 const siteRows = sites.map((s) => {
   const content = path.join(s.dir, "content");
   const landing = readOpt(path.join(content, "landing.json"), {});
+  const chapterList = readOpt(path.join(content, "chapters.json"), []);
   const url = s.config.origin + s.base;
   const langs = s.config.langs ?? ["vi"];
+  const videoDir = path.join(s.dir, "public", "video");
+  const tutorialMp4 = path.join(videoDir, "tutorial.mp4");
+  const hasTutorialVideo = fs.existsSync(tutorialMp4) && fs.statSync(tutorialMp4).size > 10_000;
+  const tutorialMeta = readOpt(path.join(videoDir, "tutorial.json"), null);
+  let videoDurationSec = typeof tutorialMeta?.duration === "number" ? Math.round(tutorialMeta.duration) : null;
+  if (videoDurationSec === null && hasTutorialVideo) {
+    try {
+      videoDurationSec = Math.round(probeDuration(tutorialMp4));
+    } catch {
+      videoDurationSec = null;
+    }
+  }
+  const langsVtt = langs.filter((l) => fs.existsSync(path.join(videoDir, `tutorial.${l}.vtt`)));
+  const hasChaptersVtt = fs.existsSync(path.join(videoDir, "tutorial.chapters.vtt"));
+  const hasVideoPoster = fs.existsSync(path.join(videoDir, "tutorial-poster.jpg"));
+  const chapterVideos = Array.isArray(chapterList)
+    ? chapterList.filter((ch) => ch?.id && fs.existsSync(path.join(videoDir, `${ch.id}.mp4`))).length
+    : 0;
   return {
     id: s.id,
     name: s.config.name,
@@ -165,9 +185,16 @@ const siteRows = sites.map((s) => {
     langs,
     langUrls: langs.map((l, i) => ({ lang: l, url: i === 0 ? url : `${url}${l}/` })),
     steps: count(readOpt(path.join(content, "steps.json"), [])),
-    chapters: count(readOpt(path.join(content, "chapters.json"), [])),
+    chapters: count(chapterList),
     features: count(readOpt(path.join(content, "features.json"), [])),
     faq: count(readOpt(path.join(content, "faq.json"), [])),
+    hasTutorialVideo,
+    videoDurationSec,
+    langsVtt,
+    hasChaptersVtt,
+    hasVideoPoster,
+    chapterVideos,
+    videoUrl: hasTutorialVideo ? `${url}video/tutorial.mp4` : null,
     lead: landing.en?.hero?.lead ?? landing.vi?.hero?.lead ?? "",
     ogImage: `${url}og.png`,
     devPort: s.config.devPort ?? null,

@@ -1,0 +1,99 @@
+{
+  "at": "2026-11-12T09:41:29.901Z",
+  "duration": 97.85,
+  "chapters": [
+    {
+      "start": 0,
+      "text": "Giới thiệu"
+    },
+    {
+      "start": 9.8,
+      "text": "Cài đặt & Hồ sơ"
+    },
+    {
+      "start": 34.947,
+      "text": "Workflow & Store"
+    },
+    {
+      "start": 55.954,
+      "text": "Extensions & Backup"
+    },
+    {
+      "start": 90.393,
+      "text": "Tải về"
+    }
+  ],
+  "perChapter": {
+    "install": 25.15,
+    "workflows": 21.01,
+    "system": 34.44
+  },
+  "segments": [
+    {
+      "kind": "intro",
+      "id": "intro",
+      "dur": 9.8,
+      "clicks": 0
+    },
+    {
+      "kind": "chapter",
+      "id": "install",
+      "dur": 4.75,
+      "clicks": 0
+    },
+    {
+      "kind": "scene",
+      "id": "profiles-overview",
+      "dur": 9.93,
+      "clicks": 0
+    },
+    {
+      "kind": "scene",
+      "id": "profile-modal",
+      "dur": 10.47,
+      "clicks": 1
+    },
+    {
+      "kind": "chapter",
+      "id": "workflows",
+      "dur": 5.01,
+      "clicks": 0
+    },
+    {
+      "kind": "scene",
+      "id": "workflow-editor",
+      "dur": 8.63,
+      "clicks": 1
+    },
+    {
+      "kind": "scene",
+      "id": "workflow-store",
+      "dur": 7.37,
+      "clicks": 1
+    },
+    {
+      "kind": "chapter",
+      "id": "system",
+      "dur": 6.23,
+      "clicks": 0
+    },
+    {
+      "kind": "scene",
+      "id": "system-extensions",
+      "dur": 10,
+      "clicks": 1
+    },
+    {
+      "kind": "scene",
+      "id": "system-backup",
+      "dur": 18.2,
+      "clicks": 1
+    },
+    {
+      "kind": "outro",
+      "id": "outro",
+      "dur": 7.46,
+      "clicks": 0
+    }
+  ]
+}

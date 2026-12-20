@@ -1,0 +1,169 @@
+WEBVTT
+
+1
+00:00:00.350 --> 00:00:01.679
+Welcome!
+
+2
+00:00:01.629 --> 00:00:06.665
+This is Video Lab — an all-in-one desktop studio that brings your entire video production pipeline into one window.
+
+3
+00:00:06.665 --> 00:00:12.313
+Over the next few minutes, we will walk through all three workspaces: Studio, Mixer, and Encode.
+
+4
+00:00:13.426 --> 00:00:16.866
+First, open Video Lab right after installation.
+
+5
+00:00:17.928 --> 00:00:21.215
+On the left is the navigation sidebar with the three main workspaces.
+
+6
+00:00:21.165 --> 00:00:26.684
+Every workspace follows the same clean split: a spacious canvas in the center, and the Settings rail on the right.
+
+7
+00:00:27.795 --> 00:00:32.485
+Chapter one: Studio — turn images and a script into a narrated video.
+
+8
+00:00:33.561 --> 00:00:36.069
+Open Settings to pick your aspect ratio.
+
+9
+00:00:36.019 --> 00:00:41.939
+Here we select 9:16 for vertical video, and Fit mode so slide durations automatically match the voiceover.
+
+10
+00:00:43.061 --> 00:00:46.041
+Click Upload to import images into your library.
+
+11
+00:00:45.991 --> 00:00:51.840
+Video Lab accepts PNG, JPG, and WebP files — or you can import an entire folder at once.
+
+12
+00:00:52.939 --> 00:00:56.002
+Select all images, then click Add to Keyframe.
+
+13
+00:00:55.952 --> 00:00:59.772
+Each image becomes a scene on the timeline in exact order.
+
+14
+00:01:00.873 --> 00:01:03.240
+Paste your narration into the Script panel.
+
+15
+00:01:03.190 --> 00:01:07.235
+Video Lab automatically counts words and estimates the spoken duration for you.
+
+16
+00:01:08.351 --> 00:01:10.376
+Search and choose a voiceover model.
+
+17
+00:01:10.326 --> 00:01:14.842
+Over 300 neural voices across dozens of languages are built in — here we pick Vietnamese Hoai My.
+
+18
+00:01:16.073 --> 00:01:17.626
+Click Export.
+
+19
+00:01:17.576 --> 00:01:23.343
+Video Lab synthesizes the voiceover, aligns every scene, and exports a ready-to-publish MP4 file.
+
+20
+00:01:24.463 --> 00:01:29.731
+Chapter two: Mixer — batch-combine Intro, Main, and Outro clips into dozens of unique videos.
+
+21
+00:01:30.803 --> 00:01:33.194
+Switch to Mixer and click New.
+
+22
+00:01:33.144 --> 00:01:37.825
+Add your Intro, Outro, and Main clips — organized cleanly into separate tabs.
+
+23
+00:01:47.070 --> 00:01:48.387
+Save the pool.
+
+24
+00:01:48.337 --> 00:01:52.972
+Video Lab immediately inspects each clip's duration, resolution, and codec format.
+
+25
+00:01:54.068 --> 00:02:02.850
+In the Setting rail, pick sequential or random mixing, how many Main clips per video, total output count, and parallel worker threads.
+
+26
+00:02:11.987 --> 00:02:13.422
+Click Start.
+
+27
+00:02:13.372 --> 00:02:18.007
+Videos render in parallel with real-time per-row progress right inside the Output table.
+
+28
+00:02:19.105 --> 00:02:20.187
+Done!
+
+29
+00:02:20.137 --> 00:02:22.908
+Every row is a finished video file.
+
+30
+00:02:22.908 --> 00:02:27.943
+Run logs stay in the History panel, while full FFmpeg diagnostics live in Console.
+
+31
+00:02:29.072 --> 00:02:35.106
+Click any row to inspect the exact source clips used, mix mode, and render time for that output.
+
+32
+00:02:36.172 --> 00:02:41.086
+Chapter three: Encode — normalize any batch of clips to a single social-ready standard.
+
+33
+00:02:42.139 --> 00:02:46.086
+In Encode, click New and select the clips you want to standardize.
+
+34
+00:02:50.340 --> 00:02:57.648
+In the Setting rail, choose a target profile — such as vertical 9:16 — parallel worker count, and output folder.
+
+35
+00:03:00.048 --> 00:03:01.483
+Click Start.
+
+36
+00:03:01.433 --> 00:03:06.905
+When a dedicated GPU is available, Video Lab automatically accelerates encoding on hardware.
+
+37
+00:03:08.006 --> 00:03:13.581
+Once finished, Video Lab summarizes the batch and lets you open the output folder or stay on Encode.
+
+38
+00:03:25.119 --> 00:03:29.809
+Every clip now shares identical frame rate, resolution, and audio specs — zero freezes when splicing.
+
+39
+00:03:30.869 --> 00:03:33.295
+Finally, here is the System screen.
+
+40
+00:03:34.370 --> 00:03:41.312
+The System screen reports live worker status, FFmpeg readiness, and hardware GPU encoders at a glance.
+
+41
+00:03:42.376 --> 00:03:44.000
+And that is it!
+
+42
+00:03:43.950 --> 00:03:51.273
+Download Video Lab and explore the full guide at videolab.infi28.com. Happy creating!

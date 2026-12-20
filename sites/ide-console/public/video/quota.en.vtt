@@ -1,0 +1,9 @@
+WEBVTT
+
+1
+00:00:00.220 --> 00:00:03.611
+Chapter 2: Live 5h/Weekly Quota Telemetry & 9Router Failover.
+
+2
+00:00:04.031 --> 00:00:29.411
+Probe live quota across all 5 IDE platforms or fire a 1-token SSE ping to start the 5h reset window.

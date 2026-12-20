@@ -1,7 +1,7 @@
 {
   "name": "p0008-landing-platform",
   "private": true,
-  "version": "2.1.26",
+  "version": "2.1.39",
   "type": "module",
   "description": "P0008 Landing Platform — one static-site engine for every product landing + guide (sites/<id>/), plus the Hub-UI admin at ldp.infi.io.vn.",
   "scripts": {
@@ -11,6 +11,7 @@
     "build": "node scripts/build-all.mjs",
     "build:home": "node scripts/build-home.mjs",
     "typecheck": "node node_modules/typescript/bin/tsc --noEmit",
+    "deadcode": "node ../P0020-Data-Box/node_modules/knip/bin/knip.js --no-config-hints",
     "lint": "node scripts/audit-sites.mjs",
     "new-site": "node scripts/new-site.mjs",
     "audit": "node scripts/audit-sites.mjs",

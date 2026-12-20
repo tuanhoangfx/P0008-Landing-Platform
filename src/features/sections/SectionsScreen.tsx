@@ -1,5 +1,5 @@
 import { useCallback, useMemo } from "react";
-import { Blocks, ExternalLink, FileCode2 } from "lucide-react";
+import { Blocks, FileCode2 } from "lucide-react";
 import {
   HubBulkActionButton,
   HubDirectoryCardHeader,
@@ -108,7 +108,7 @@ export function SectionsScreen({
     <LdpDirectoryScreen<CatalogSection, SectionColumnKey>
       screen="sections"
       tabActive={tabActive}
-      title="Sections"
+      title="Section"
       titleIcon={Blocks}
       titleEmojiGlyph="🧩"
       titleIconClass="text-emerald-300"
@@ -138,7 +138,7 @@ export function SectionsScreen({
           {
             key: "open-preview",
             label: "Open preview",
-            icon: ExternalLink,
+            emoji: "↗️",
             disabled: !target,
             title: target ? `Open ${target.previewUrl} in a new tab` : "Select a section",
             onClick: () => target && openPreview(target),
@@ -186,7 +186,7 @@ function SectionRail({ row }: { row: CatalogSection | null }) {
       subtitle={row.title}
       actions={
         <HubBulkActionButton
-          icon={<ExternalLink size={14} aria-hidden />}
+          icon={<span className="inline-flex text-[13px] leading-none" aria-hidden>↗️</span>}
           label="Open preview"
           title={`Open ${row.previewUrl} in a new tab`}
           tone="emerald"
@@ -198,7 +198,7 @@ function SectionRail({ row }: { row: CatalogSection | null }) {
       <div className="ldp-rail__scroll hub-split-scroll">
         <LdpScaledFrame src={row.previewUrl} title={`${row.name} preview`} className="ldp-preview" />
         <LdpRailSection title="📝 Description">
-          <p className="ldp-rail__text">{row.description || "—"}</p>
+          <p className="ldp-rail__text">{row.description || null}</p>
         </LdpRailSection>
         <LdpRailSection title="📌 Facts">
           <LdpRailFacts

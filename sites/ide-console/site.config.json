@@ -1,0 +1,32 @@
+{
+  "$schema": "../../engine/site.schema.json",
+  "id": "ide-console",
+  "name": "IDE Console",
+  "product": "P0010",
+  "registryKey": "P0010-SITE",
+  "template": "product-guide",
+  "origin": "https://ide.infi28.com",
+  "base": "/intro/",
+  "langs": [
+    "vi",
+    "en"
+  ],
+  "devPort": 3112,
+  "appVersionFrom": "Tool/P0010-IDE-Console/package.json",
+  "releases": {
+    "repo": "tuanhoangfx/IDE-Console",
+    "asset": "Setup.*\\.exe$"
+  },
+  "copy": {
+    "vi": {
+      "heroAlt": "IDE Console — quản trị tài khoản OAuth2, hạn mức CloudCode/Codex & chuyển phiên 1 chạm cho Antigravity, Cursor, Claude Code, Gemini CLI và Codex Gateway",
+      "footNote": "IDE Console chạy hoàn toàn cục bộ trên máy tính của bạn với kho khóa mã hóa AES-256-GCM riêng, kết nối trực tiếp state.vscdb, ~/.codex/auth.json, Stealth Browser (P0003), Data Box (P0020) và 9Router.",
+      "downloadNote": "Bộ cài Windows 64-bit, kèm Host API :6012 cục bộ & tự động cập nhật 1 chạm qua GitHub Releases"
+    },
+    "en": {
+      "heroAlt": "IDE Console — multi-IDE OAuth2 vault, CloudCode/Codex quota telemetry & 1-click session switching for Antigravity, Cursor, Claude Code, Gemini CLI, and Codex Gateway",
+      "footNote": "IDE Console runs 100% locally on your workstation with an AES-256-GCM encrypted store, bridging state.vscdb, ~/.codex/auth.json, Stealth Browser (P0003), Data Box (P0020), and 9Router.",
+      "downloadNote": "Windows 64-bit installer, bundled local Host API :6012 & 1-click GitHub Releases auto-update included"
+    }
+  }
+}

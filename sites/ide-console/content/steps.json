@@ -1,0 +1,98 @@
+[
+  {
+    "id": "accounts-overview",
+    "chapter": "accounts",
+    "order": 0,
+    "title_vi": "Hợp nhất toàn bộ tài khoản AI IDE cùng điểm sức khỏe healthScore",
+    "body_vi": "Màn hình **Accounts** tự động đồng bộ kho khóa `~/.antigravity_cockpit` (mã hóa `AES-256-GCM`), đối chiếu hai chiều với **Data Box (P0020)** và gắn nhãn hồ sơ **Stealth Browser (P0003)**. Cột **Health** tính điểm tổng hợp `0–100` để bạn chọn hoặc bấm **Auto-Switch Best** thay tài khoản khỏe nhất ngay lập tức.",
+    "title_en": "Unify every AI IDE account with composite healthScore ranking",
+    "body_en": "The **Accounts** workspace syncs your `AES-256-GCM` encrypted `~/.antigravity_cockpit` vault, cross-links **Data Box (P0020)** metadata and **Stealth Browser (P0003)** profile codes, and ranks every account from `0–100` for instant **Auto-Switch Best** failover.",
+    "shot": "shots/accounts-overview.webp",
+    "highlight": {
+      "x": 12.4,
+      "y": 25.3,
+      "w": 84.1,
+      "h": 71.8
+    }
+  },
+  {
+    "id": "account-detail-modal",
+    "chapter": "accounts",
+    "order": 1,
+    "title_vi": "Kiểm tra chi tiết hạn mức mô hình & liên kết P0020 trong Modal Layout-3",
+    "body_vi": "Nhấp vào bất kỳ dòng nào để mở **Account Detail Modal**: xem hạng gói (`Ultra / Pro / Plus`), phần trăm hạn mức còn lại của từng mô hình Claude / Gemini / Codex, mã kho **P0020 Vault** và nút thao tác nhanh **Switch Active Session**, **Probe Quota** hoặc **Enroll via Stealth**.",
+    "title_en": "Inspect per-model quota & P0020 Vault links in the Layout-3 Modal",
+    "body_en": "Click any row to open the **Account Detail Modal**: review plan tiers (`Ultra / Pro / Plus`), remaining Claude / Gemini / Codex model percentages, **P0020 Vault** links, and one-click actions for **Switch Active Session**, **Probe Quota**, or **Enroll via Stealth**.",
+    "shot": "shots/account-detail-modal.webp",
+    "highlight": {
+      "x": 17,
+      "y": 14.4,
+      "w": 66,
+      "h": 71.1
+    }
+  },
+  {
+    "id": "stealth-enroll-dialog",
+    "chapter": "accounts",
+    "order": 2,
+    "title_vi": "Nạp phiên OAuth PKCE nền từ hồ sơ Stealth không cần nhập mật khẩu",
+    "body_vi": "Bấm **Stealth Enroll** trên thanh công cụ và nhập `<platform>:<profile>` (ví dụ `antigravity:0022` hoặc `codex:0028`). IDE Console mở hồ sơ CloakBrowser ở chế độ nền (`headless`), hoàn tất luồng OAuth2 / PKCE `S256` bằng phiên đã đăng nhập sẵn và lưu thẳng `refresh_token` vào kho mã hóa.",
+    "title_en": "Zero-password headless OAuth PKCE enrollment from Stealth profiles",
+    "body_en": "Click **Stealth Enroll** in the toolbar and enter `<platform>:<profile>` (such as `antigravity:0022` or `codex:0028`). IDE Console launches the signed-in CloakBrowser profile headlessly, completes OAuth2 / PKCE `S256` exchange, and stores the `refresh_token` in your encrypted vault.",
+    "shot": "shots/stealth-enroll-dialog.webp",
+    "highlight": {
+      "x": 34.3,
+      "y": 40.3,
+      "w": 31.5,
+      "h": 19.4
+    }
+  },
+  {
+    "id": "quota-workspace",
+    "chapter": "quota",
+    "order": 3,
+    "title_vi": "Thăm dò hạn mức CloudCode & Codex 5h/Tuần kèm 1-Token SSE Wakeup",
+    "body_vi": "Chuyển sang tab **Quota** để theo dõi thời điểm đặt lại hạn mức (`Reset Window`) của từng tài khoản. Bấm **Probe** để đọc trực tiếp hạn mức 3 bước CloudCode hoặc `wham/usage` (`5h Session` & `Weekly`) của Codex, hoặc bấm **Wakeup Pool** gửi 1-token SSE khởi động sớm chu kỳ làm mới 5 giờ.",
+    "title_en": "Probe live CloudCode & Codex 5h/Weekly windows + 1-Token SSE Wakeup",
+    "body_en": "Switch to **Quota** to track exact model reset countdowns. Click **Probe** to query 3-stage CloudCode or OpenAI Codex `wham/usage` (`5h Session` & `Weekly`) telemetry on demand, or click **Wakeup Pool** to fire a 1-token SSE ping that starts the 5-hour reset timer early.",
+    "shot": "shots/quota-workspace.webp",
+    "highlight": {
+      "x": 12.4,
+      "y": 25.0,
+      "w": 64.2,
+      "h": 72.5
+    }
+  },
+  {
+    "id": "sessions-workspace",
+    "chapter": "sessions",
+    "order": 4,
+    "title_vi": "Giám sát 7 Runtime trực tiếp & Cân bằng tải 9Router tự động",
+    "body_vi": "Tab **Sessions** hiển thị thời gian thực tài khoản đang hoạt động bên trong **Antigravity IDE**, **Cursor IDE** (`state.vscdb`), **Claude Code**, **Gemini CLI**, **Codex CLI** (`~/.codex/auth.json`), **Codex Local Gateway** và **9Router :20128** — kèm nút đồng bộ cấu hình Skills/MCP đa IDE 1 chạm.",
+    "title_en": "Monitor 7 live runtimes & rebalance 9Router failover priorities",
+    "body_en": "The **Sessions** tab surfaces real-time active accounts across **Antigravity IDE**, **Cursor IDE** (`state.vscdb`), **Claude Code**, **Gemini CLI**, **Codex CLI** (`~/.codex/auth.json`), **Codex Local Gateway**, and **9Router :20128** — plus 1-click cross-IDE Skills & MCP synchronization.",
+    "shot": "shots/sessions-workspace.webp",
+    "highlight": {
+      "x": 12.4,
+      "y": 25.0,
+      "w": 85.8,
+      "h": 31.5
+    }
+  },
+  {
+    "id": "upstream-gate",
+    "chapter": "sessions",
+    "order": 5,
+    "title_vi": "Cổng lọc Upstream CRITICAL_SYSTEM_ONLY chống rác giao diện",
+    "body_vi": "Tab **Upstream** đối chiếu tự động các bản thay đổi từ nhánh gốc `jlcodes99/cockpit-tools`, chỉ giữ lại các bản vá giao thức cốt lõi (`OAuth`, `Quota`, `Protobuf vscdb`, `Crypto`) và tự động chặn toàn bộ thành phần giao diện/quảng cáo ngoại lai (`BLOAT_SKIP`).",
+    "title_en": "CRITICAL_SYSTEM_ONLY Upstream Gate blocks UI bloat automatically",
+    "body_en": "The **Upstream** tab audits commits from `jlcodes99/cockpit-tools`, surfacing only core protocol updates (`OAuth`, `Quota`, `Protobuf vscdb`, `Crypto`) while automatically blocking third-party UI bloat (`BLOAT_SKIP`).",
+    "shot": "shots/upstream-gate.webp",
+    "highlight": {
+      "x": 12.4,
+      "y": 25.0,
+      "w": 85.8,
+      "h": 56.0
+    }
+  }
+]

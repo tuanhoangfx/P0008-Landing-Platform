@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.220 --> 00:00:04.191
+Chương một: Quản lý hồ sơ trình duyệt và cấu hình Proxy, vân tay phần cứng riêng biệt.
+
+2
+00:00:04.967 --> 00:00:14.110
+Màn hình Profiles hiển thị toàn bộ danh sách hồ sơ theo nhóm, trạng thái trình duyệt đang mở, địa chỉ IP Proxy, ghi chú và bảng nhật ký History, Console theo thời gian thực ở cột bên phải.
+
+3
+00:00:14.900 --> 00:00:24.591
+Bấm vào hồ sơ hoặc nút tạo mới để gắn Proxy HTTP hoặc SOCKS5, kiểm tra địa chỉ IP đầu ra tức thì, tùy chỉnh thông số phần cứng WebGL, Canvas, múi giờ và tiện ích đi kèm.

@@ -1,0 +1,912 @@
+
+--- hidden-detach 2026-10-28T19:25:17.042Z ---
+[2m02:25:21[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m Re-optimizing dependencies because vite config has changed
+
+  [32m[1mVITE[22m v7.3.6[39m  [2mready in [0m[1m803[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://127.0.0.1:[1m3008[22m/[39m
+[2m02:49:16[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css, /@fs/E:/Dev/packages/hub-ui/src/shell/HubDashboardGrowthChart.tsx[22m
+[2m02:50:04[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mE:/Dev/packages/hub-ui/src/index.ts[22m
+[2m03:00:25[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css, /@fs/E:/Dev/packages/hub-ui/src/shell/HubListChromeHeader.tsx[22m
+[2m03:00:27[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css, /@fs/E:/Dev/packages/hub-ui/src/shell/HubListChromeHeader.tsx[22m
+[2m03:11:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mE:/Dev/packages/hub-ui/src/table/directory-sticky-columns.ts[22m
+[2m03:51:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mE:/Dev/packages/hub-ui/src/table/hub-directory-column-width-registry.ts[22m
+[2m03:51:15[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m03:51:17[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m03:51:19[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m04:03:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mE:/Dev/packages/hub-ui/src/lib/hub-brand-icons.registry.json[22m
+[2m04:04:24[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mE:/Dev/packages/hub-ui/src/lib/resolve-hub-brand-icon.ts[22m
+[2m04:04:52[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mE:/Dev/packages/hub-ui/src/index.ts[22m
+[2m04:04:55[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css, /@fs/E:/Dev/packages/hub-ui/src/shell/HubDirectoryBrandNameCell.tsx[22m
+[2m04:04:55[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css, /@fs/E:/Dev/packages/hub-ui/src/shell/HubDirectoryBrandNameCell.tsx[22m
+[2m04:05:29[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css, /@fs/E:/Dev/packages/hub-ui/src/shell/FilterBar.tsx[22m
+[2m04:05:29[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css, /@fs/E:/Dev/packages/hub-ui/src/styles/hub-mobile.css[22m
+[2m04:05:31[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css, /@fs/E:/Dev/packages/hub-ui/src/shell/FilterBar.tsx[22m
+[2m04:05:31[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css, /@fs/E:/Dev/packages/hub-ui/src/shell/FilterBar.tsx[22m
+[2m04:05:46[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css, /@fs/E:/Dev/packages/hub-ui/src/shell/FilterBar.tsx[22m
+[2m04:06:20[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css, /@fs/E:/Dev/packages/hub-ui/src/table/HubDirectoryColumnHint.tsx[22m
+[2m04:06:22[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css, /@fs/E:/Dev/packages/hub-ui/src/table/HubDirectoryColumnHint.tsx[22m
+[2m04:06:24[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css, /@fs/E:/Dev/packages/hub-ui/src/table/HubDirectoryColumnHint.tsx[22m
+[2m04:06:29[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css, /@fs/E:/Dev/packages/hub-ui/src/lib/chart-legend-label-content.tsx[22m
+[2m04:06:31[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css, /@fs/E:/Dev/packages/hub-ui/src/lib/chart-legend-label-content.tsx[22m
+[2m04:06:34[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css, /@fs/E:/Dev/packages/hub-ui/src/shell/AnalyticsCaptionHint.tsx[22m
+[2m04:06:34[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css, /@fs/E:/Dev/packages/hub-ui/src/shell/AnalyticsCaptionHint.tsx[22m
+[2m04:06:36[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css, /@fs/E:/Dev/packages/hub-ui/src/shell/AnalyticsCaptionHint.tsx[22m
+[2m04:06:37[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css, /@fs/E:/Dev/packages/hub-ui/src/shell/AnalyticsCaptionHint.tsx[22m
+[2m04:07:45[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m04:07:47[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m04:07:50[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m13:42:07[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css, /@fs/E:/Dev/packages/hub-ui/src/styles/hub-mobile.css[22m
+[2m13:42:10[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css, /@fs/E:/Dev/packages/hub-ui/src/styles/hub-mobile.css[22m
+[2m13:42:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m13:46:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mE:/Dev/packages/hub-ui/src/lib/hub-brand-icons.registry.json[22m
+[2m13:47:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m13:50:18[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mE:/Dev/packages/hub-ui/src/lib/hub-brand-icons.registry.json[22m
+[2m15:05:26[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css, /@fs/E:/Dev/packages/hub-ui/src/styles/hub-mobile.css[22m
+[2m16:08:41[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mE:/Dev/packages/hub-ui/src/shell/hub-portal-panel-position.ts[22m
+[2m16:08:41[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mE:/Dev/packages/hub-ui/src/shell/hub-portal-panel-position.ts[22m
+[2m16:08:43[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m16:08:43[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m16:08:46[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css, /@fs/E:/Dev/packages/hub-ui/src/shell/HubPeriodSelect.tsx[22m
+[2m16:08:48[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css, /@fs/E:/Dev/packages/hub-ui/src/styles/hub-mobile.css[22m
+[2m16:08:51[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m16:14:20[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mE:/Dev/packages/hub-ui/src/lib/hub-brand-icons.registry.json[22m
+[2m16:14:23[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mE:/Dev/packages/hub-ui/src/lib/hub-brand-icons.registry.json[22m
+[2m16:14:25[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mE:/Dev/packages/hub-ui/src/lib/hub-brand-icons.registry.json[22m
+[2m16:14:28[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mE:/Dev/packages/hub-ui/src/lib/hub-brand-icons.registry.json[22m
+[2m16:14:31[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mE:/Dev/packages/hub-ui/src/lib/hub-brand-icons.registry.json[22m
+[2m16:14:33[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mE:/Dev/packages/hub-ui/src/lib/hub-brand-icons.registry.json[22m
+[2m16:15:57[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css, /@fs/E:/Dev/packages/hub-ui/src/display-prefs/HubDirectoryDisplayPanel.tsx[22m
+[2m16:16:25[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m17:18:41[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/components/LdpTabHeader.tsx, /src/components/LdpSidebar.tsx[22m
+[2m17:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/all-steps/index.html[22m
+[2m17:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/download-hero/index.html[22m
+[2m17:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/cta/index.html[22m
+[2m17:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/faq/index.html[22m
+[2m17:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/guide-hero/index.html[22m
+[2m17:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/guide-video/index.html[22m
+[2m17:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/features/index.html[22m
+[2m17:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/hero/index.html[22m
+[2m17:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/guide-highlights/index.html[22m
+[2m17:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/pipeline/index.html[22m
+[2m17:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/video-tutorial/index.html[22m
+[2m17:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/not-found/index.html[22m
+[2m17:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/install-steps/index.html[22m
+[2m17:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/guide/studio/sections/chapter-cards/index.html[22m
+[2m17:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/guide/studio/sections/chapter-hero/index.html[22m
+[2m17:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/guide/studio/sections/chapter-video/index.html[22m
+[2m17:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/guide/studio/sections/chapter-steps/index.html[22m
+[2m17:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/404.html[22m
+[2m17:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/index.html[22m
+[2m17:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/guide/studio/sections/chapter-hero/index.html[22m
+[2m17:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/guide/studio/sections/chapter-video/index.html[22m
+[2m17:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/guide/studio/sections/chapter-cards/index.html[22m
+[2m17:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/guide/studio/sections/chapter-steps/index.html[22m
+[2m17:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/all-steps/index.html[22m
+[2m17:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/download-hero/index.html[22m
+[2m17:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/cta/index.html[22m
+[2m17:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/faq/index.html[22m
+[2m17:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/guide-hero/index.html[22m
+[2m17:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/features/index.html[22m
+[2m17:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/guide-highlights/index.html[22m
+[2m17:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/guide-video/index.html[22m
+[2m17:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/install-steps/index.html[22m
+[2m17:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/hero/index.html[22m
+[2m17:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/pipeline/index.html[22m
+[2m17:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/not-found/index.html[22m
+[2m17:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/video-tutorial/index.html[22m
+[2m17:24:56[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/all-steps/index.html[22m
+[2m17:24:56[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/cta/index.html[22m
+[2m17:24:56[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/faq/index.html[22m
+[2m17:24:56[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/features/index.html[22m
+[2m17:24:56[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/download-hero/index.html[22m
+[2m17:24:56[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/guide-highlights/index.html[22m
+[2m17:24:56[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/guide-hero/index.html[22m
+[2m17:24:56[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/guide-video/index.html[22m
+[2m17:24:56[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/hero/index.html[22m
+[2m17:24:56[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/pipeline/index.html[22m
+[2m17:24:56[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/video-tutorial/index.html[22m
+[2m17:24:56[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/install-steps/index.html[22m
+[2m17:24:56[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/not-found/index.html[22m
+[2m17:24:56[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/guide/studio/sections/chapter-cards/index.html[22m
+[2m17:24:56[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/guide/studio/sections/chapter-steps/index.html[22m
+[2m17:24:56[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/guide/studio/sections/chapter-hero/index.html[22m
+[2m17:24:56[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/guide/studio/sections/chapter-video/index.html[22m
+[2m17:25:08[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/guide/studio/sections/chapter-cards/index.html[22m
+[2m17:25:08[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/guide/studio/sections/chapter-hero/index.html[22m
+[2m17:25:08[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/guide/studio/sections/chapter-steps/index.html[22m
+[2m17:25:08[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/guide/studio/sections/chapter-video/index.html[22m
+[2m17:25:08[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/all-steps/index.html[22m
+[2m17:25:08[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/cta/index.html[22m
+[2m17:25:08[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/download-hero/index.html[22m
+[2m17:25:08[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/faq/index.html[22m
+[2m17:25:08[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/features/index.html[22m
+[2m17:25:08[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/guide-hero/index.html[22m
+[2m17:25:08[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/guide-highlights/index.html[22m
+[2m17:25:08[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/guide-video/index.html[22m
+[2m17:25:08[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/hero/index.html[22m
+[2m17:25:08[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/install-steps/index.html[22m
+[2m17:25:08[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/not-found/index.html[22m
+[2m17:25:08[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/pipeline/index.html[22m
+[2m17:25:08[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/video-tutorial/index.html[22m
+[2m17:25:08[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/404.html[22m
+[2m17:25:09[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/guide/studio/sections/chapter-cards/index.html[22m
+[2m17:25:09[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/guide/studio/sections/chapter-hero/index.html[22m
+[2m17:25:09[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/guide/studio/sections/chapter-video/index.html[22m
+[2m17:25:09[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/guide/studio/sections/chapter-steps/index.html[22m
+[2m17:25:09[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/all-steps/index.html[22m
+[2m17:25:09[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/download-hero/index.html[22m
+[2m17:25:09[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/cta/index.html[22m
+[2m17:25:09[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/faq/index.html[22m
+[2m17:25:09[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/guide-hero/index.html[22m
+[2m17:25:09[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/guide-video/index.html[22m
+[2m17:25:09[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/features/index.html[22m
+[2m17:25:09[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/hero/index.html[22m
+[2m17:25:09[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/guide-highlights/index.html[22m
+[2m17:25:09[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/pipeline/index.html[22m
+[2m17:25:09[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/video-tutorial/index.html[22m
+[2m17:25:09[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/not-found/index.html[22m
+[2m17:25:09[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/install-steps/index.html[22m
+[2m17:25:37[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/index.html[22m
+[2m17:27:25[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mE:/Dev/packages/hub-ui/src/index.ts[22m
+[2m17:45:41[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mE:/Dev/packages/hub-ui/src/lib/resolve-hub-brand-icon.ts[22m
+[2m17:45:44[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mE:/Dev/packages/hub-ui/src/index.ts[22m
+[2m17:47:12[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m17:47:16[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m18:02:31[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css, /@fs/E:/Dev/packages/hub-ui/src/shell/HubAdmClickEditField.tsx[22m
+[2m18:02:31[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css, /@fs/E:/Dev/packages/hub-ui/src/shell/HubAdmClickEditField.tsx[22m
+[2m18:02:34[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css, /@fs/E:/Dev/packages/hub-ui/src/shell/HubAdmClickEditField.tsx[22m
+[2m18:02:34[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css, /@fs/E:/Dev/packages/hub-ui/src/shell/HubAdmClickEditField.tsx[22m
+[2m18:02:41[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css, /@fs/E:/Dev/packages/hub-ui/src/shell/HubAdmClickEditField.tsx[22m
+[2m18:02:41[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css, /@fs/E:/Dev/packages/hub-ui/src/shell/HubAdmClickEditField.tsx[22m
+[2m18:09:43[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mE:/Dev/packages/hub-ui/src/lib/product-category-infer.ts[22m
+[2m18:09:50[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mE:/Dev/packages/hub-ui/src/lib/product-category-infer.ts[22m
+[2m18:24:42[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/AppErrorBoundary.tsx, /src/App.tsx, /src/components/LdpTabHeader.tsx, /src/components/LdpSidebar.tsx[22m
+
+--- hidden-detach 2026-10-29T15:05:45.321Z ---
+
+  [32m[1mVITE[22m v7.3.6[39m  [2mready in [0m[1m628[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://127.0.0.1:[1m3008[22m/[39m
+[2m22:15:28[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/E:/Dev/packages/hub-ui/src/auth/HubFullUserAccountModal.tsx, /src/styles.css[22m
+[2m22:15:28[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/E:/Dev/packages/hub-ui/src/auth/HubFullUserAccountModal.tsx, /src/styles.css[22m
+[2m22:15:58[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/E:/Dev/packages/hub-ui/src/auth/HubFullUserAccountModal.tsx, /src/styles.css[22m
+[2m22:16:28[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/E:/Dev/packages/hub-ui/src/auth/HubFullUserAccountModal.tsx, /src/styles.css[22m
+[2m22:16:29[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/E:/Dev/packages/hub-ui/src/auth/HubFullUserAccountModal.tsx, /src/styles.css[22m
+[2m22:23:40[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/AppErrorBoundary.tsx, /src/App.tsx, /src/components/LdpSidebar.tsx, /src/components/LdpTabHeader.tsx[22m
+[2m22:23:40[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/components/LdpSidebar.tsx, /src/components/LdpTabHeader.tsx[22m
+[2m22:24:15[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/livestream/.pages/guide/index.html[22m
+[2m22:24:15[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/livestream/.pages/guide/_chapter.html[22m
+[2m22:24:15[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/livestream/.pages/404.html[22m
+[2m22:24:15[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/livestream/.pages/index.html[22m
+[2m22:24:15[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/livestream/.pages/download/index.html[22m
+[2m22:24:15[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/livestream/.pages/en/index.html[22m
+[2m22:24:15[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/livestream/.pages/guide/install/index.html[22m
+[2m22:24:15[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/livestream/.pages/guide/system/index.html[22m
+[2m22:24:15[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/livestream/.pages/guide/library/index.html[22m
+[2m22:24:15[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/livestream/.pages/en/download/index.html[22m
+[2m22:24:15[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/livestream/.pages/en/guide/index.html[22m
+[2m22:24:15[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/livestream/.pages/en/guide/_chapter.html[22m
+[2m22:24:15[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/livestream/.pages/en/guide/install/index.html[22m
+[2m22:24:15[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/livestream/.pages/en/guide/library/index.html[22m
+[2m22:24:15[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/livestream/.pages/en/guide/system/index.html[22m
+[2m22:24:15[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/livestream/.pages/en/guide/library/index.html[22m
+[2m22:24:15[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/livestream/.pages/en/guide/system/index.html[22m
+[2m22:24:15[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/livestream/.pages/en/guide/install/index.html[22m
+[2m22:24:16[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/livestream/dist/404.html[22m
+[2m22:24:16[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/livestream/dist/intro/404.html[22m
+[2m22:24:16[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/livestream/dist/index.html[22m
+[2m22:24:16[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/livestream/dist/intro/en/index.html[22m
+[2m22:24:16[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/livestream/dist/intro/en/download/index.html[22m
+[2m22:24:16[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/livestream/dist/intro/en/guide/index.html[22m
+[2m22:24:16[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/livestream/dist/intro/en/guide/install/index.html[22m
+[2m22:24:16[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/livestream/dist/intro/en/guide/system/index.html[22m
+[2m22:24:16[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/livestream/dist/intro/en/guide/library/index.html[22m
+[2m22:24:16[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/livestream/dist/intro/download/index.html[22m
+[2m22:24:16[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/livestream/dist/intro/index.html[22m
+[2m22:24:16[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/livestream/dist/intro/guide/index.html[22m
+[2m22:24:16[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/livestream/dist/intro/guide/install/index.html[22m
+[2m22:24:16[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/livestream/dist/intro/guide/system/index.html[22m
+[2m22:24:16[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/livestream/dist/intro/guide/library/index.html[22m
+[2m22:24:17[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/livestream/dist/intro/404.html[22m
+[2m22:24:17[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/livestream/dist/intro/index.html[22m
+[2m22:24:17[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/livestream/dist/intro/guide/index.html[22m
+[2m22:24:17[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/livestream/dist/intro/download/index.html[22m
+[2m22:24:17[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/livestream/dist/intro/en/index.html[22m
+[2m22:24:17[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/livestream/dist/intro/guide/install/index.html[22m
+[2m22:24:17[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/livestream/dist/intro/guide/system/index.html[22m
+[2m22:24:17[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/livestream/dist/intro/en/download/index.html[22m
+[2m22:24:17[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/livestream/dist/intro/guide/library/index.html[22m
+[2m22:24:17[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/livestream/dist/intro/en/guide/index.html[22m
+[2m22:24:17[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/livestream/dist/intro/en/guide/system/index.html[22m
+[2m22:24:17[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/livestream/dist/intro/en/guide/install/index.html[22m
+[2m22:24:17[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/livestream/dist/intro/en/guide/library/index.html[22m
+[2m22:24:20[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/livestream/dist/404.html[22m
+[2m22:24:20[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/livestream/dist/index.html[22m
+[2m22:24:21[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/.pages/404.html[22m
+[2m22:24:21[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/.pages/index.html[22m
+[2m22:24:21[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/.pages/download/index.html[22m
+[2m22:24:21[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/.pages/en/download/index.html[22m
+[2m22:24:21[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/.pages/en/index.html[22m
+[2m22:24:21[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/.pages/en/guide/index.html[22m
+[2m22:24:21[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/.pages/en/guide/_chapter.html[22m
+[2m22:24:21[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/.pages/guide/index.html[22m
+[2m22:24:21[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/.pages/guide/_chapter.html[22m
+[2m22:24:21[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/.pages/guide/install/index.html[22m
+[2m22:24:21[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/.pages/guide/system/index.html[22m
+[2m22:24:21[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/.pages/guide/workflows/index.html[22m
+[2m22:24:21[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/.pages/en/guide/system/index.html[22m
+[2m22:24:21[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/.pages/en/guide/install/index.html[22m
+[2m22:24:21[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/.pages/en/guide/workflows/index.html[22m
+[2m22:24:21[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/.pages/en/guide/workflows/index.html[22m
+[2m22:24:21[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/.pages/en/guide/system/index.html[22m
+[2m22:24:21[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/.pages/en/guide/install/index.html[22m
+[2m22:24:22[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/404.html[22m
+[2m22:24:22[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/intro/404.html[22m
+[2m22:24:22[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/index.html[22m
+[2m22:24:22[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/intro/download/index.html[22m
+[2m22:24:22[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/intro/index.html[22m
+[2m22:24:22[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/intro/guide/index.html[22m
+[2m22:24:22[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/intro/guide/install/index.html[22m
+[2m22:24:22[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/intro/guide/system/index.html[22m
+[2m22:24:22[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/intro/guide/workflows/index.html[22m
+[2m22:24:22[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/intro/en/index.html[22m
+[2m22:24:22[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/intro/en/guide/index.html[22m
+[2m22:24:22[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/intro/en/guide/system/index.html[22m
+[2m22:24:22[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/intro/en/guide/install/index.html[22m
+[2m22:24:22[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/intro/en/guide/workflows/index.html[22m
+[2m22:24:22[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/intro/en/download/index.html[22m
+[2m22:24:24[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/intro/404.html[22m
+[2m22:24:24[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/intro/index.html[22m
+[2m22:24:24[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/intro/guide/index.html[22m
+[2m22:24:24[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/intro/en/index.html[22m
+[2m22:24:24[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/intro/download/index.html[22m
+[2m22:24:24[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/intro/guide/system/index.html[22m
+[2m22:24:24[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/intro/guide/install/index.html[22m
+[2m22:24:24[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/intro/en/download/index.html[22m
+[2m22:24:24[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/intro/guide/workflows/index.html[22m
+[2m22:24:24[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/intro/en/guide/index.html[22m
+[2m22:24:24[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/intro/en/guide/install/index.html[22m
+[2m22:24:24[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/intro/en/guide/workflows/index.html[22m
+[2m22:24:24[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/intro/en/guide/system/index.html[22m
+[2m22:24:27[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/404.html[22m
+[2m22:24:27[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/index.html[22m
+[2m22:24:28[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/.pages/privacy/index.html[22m
+[2m22:24:28[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/.pages/terms/index.html[22m
+[2m22:24:28[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/.pages/404.html[22m
+[2m22:24:28[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/.pages/index.html[22m
+[2m22:24:28[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/.pages/en/index.html[22m
+[2m22:24:28[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/.pages/guide/clips/index.html[22m
+[2m22:24:28[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/.pages/guide/detail/index.html[22m
+[2m22:24:28[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/.pages/guide/drives/index.html[22m
+[2m22:24:28[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/.pages/guide/install/index.html[22m
+[2m22:24:28[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/.pages/guide/jobs/index.html[22m
+[2m22:24:28[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/.pages/guide/runners/index.html[22m
+[2m22:24:28[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/.pages/guide/monitor/index.html[22m
+[2m22:24:28[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/.pages/guide/system/index.html[22m
+[2m22:24:28[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/.pages/download/index.html[22m
+[2m22:24:28[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/.pages/en/download/index.html[22m
+[2m22:24:28[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/.pages/en/guide/clips/index.html[22m
+[2m22:24:28[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/.pages/en/guide/detail/index.html[22m
+[2m22:24:28[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/.pages/en/privacy/index.html[22m
+[2m22:24:28[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/.pages/en/guide/index.html[22m
+[2m22:24:28[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/.pages/en/guide/_chapter.html[22m
+[2m22:24:28[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/.pages/en/guide/drives/index.html[22m
+[2m22:24:28[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/.pages/en/guide/install/index.html[22m
+[2m22:24:28[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/.pages/en/guide/monitor/index.html[22m
+[2m22:24:28[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/.pages/en/guide/jobs/index.html[22m
+[2m22:24:28[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/.pages/en/guide/system/index.html[22m
+[2m22:24:28[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/.pages/en/guide/runners/index.html[22m
+[2m22:24:28[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/.pages/en/terms/index.html[22m
+[2m22:24:28[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/.pages/download/index.html[22m
+[2m22:24:28[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/.pages/en/download/index.html[22m
+[2m22:24:28[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/.pages/en/guide/index.html[22m
+[2m22:24:28[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/.pages/en/guide/_chapter.html[22m
+[2m22:24:28[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/.pages/en/terms/index.html[22m
+[2m22:24:28[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/.pages/en/privacy/index.html[22m
+[2m22:24:28[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/.pages/en/guide/clips/index.html[22m
+[2m22:24:28[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/.pages/en/guide/detail/index.html[22m
+[2m22:24:28[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/.pages/en/guide/install/index.html[22m
+[2m22:24:28[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/.pages/en/guide/monitor/index.html[22m
+[2m22:24:28[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/.pages/en/guide/jobs/index.html[22m
+[2m22:24:28[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/.pages/en/guide/runners/index.html[22m
+[2m22:24:28[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/.pages/en/guide/drives/index.html[22m
+[2m22:24:28[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/.pages/en/guide/system/index.html[22m
+[2m22:24:29[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/404.html[22m
+[2m22:24:29[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/intro/404.html[22m
+[2m22:24:29[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/index.html[22m
+[2m22:24:29[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/intro/download/index.html[22m
+[2m22:24:29[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/intro/en/download/index.html[22m
+[2m22:24:29[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/intro/en/index.html[22m
+[2m22:24:29[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/intro/en/privacy/index.html[22m
+[2m22:24:29[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/intro/en/terms/index.html[22m
+[2m22:24:29[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/intro/en/guide/index.html[22m
+[2m22:24:29[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/intro/en/guide/clips/index.html[22m
+[2m22:24:29[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/intro/en/guide/detail/index.html[22m
+[2m22:24:29[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/intro/en/guide/jobs/index.html[22m
+[2m22:24:29[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/intro/en/guide/drives/index.html[22m
+[2m22:24:29[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/intro/en/guide/monitor/index.html[22m
+[2m22:24:29[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/intro/en/guide/install/index.html[22m
+[2m22:24:29[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/intro/en/guide/runners/index.html[22m
+[2m22:24:29[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/intro/en/guide/system/index.html[22m
+[2m22:24:29[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/intro/guide/clips/index.html[22m
+[2m22:24:29[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/intro/guide/index.html[22m
+[2m22:24:29[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/intro/guide/drives/index.html[22m
+[2m22:24:29[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/intro/guide/detail/index.html[22m
+[2m22:24:29[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/intro/guide/monitor/index.html[22m
+[2m22:24:29[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/intro/guide/install/index.html[22m
+[2m22:24:29[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/intro/guide/jobs/index.html[22m
+[2m22:24:29[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/intro/guide/system/index.html[22m
+[2m22:24:29[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/intro/guide/runners/index.html[22m
+[2m22:24:29[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/intro/index.html[22m
+[2m22:24:29[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/intro/terms/index.html[22m
+[2m22:24:29[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/intro/privacy/index.html[22m
+[2m22:24:31[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/intro/404.html[22m
+[2m22:24:31[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/intro/index.html[22m
+[2m22:24:31[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/intro/download/index.html[22m
+[2m22:24:31[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/intro/privacy/index.html[22m
+[2m22:24:31[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/intro/en/index.html[22m
+[2m22:24:31[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/intro/terms/index.html[22m
+[2m22:24:31[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/intro/guide/index.html[22m
+[2m22:24:31[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/intro/en/guide/index.html[22m
+[2m22:24:31[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/intro/en/download/index.html[22m
+[2m22:24:31[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/intro/en/terms/index.html[22m
+[2m22:24:31[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/intro/en/privacy/index.html[22m
+[2m22:24:31[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/intro/guide/detail/index.html[22m
+[2m22:24:31[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/intro/guide/clips/index.html[22m
+[2m22:24:31[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/intro/guide/jobs/index.html[22m
+[2m22:24:31[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/intro/guide/drives/index.html[22m
+[2m22:24:31[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/intro/guide/install/index.html[22m
+[2m22:24:31[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/intro/guide/monitor/index.html[22m
+[2m22:24:31[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/intro/guide/system/index.html[22m
+[2m22:24:31[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/intro/guide/runners/index.html[22m
+[2m22:24:31[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/intro/en/guide/detail/index.html[22m
+[2m22:24:31[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/intro/en/guide/drives/index.html[22m
+[2m22:24:31[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/intro/en/guide/install/index.html[22m
+[2m22:24:31[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/intro/en/guide/monitor/index.html[22m
+[2m22:24:31[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/intro/en/guide/clips/index.html[22m
+[2m22:24:31[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/intro/en/guide/jobs/index.html[22m
+[2m22:24:31[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/intro/en/guide/runners/index.html[22m
+[2m22:24:31[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/intro/en/guide/system/index.html[22m
+[2m22:24:38[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/404.html[22m
+[2m22:24:38[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/sync/dist/index.html[22m
+[2m22:24:38[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/.pages/404.html[22m
+[2m22:24:38[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/.pages/download/index.html[22m
+[2m22:24:38[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/.pages/en/download/index.html[22m
+[2m22:24:38[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/.pages/en/index.html[22m
+[2m22:24:38[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/.pages/en/guide/index.html[22m
+[2m22:24:38[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/.pages/en/guide/_chapter.html[22m
+[2m22:24:38[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/.pages/guide/install/index.html[22m
+[2m22:24:38[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/.pages/guide/studio/index.html[22m
+[2m22:24:38[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/.pages/guide/cut/index.html[22m
+[2m22:24:38[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/.pages/guide/encode/index.html[22m
+[2m22:24:38[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/.pages/guide/mixer/index.html[22m
+[2m22:24:38[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/.pages/guide/reup/index.html[22m
+[2m22:24:38[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/.pages/guide/system/index.html[22m
+[2m22:24:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/.pages/en/guide/cut/index.html[22m
+[2m22:24:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/.pages/en/guide/studio/index.html[22m
+[2m22:24:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/.pages/en/guide/reup/index.html[22m
+[2m22:24:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/.pages/en/guide/encode/index.html[22m
+[2m22:24:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/.pages/en/guide/mixer/index.html[22m
+[2m22:24:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/.pages/en/guide/install/index.html[22m
+[2m22:24:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/.pages/en/guide/system/index.html[22m
+[2m22:24:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/.pages/en/guide/cut/index.html[22m
+[2m22:24:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/.pages/en/guide/encode/index.html[22m
+[2m22:24:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/.pages/en/guide/mixer/index.html[22m
+[2m22:24:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/.pages/en/guide/reup/index.html[22m
+[2m22:24:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/.pages/en/guide/install/index.html[22m
+[2m22:24:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/.pages/en/guide/studio/index.html[22m
+[2m22:24:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/.pages/en/guide/system/index.html[22m
+[2m22:24:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/dist/404.html[22m
+[2m22:24:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/dist/intro/404.html[22m
+[2m22:24:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/dist/index.html[22m
+[2m22:24:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/dist/intro/download/index.html[22m
+[2m22:24:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/dist/intro/en/download/index.html[22m
+[2m22:24:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/dist/intro/en/index.html[22m
+[2m22:24:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/dist/intro/en/guide/index.html[22m
+[2m22:24:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/dist/intro/en/guide/cut/index.html[22m
+[2m22:24:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/dist/intro/en/guide/install/index.html[22m
+[2m22:24:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/dist/intro/en/guide/reup/index.html[22m
+[2m22:24:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/dist/intro/en/guide/encode/index.html[22m
+[2m22:24:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/dist/intro/en/guide/studio/index.html[22m
+[2m22:24:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/dist/intro/en/guide/mixer/index.html[22m
+[2m22:24:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/dist/intro/en/guide/system/index.html[22m
+[2m22:24:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/dist/intro/index.html[22m
+[2m22:24:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/dist/intro/guide/index.html[22m
+[2m22:24:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/dist/intro/guide/cut/index.html[22m
+[2m22:24:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/dist/intro/guide/encode/index.html[22m
+[2m22:24:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/dist/intro/guide/install/index.html[22m
+[2m22:24:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/dist/intro/guide/mixer/index.html[22m
+[2m22:24:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/dist/intro/guide/reup/index.html[22m
+[2m22:24:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/dist/intro/guide/studio/index.html[22m
+[2m22:24:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/dist/intro/guide/system/index.html[22m
+[2m22:24:42[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/dist/intro/404.html[22m
+[2m22:24:42[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/dist/intro/index.html[22m
+[2m22:24:42[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/dist/intro/en/index.html[22m
+[2m22:24:42[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/dist/intro/guide/index.html[22m
+[2m22:24:42[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/dist/intro/download/index.html[22m
+[2m22:24:42[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/dist/intro/en/download/index.html[22m
+[2m22:24:42[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/dist/intro/guide/install/index.html[22m
+[2m22:24:42[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/dist/intro/guide/encode/index.html[22m
+[2m22:24:42[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/dist/intro/guide/mixer/index.html[22m
+[2m22:24:42[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/dist/intro/en/guide/index.html[22m
+[2m22:24:42[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/dist/intro/guide/reup/index.html[22m
+[2m22:24:42[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/dist/intro/guide/cut/index.html[22m
+[2m22:24:42[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/dist/intro/guide/system/index.html[22m
+[2m22:24:42[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/dist/intro/guide/studio/index.html[22m
+[2m22:24:42[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/dist/intro/en/guide/encode/index.html[22m
+[2m22:24:42[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/dist/intro/en/guide/cut/index.html[22m
+[2m22:24:42[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/dist/intro/en/guide/install/index.html[22m
+[2m22:24:42[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/dist/intro/en/guide/studio/index.html[22m
+[2m22:24:42[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/dist/intro/en/guide/mixer/index.html[22m
+[2m22:24:42[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/dist/intro/en/guide/reup/index.html[22m
+[2m22:24:42[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/dist/intro/en/guide/system/index.html[22m
+[2m22:24:52[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/dist/404.html[22m
+[2m22:24:52[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/dist/index.html[22m
+[2m22:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/faq/index.html[22m
+[2m22:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/all-steps/index.html[22m
+[2m22:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/guide-hero/index.html[22m
+[2m22:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/download-hero/index.html[22m
+[2m22:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/cta/index.html[22m
+[2m22:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/features/index.html[22m
+[2m22:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/hero/index.html[22m
+[2m22:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/guide-highlights/index.html[22m
+[2m22:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/install-steps/index.html[22m
+[2m22:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/guide-video/index.html[22m
+[2m22:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/pipeline/index.html[22m
+[2m22:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/not-found/index.html[22m
+[2m22:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/video-tutorial/index.html[22m
+[2m22:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/guide/studio/sections/chapter-cards/index.html[22m
+[2m22:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/guide/studio/sections/chapter-video/index.html[22m
+[2m22:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/guide/studio/sections/chapter-steps/index.html[22m
+[2m22:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/guide/studio/sections/chapter-hero/index.html[22m
+[2m22:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/404.html[22m
+[2m22:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/index.html[22m
+[2m22:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/guide/studio/sections/chapter-hero/index.html[22m
+[2m22:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/guide/studio/sections/chapter-steps/index.html[22m
+[2m22:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/guide/studio/sections/chapter-video/index.html[22m
+[2m22:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/guide/studio/sections/chapter-cards/index.html[22m
+[2m22:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/all-steps/index.html[22m
+[2m22:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/cta/index.html[22m
+[2m22:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/download-hero/index.html[22m
+[2m22:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/faq/index.html[22m
+[2m22:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/features/index.html[22m
+[2m22:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/guide-hero/index.html[22m
+[2m22:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/guide-highlights/index.html[22m
+[2m22:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/hero/index.html[22m
+[2m22:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/guide-video/index.html[22m
+[2m22:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/install-steps/index.html[22m
+[2m22:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/pipeline/index.html[22m
+[2m22:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/video-tutorial/index.html[22m
+[2m22:24:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/not-found/index.html[22m
+[2m22:24:55[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/all-steps/index.html[22m
+[2m22:24:55[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/cta/index.html[22m
+[2m22:24:55[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/download-hero/index.html[22m
+[2m22:24:55[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/faq/index.html[22m
+[2m22:24:55[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/guide-hero/index.html[22m
+[2m22:24:55[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/features/index.html[22m
+[2m22:24:55[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/guide-video/index.html[22m
+[2m22:24:55[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/guide-highlights/index.html[22m
+[2m22:24:55[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/hero/index.html[22m
+[2m22:24:55[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/install-steps/index.html[22m
+[2m22:24:55[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/pipeline/index.html[22m
+[2m22:24:55[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/not-found/index.html[22m
+[2m22:24:55[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/video-tutorial/index.html[22m
+[2m22:24:55[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/guide/studio/sections/chapter-cards/index.html[22m
+[2m22:24:55[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/guide/studio/sections/chapter-hero/index.html[22m
+[2m22:24:55[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/guide/studio/sections/chapter-steps/index.html[22m
+[2m22:24:55[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/guide/studio/sections/chapter-video/index.html[22m
+[2m22:25:05[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/guide/studio/sections/chapter-cards/index.html[22m
+[2m22:25:05[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/guide/studio/sections/chapter-hero/index.html[22m
+[2m22:25:05[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/guide/studio/sections/chapter-steps/index.html[22m
+[2m22:25:05[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/guide/studio/sections/chapter-video/index.html[22m
+[2m22:25:05[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/all-steps/index.html[22m
+[2m22:25:05[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/cta/index.html[22m
+[2m22:25:05[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/download-hero/index.html[22m
+[2m22:25:05[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/faq/index.html[22m
+[2m22:25:05[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/features/index.html[22m
+[2m22:25:05[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/guide-hero/index.html[22m
+[2m22:25:05[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/guide-highlights/index.html[22m
+[2m22:25:05[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/guide-video/index.html[22m
+[2m22:25:05[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/hero/index.html[22m
+[2m22:25:05[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/install-steps/index.html[22m
+[2m22:25:05[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/not-found/index.html[22m
+[2m22:25:05[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/pipeline/index.html[22m
+[2m22:25:05[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/video-tutorial/index.html[22m
+[2m22:25:05[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/404.html[22m
+[2m22:25:05[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/guide/studio/sections/chapter-cards/index.html[22m
+[2m22:25:05[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/guide/studio/sections/chapter-video/index.html[22m
+[2m22:25:05[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/guide/studio/sections/chapter-steps/index.html[22m
+[2m22:25:05[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/guide/studio/sections/chapter-hero/index.html[22m
+[2m22:25:05[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/faq/index.html[22m
+[2m22:25:05[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/all-steps/index.html[22m
+[2m22:25:05[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/guide-hero/index.html[22m
+[2m22:25:05[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/download-hero/index.html[22m
+[2m22:25:05[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/cta/index.html[22m
+[2m22:25:05[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/features/index.html[22m
+[2m22:25:05[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/hero/index.html[22m
+[2m22:25:05[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/guide-highlights/index.html[22m
+[2m22:25:05[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/install-steps/index.html[22m
+[2m22:25:05[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/guide-video/index.html[22m
+[2m22:25:05[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/pipeline/index.html[22m
+[2m22:25:05[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/not-found/index.html[22m
+[2m22:25:05[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/video-tutorial/index.html[22m
+[2m22:25:24[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/index.html[22m
+
+--- hidden-detach 2026-10-29T22:20:59.613Z ---
+
+  [32m[1mVITE[22m v7.3.6[39m  [2mready in [0m[1m599[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://127.0.0.1:[1m3008[22m/[39m
+[2m06:09:26[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/AppErrorBoundary.tsx, /src/App.tsx, /src/components/LdpSidebar.tsx, /src/components/LdpTabHeader.tsx[22m
+[2m06:09:26[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/AppErrorBoundary.tsx, /src/App.tsx, /src/components/LdpSidebar.tsx, /src/components/LdpTabHeader.tsx[22m
+[2m06:09:26[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/components/LdpSidebar.tsx, /src/components/LdpTabHeader.tsx[22m
+[2m06:10:03[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/.pages/guide/index.html[22m
+[2m06:10:03[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/.pages/en/index.html[22m
+[2m06:10:03[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/.pages/404.html[22m
+[2m06:10:03[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/.pages/index.html[22m
+[2m06:10:03[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/.pages/guide/install/index.html[22m
+[2m06:10:03[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/.pages/guide/system/index.html[22m
+[2m06:10:03[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/.pages/guide/workflows/index.html[22m
+[2m06:10:03[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/.pages/download/index.html[22m
+[2m06:10:03[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/.pages/en/download/index.html[22m
+[2m06:10:03[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/.pages/en/guide/index.html[22m
+[2m06:10:03[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/.pages/en/guide/_chapter.html[22m
+[2m06:10:03[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/.pages/en/guide/install/index.html[22m
+[2m06:10:03[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/.pages/en/guide/system/index.html[22m
+[2m06:10:03[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/.pages/en/guide/workflows/index.html[22m
+[2m06:10:03[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/.pages/download/index.html[22m
+[2m06:10:03[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/.pages/en/download/index.html[22m
+[2m06:10:03[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/.pages/en/guide/index.html[22m
+[2m06:10:03[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/.pages/en/guide/_chapter.html[22m
+[2m06:10:03[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/.pages/en/guide/workflows/index.html[22m
+[2m06:10:03[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/.pages/en/guide/system/index.html[22m
+[2m06:10:03[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/.pages/en/guide/install/index.html[22m
+[2m06:10:03[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/404.html[22m
+[2m06:10:03[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/intro/404.html[22m
+[2m06:10:03[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/index.html[22m
+[2m06:10:03[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/intro/en/index.html[22m
+[2m06:10:03[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/intro/en/download/index.html[22m
+[2m06:10:03[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/intro/en/guide/index.html[22m
+[2m06:10:03[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/intro/en/guide/system/index.html[22m
+[2m06:10:03[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/intro/en/guide/install/index.html[22m
+[2m06:10:03[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/intro/en/guide/workflows/index.html[22m
+[2m06:10:03[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/intro/download/index.html[22m
+[2m06:10:03[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/intro/index.html[22m
+[2m06:10:03[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/intro/guide/index.html[22m
+[2m06:10:03[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/intro/guide/system/index.html[22m
+[2m06:10:03[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/intro/guide/install/index.html[22m
+[2m06:10:03[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/intro/guide/workflows/index.html[22m
+[2m06:10:07[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/intro/404.html[22m
+[2m06:10:07[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/intro/index.html[22m
+[2m06:10:07[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/intro/en/index.html[22m
+[2m06:10:07[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/intro/guide/index.html[22m
+[2m06:10:07[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/intro/download/index.html[22m
+[2m06:10:07[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/intro/guide/install/index.html[22m
+[2m06:10:07[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/intro/guide/system/index.html[22m
+[2m06:10:07[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/intro/en/download/index.html[22m
+[2m06:10:07[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/intro/guide/workflows/index.html[22m
+[2m06:10:07[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/intro/en/guide/index.html[22m
+[2m06:10:07[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/intro/en/guide/install/index.html[22m
+[2m06:10:07[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/intro/en/guide/workflows/index.html[22m
+[2m06:10:07[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/intro/en/guide/system/index.html[22m
+[2m06:10:11[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/404.html[22m
+[2m06:10:11[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/stealth/dist/index.html[22m
+[2m06:10:32[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/all-steps/index.html[22m
+[2m06:10:32[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/cta/index.html[22m
+[2m06:10:32[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/faq/index.html[22m
+[2m06:10:32[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/guide-hero/index.html[22m
+[2m06:10:32[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/features/index.html[22m
+[2m06:10:32[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/download-hero/index.html[22m
+[2m06:10:32[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/guide-video/index.html[22m
+[2m06:10:32[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/not-found/index.html[22m
+[2m06:10:32[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/hero/index.html[22m
+[2m06:10:32[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/guide-highlights/index.html[22m
+[2m06:10:32[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/install-steps/index.html[22m
+[2m06:10:32[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/video-tutorial/index.html[22m
+[2m06:10:32[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/pipeline/index.html[22m
+[2m06:10:32[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/guide/studio/sections/chapter-cards/index.html[22m
+[2m06:10:32[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/guide/studio/sections/chapter-steps/index.html[22m
+[2m06:10:32[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/guide/studio/sections/chapter-hero/index.html[22m
+[2m06:10:32[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/guide/studio/sections/chapter-video/index.html[22m
+[2m06:10:33[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/404.html[22m
+[2m06:10:33[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/index.html[22m
+[2m06:10:33[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/guide/studio/sections/chapter-cards/index.html[22m
+[2m06:10:33[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/guide/studio/sections/chapter-steps/index.html[22m
+[2m06:10:33[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/guide/studio/sections/chapter-video/index.html[22m
+[2m06:10:33[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/guide/studio/sections/chapter-hero/index.html[22m
+[2m06:10:33[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/all-steps/index.html[22m
+[2m06:10:33[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/cta/index.html[22m
+[2m06:10:33[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/download-hero/index.html[22m
+[2m06:10:33[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/faq/index.html[22m
+[2m06:10:33[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/features/index.html[22m
+[2m06:10:33[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/guide-hero/index.html[22m
+[2m06:10:33[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/guide-highlights/index.html[22m
+[2m06:10:33[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/guide-video/index.html[22m
+[2m06:10:33[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/hero/index.html[22m
+[2m06:10:33[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/not-found/index.html[22m
+[2m06:10:33[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/install-steps/index.html[22m
+[2m06:10:33[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/pipeline/index.html[22m
+[2m06:10:33[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/video-tutorial/index.html[22m
+[2m06:10:37[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/cta/index.html[22m
+[2m06:10:37[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/faq/index.html[22m
+[2m06:10:37[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/all-steps/index.html[22m
+[2m06:10:37[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/features/index.html[22m
+[2m06:10:37[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/download-hero/index.html[22m
+[2m06:10:37[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/guide-hero/index.html[22m
+[2m06:10:37[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/guide-highlights/index.html[22m
+[2m06:10:37[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/guide-video/index.html[22m
+[2m06:10:37[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/hero/index.html[22m
+[2m06:10:37[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/install-steps/index.html[22m
+[2m06:10:37[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/not-found/index.html[22m
+[2m06:10:37[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/pipeline/index.html[22m
+[2m06:10:37[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/video-tutorial/index.html[22m
+[2m06:10:37[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/guide/studio/sections/chapter-cards/index.html[22m
+[2m06:10:37[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/guide/studio/sections/chapter-steps/index.html[22m
+[2m06:10:37[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/guide/studio/sections/chapter-video/index.html[22m
+[2m06:10:37[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/guide/studio/sections/chapter-hero/index.html[22m
+[2m06:10:47[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/guide/studio/sections/chapter-cards/index.html[22m
+[2m06:10:47[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/guide/studio/sections/chapter-hero/index.html[22m
+[2m06:10:47[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/guide/studio/sections/chapter-steps/index.html[22m
+[2m06:10:47[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/guide/studio/sections/chapter-video/index.html[22m
+[2m06:10:47[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/all-steps/index.html[22m
+[2m06:10:47[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/cta/index.html[22m
+[2m06:10:47[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/download-hero/index.html[22m
+[2m06:10:47[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/faq/index.html[22m
+[2m06:10:47[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/features/index.html[22m
+[2m06:10:47[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/guide-hero/index.html[22m
+[2m06:10:47[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/guide-highlights/index.html[22m
+[2m06:10:47[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/guide-video/index.html[22m
+[2m06:10:47[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/hero/index.html[22m
+[2m06:10:47[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/install-steps/index.html[22m
+[2m06:10:47[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/not-found/index.html[22m
+[2m06:10:47[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/pipeline/index.html[22m
+[2m06:10:47[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/preview/sections/video-tutorial/index.html[22m
+[2m06:10:47[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/404.html[22m
+[2m06:10:47[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/guide/studio/sections/chapter-cards/index.html[22m
+[2m06:10:47[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/guide/studio/sections/chapter-steps/index.html[22m
+[2m06:10:47[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/guide/studio/sections/chapter-hero/index.html[22m
+[2m06:10:47[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/guide/studio/sections/chapter-video/index.html[22m
+[2m06:10:47[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/all-steps/index.html[22m
+[2m06:10:47[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/cta/index.html[22m
+[2m06:10:47[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/faq/index.html[22m
+[2m06:10:47[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/guide-hero/index.html[22m
+[2m06:10:47[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/features/index.html[22m
+[2m06:10:47[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/download-hero/index.html[22m
+[2m06:10:47[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/guide-video/index.html[22m
+[2m06:10:47[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/not-found/index.html[22m
+[2m06:10:47[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/hero/index.html[22m
+[2m06:10:47[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/guide-highlights/index.html[22m
+[2m06:10:47[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/install-steps/index.html[22m
+[2m06:10:47[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/video-tutorial/index.html[22m
+[2m06:10:47[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/pipeline/index.html[22m
+[2m06:11:12[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mdist/index.html[22m
+
+--- hidden-detach 2026-11-11T12:11:50.109Z ---
+
+  [32m[1mVITE[22m v7.3.6[39m  [2mready in [0m[1m667[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://127.0.0.1:[1m3008[22m/[39m
+[2m19:12:07[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32m✨ new dependencies optimized: [33m@tanstack/react-virtual[32m[39m
+[2m19:12:07[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32m✨ optimized dependencies changed. reloading[39m
+[2m19:12:54[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/ide-console/.pages/en/guide/index.html[22m
+[2m19:12:54[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/ide-console/.pages/en/guide/_chapter.html[22m
+[2m19:12:54[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/ide-console/.pages/404.html[22m
+[2m19:12:54[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/ide-console/.pages/en/index.html[22m
+[2m19:12:54[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/ide-console/.pages/download/index.html[22m
+[2m19:12:54[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/ide-console/.pages/en/download/index.html[22m
+[2m19:12:54[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/ide-console/.pages/guide/accounts/index.html[22m
+[2m19:12:54[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/ide-console/.pages/en/guide/accounts/index.html[22m
+[2m19:12:54[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/ide-console/.pages/en/guide/sessions/index.html[22m
+[2m19:12:54[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/ide-console/.pages/en/guide/quota/index.html[22m
+[2m19:12:54[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/ide-console/.pages/guide/quota/index.html[22m
+[2m19:12:54[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/ide-console/.pages/guide/sessions/index.html[22m
+[2m19:12:54[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/ide-console/.pages/guide/sessions/index.html[22m
+[2m19:12:54[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/ide-console/.pages/guide/quota/index.html[22m
+[2m19:12:54[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/ide-console/.pages/en/guide/quota/index.html[22m
+[2m19:12:54[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/ide-console/.pages/en/guide/sessions/index.html[22m
+[2m19:12:54[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/ide-console/.pages/en/guide/accounts/index.html[22m
+[2m19:13:01[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/all-steps/index.html[22m
+[2m19:13:01[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/cta/index.html[22m
+[2m19:13:01[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/download-hero/index.html[22m
+[2m19:13:01[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/faq/index.html[22m
+[2m19:13:01[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/features/index.html[22m
+[2m19:13:01[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/guide-hero/index.html[22m
+[2m19:13:01[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/guide-video/index.html[22m
+[2m19:13:01[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/guide-highlights/index.html[22m
+[2m19:13:01[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/hero/index.html[22m
+[2m19:13:01[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/install-steps/index.html[22m
+[2m19:13:01[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/not-found/index.html[22m
+[2m19:13:01[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/pipeline/index.html[22m
+[2m19:13:01[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/video-tutorial/index.html[22m
+[2m19:13:01[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/guide/studio/sections/chapter-cards/index.html[22m
+[2m19:13:01[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/guide/studio/sections/chapter-hero/index.html[22m
+[2m19:13:01[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/guide/studio/sections/chapter-steps/index.html[22m
+[2m19:13:01[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/guide/studio/sections/chapter-video/index.html[22m
+[2m19:13:15[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/guide/studio/sections/chapter-cards/index.html[22m
+[2m19:13:15[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/guide/studio/sections/chapter-hero/index.html[22m
+[2m19:13:15[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/guide/studio/sections/chapter-steps/index.html[22m
+[2m19:13:15[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/guide/studio/sections/chapter-video/index.html[22m
+[2m19:13:15[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/all-steps/index.html[22m
+[2m19:13:15[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/cta/index.html[22m
+[2m19:13:15[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/download-hero/index.html[22m
+[2m19:13:15[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/faq/index.html[22m
+[2m19:13:15[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/features/index.html[22m
+[2m19:13:15[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/guide-hero/index.html[22m
+[2m19:13:15[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/guide-video/index.html[22m
+[2m19:13:15[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/guide-highlights/index.html[22m
+[2m19:13:15[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/hero/index.html[22m
+[2m19:13:15[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/install-steps/index.html[22m
+[2m19:13:15[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/not-found/index.html[22m
+[2m19:13:15[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/pipeline/index.html[22m
+[2m19:13:15[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/video-tutorial/index.html[22m
+[2m19:28:06[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/AppErrorBoundary.tsx, /src/App.tsx, /src/components/LdpSidebar.tsx, /src/components/LdpTabHeader.tsx[22m
+[2m19:28:06[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mindex.html[22m
+[2m19:28:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/.pages/404.html[22m
+[2m19:28:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/.pages/download/index.html[22m
+[2m19:28:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/.pages/en/download/index.html[22m
+[2m19:28:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/.pages/en/guide/cut/index.html[22m
+[2m19:28:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/.pages/en/guide/encode/index.html[22m
+[2m19:28:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/.pages/en/guide/install/index.html[22m
+[2m19:28:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/.pages/en/guide/mixer/index.html[22m
+[2m19:28:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/.pages/en/guide/reup/index.html[22m
+[2m19:28:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/.pages/en/guide/studio/index.html[22m
+[2m19:28:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/.pages/en/guide/system/index.html[22m
+[2m19:28:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/.pages/guide/cut/index.html[22m
+[2m19:28:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/.pages/guide/encode/index.html[22m
+[2m19:28:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/.pages/guide/install/index.html[22m
+[2m19:28:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/.pages/guide/mixer/index.html[22m
+[2m19:28:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/.pages/guide/reup/index.html[22m
+[2m19:28:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/.pages/guide/studio/index.html[22m
+[2m19:28:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msites/videolab/.pages/guide/system/index.html[22m
+[2m19:28:27[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/faq/index.html[22m
+[2m19:28:27[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/all-steps/index.html[22m
+[2m19:28:27[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/cta/index.html[22m
+[2m19:28:27[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/download-hero/index.html[22m
+[2m19:28:27[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/guide-hero/index.html[22m
+[2m19:28:27[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/hero/index.html[22m
+[2m19:28:27[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/guide-video/index.html[22m
+[2m19:28:27[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/features/index.html[22m
+[2m19:28:27[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/guide-highlights/index.html[22m
+[2m19:28:27[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/pipeline/index.html[22m
+[2m19:28:27[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/install-steps/index.html[22m
+[2m19:28:27[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/video-tutorial/index.html[22m
+[2m19:28:27[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/not-found/index.html[22m
+[2m19:28:27[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/guide/studio/sections/chapter-cards/index.html[22m
+[2m19:28:27[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/guide/studio/sections/chapter-hero/index.html[22m
+[2m19:28:27[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/guide/studio/sections/chapter-video/index.html[22m
+[2m19:28:27[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/guide/studio/sections/chapter-steps/index.html[22m
+[2m19:28:41[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/guide/studio/sections/chapter-cards/index.html[22m
+[2m19:28:41[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/guide/studio/sections/chapter-hero/index.html[22m
+[2m19:28:41[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/guide/studio/sections/chapter-video/index.html[22m
+[2m19:28:41[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/guide/studio/sections/chapter-steps/index.html[22m
+[2m19:28:41[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/cta/index.html[22m
+[2m19:28:41[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/all-steps/index.html[22m
+[2m19:28:41[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/faq/index.html[22m
+[2m19:28:41[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/download-hero/index.html[22m
+[2m19:28:41[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/guide-hero/index.html[22m
+[2m19:28:41[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/features/index.html[22m
+[2m19:28:41[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/guide-video/index.html[22m
+[2m19:28:41[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/hero/index.html[22m
+[2m19:28:41[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/guide-highlights/index.html[22m
+[2m19:28:41[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/pipeline/index.html[22m
+[2m19:28:41[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/install-steps/index.html[22m
+[2m19:28:41[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/video-tutorial/index.html[22m
+[2m19:28:41[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/not-found/index.html[22m
+
+[win-hidden-detach-runner] child(71604) exited at 2026-11-11T12:59:54.948Z code=0 signal=null
+
+--- hidden-detach 2026-11-27T19:56:08.343Z ---
+
+  [32m[1mVITE[22m v7.3.6[39m  [2mready in [0m[1m895[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://127.0.0.1:[1m3008[22m/[39m
+[2m02:56:35[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m02:56:35[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+
+--- hidden-detach 2026-11-27T19:57:30.925Z ---
+
+[win-hidden-detach-runner] child(63600) exited at 2026-11-27T19:57:31.038Z code=1 signal=null
+
+  [32m[1mVITE[22m v7.3.6[39m  [2mready in [0m[1m799[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m3008[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://100.64.234.45:[1m3008[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.0.189:[1m3008[22m/[39m
+
+[win-hidden-detach-runner] child(23732) exited at 2026-11-27T19:59:26.498Z code=1 signal=null
+
+--- hidden-detach 2026-11-27T20:54:02.026Z ---
+
+  [32m[1mVITE[22m v7.3.6[39m  [2mready in [0m[1m557[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://127.0.0.1:[1m3008[22m/[39m
+[2m03:55:58[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/all-steps/index.html[22m
+[2m03:55:58[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/cta/index.html[22m
+[2m03:55:58[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/faq/index.html[22m
+[2m03:55:58[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/download-hero/index.html[22m
+[2m03:55:58[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/features/index.html[22m
+[2m03:55:58[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/guide-highlights/index.html[22m
+[2m03:55:58[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/guide-hero/index.html[22m
+[2m03:55:58[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/install-steps/index.html[22m
+[2m03:55:58[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/hero/index.html[22m
+[2m03:55:58[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/guide-video/index.html[22m
+[2m03:55:58[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/not-found/index.html[22m
+[2m03:55:58[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/pipeline/index.html[22m
+[2m03:55:58[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/video-tutorial/index.html[22m
+[2m03:55:58[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/guide/studio/sections/chapter-cards/index.html[22m
+[2m03:55:58[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/guide/studio/sections/chapter-hero/index.html[22m
+[2m03:55:58[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/guide/studio/sections/chapter-video/index.html[22m
+[2m03:55:58[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/guide/studio/sections/chapter-steps/index.html[22m
+[2m03:56:10[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/guide/studio/sections/chapter-cards/index.html[22m
+[2m03:56:10[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/guide/studio/sections/chapter-hero/index.html[22m
+[2m03:56:10[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/guide/studio/sections/chapter-video/index.html[22m
+[2m03:56:10[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/guide/studio/sections/chapter-steps/index.html[22m
+[2m03:56:10[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/all-steps/index.html[22m
+[2m03:56:10[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/cta/index.html[22m
+[2m03:56:10[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/faq/index.html[22m
+[2m03:56:10[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/download-hero/index.html[22m
+[2m03:56:10[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/features/index.html[22m
+[2m03:56:10[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/guide-highlights/index.html[22m
+[2m03:56:10[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/guide-hero/index.html[22m
+[2m03:56:10[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/install-steps/index.html[22m
+[2m03:56:10[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/hero/index.html[22m
+[2m03:56:10[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/guide-video/index.html[22m
+[2m03:56:10[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/not-found/index.html[22m
+[2m03:56:10[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/pipeline/index.html[22m
+[2m03:56:10[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2m.catalog/pages/sections/video-tutorial/index.html[22m
+[2m04:04:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mE:/Dev/packages/hub-ui/src/lib/hub-note-icon-ssot.ts[22m
+[2m04:05:01[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m04:12:11[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m04:23:44[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mE:/Dev/packages/hub-ui/src/lib/hub-session-log-emit.ts[22m
+[2m04:23:45[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/E:/Dev/packages/hub-ui/src/shell/HubActivityFeed.tsx, /src/styles.css[22m
+[2m04:23:45[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mE:/Dev/packages/hub-ui/src/lib/hub-entity-log.ts[22m
+[2m04:23:45[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mE:/Dev/packages/hub-ui/src/hooks/usePageSessionSeconds.ts[22m
+[2m04:23:45[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mE:/Dev/packages/hub-ui/src/lib/hub-entity-log-rows.ts[22m
+[2m04:23:45[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/E:/Dev/packages/hub-ui/src/content/HubChangeLogList.tsx, /src/styles.css[22m
+[2m04:23:45[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mE:/Dev/packages/hub-ui/src/index.ts[22m
+[2m04:23:45[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mE:/Dev/packages/hub-identity/src/hub-identity-supabase-client.ts[22m
+[2m04:23:45[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mE:/Dev/packages/hub-identity/src/dev-auto-login.ts[22m
+[2m04:23:45[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mE:/Dev/packages/hub-identity/src/dev-hub-auto-sign-in-boot.ts[22m
+[2m04:23:46[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mE:/Dev/packages/hub-ui/src/hub-user-zoom.ts[22m
+[2m04:23:46[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/E:/Dev/packages/hub-ui/src/auth/HubWorkspaceUserShell.tsx, /src/styles.css[22m
+[2m04:23:46[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m04:23:46[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m04:23:46[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m04:23:46[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m04:23:46[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/E:/Dev/packages/hub-ui/src/shell/HubUsageLogPanel.tsx, /src/styles.css[22m
+[2m04:23:46[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/E:/Dev/packages/hub-ui/src/shell/HubAppLogProvider.tsx, /src/styles.css[22m
+[2m04:23:46[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/E:/Dev/packages/hub-ui/src/shell/HubTimeSeriesLineChart.tsx, /src/styles.css[22m
+[2m04:23:46[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m04:23:46[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m04:23:46[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m04:23:46[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m04:26:49[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mE:/Dev/packages/hub-ui/src/lib/hub-catalog-stickers.ts[22m
+[2m04:38:44[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m04:38:46[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m04:38:47[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m04:53:45[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/E:/Dev/packages/hub-ui/src/content/HubTablePager.tsx, /src/styles.css[22m
+[2m04:53:46[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/E:/Dev/packages/hub-ui/src/content/HubPaginatedTableShell.tsx, /src/styles.css[22m
+[2m04:53:48[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/E:/Dev/packages/hub-ui/src/content/HubPaginatedDataTable.tsx, /src/styles.css[22m
+[2m04:53:50[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m04:53:51[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m04:56:00[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/E:/Dev/packages/hub-ui/src/content/HubTablePager.tsx, /src/styles.css[22m
+[2m05:16:50[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/E:/Dev/packages/hub-ui/src/shell/HubSidebarShell.tsx, /src/styles.css[22m
+[2m05:16:50[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/E:/Dev/packages/hub-ui/src/shell/HubSidebarShell.tsx, /src/styles.css[22m
+[2m05:16:51[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/E:/Dev/packages/hub-ui/src/shell/HubSidebarShell.tsx, /src/styles.css[22m
+[2m05:16:51[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/E:/Dev/packages/hub-ui/src/shell/HubSidebarShell.tsx, /src/styles.css[22m
+[2m05:16:52[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/E:/Dev/packages/hub-ui/src/shell/HubSidebarNavScreenButton.tsx, /src/styles.css[22m
+[2m05:16:52[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/E:/Dev/packages/hub-ui/src/shell/HubSidebarNavScreenButton.tsx, /src/styles.css[22m
+[2m05:16:54[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/E:/Dev/packages/hub-ui/src/shell/HubSidebarNavScreenButton.tsx, /src/styles.css[22m
+[2m05:16:54[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/E:/Dev/packages/hub-ui/src/shell/HubSidebarNavScreenButton.tsx, /src/styles.css[22m
+[2m05:16:55[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/E:/Dev/packages/hub-ui/src/shell/HubSidebarNavGroup.tsx, /src/styles.css[22m
+[2m05:16:55[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/E:/Dev/packages/hub-ui/src/shell/HubSidebarNavGroup.tsx, /src/styles.css[22m
+[2m05:16:56[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/E:/Dev/packages/hub-ui/src/shell/HubSidebarFooterButton.tsx, /src/styles.css[22m
+[2m05:16:57[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/E:/Dev/packages/hub-ui/src/shell/HubSidebarFooterButton.tsx, /src/styles.css[22m
+[2m05:17:50[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/E:/Dev/packages/hub-ui/src/styles/hub-mobile.css, /src/styles.css[22m
+[2m05:19:02[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m05:21:35[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/E:/Dev/packages/hub-ui/src/shell/HubHeaderPanelButton.tsx, /src/styles.css[22m
+[2m05:29:05[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mE:/Dev/packages/hub-identity/src/hub-cs-buyer-login.ts[22m
+[2m05:42:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mE:/Dev/packages/hub-identity/src/hub-cs-buyer-login.ts[22m
+[2m05:53:50[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/E:/Dev/packages/hub-ui/src/content/HubTablePager.tsx, /src/styles.css[22m
+[2m05:53:51[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css[22m

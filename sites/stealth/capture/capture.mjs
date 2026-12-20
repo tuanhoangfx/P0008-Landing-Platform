@@ -64,7 +64,12 @@ async function main() {
     await waitReady(500);
     if (highlightSel) {
       const box = await page.evaluate((sel) => {
-        const el = typeof sel === "string" ? document.querySelector(sel) : null;
+        const candidates = String(sel).split(",").map((s) => s.trim()).filter(Boolean);
+        let el = null;
+        for (const c of candidates) {
+          el = document.querySelector(c);
+          if (el) break;
+        }
         if (!el) return null;
         const r = el.getBoundingClientRect();
         if (!r.width || !r.height) return null;

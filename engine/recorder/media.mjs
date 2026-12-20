@@ -27,30 +27,99 @@ export function probeDuration(file) {
   return d;
 }
 
+let edgeTtsBrokenInProcess = false;
+
+function ttsElevenLabsSync(text, outDir, opts = {}) {
+  const selfUrl = new URL(import.meta.url).href;
+  const payloadB64 = Buffer.from(JSON.stringify({ text, outDir, opts }), "utf8").toString("base64");
+  const script = [
+    `import { ttsElevenLabs } from ${JSON.stringify(selfUrl)};`,
+    `const p = JSON.parse(Buffer.from(${JSON.stringify(payloadB64)}, "base64").toString("utf8"));`,
+    `const r = await ttsElevenLabs(p.text, p.outDir, p.opts);`,
+    `process.stdout.write("__TTS11__" + JSON.stringify(r));`,
+  ].join(" ");
+  const r = spawnSync(process.execPath, ["--input-type=module", "-e", script], {
+    encoding: "utf8",
+    windowsHide: true,
+    maxBuffer: 1 << 22,
+  });
+  const markerIdx = String(r.stdout || "").lastIndexOf("__TTS11__");
+  if (r.status === 0 && markerIdx >= 0) {
+    return JSON.parse(String(r.stdout).slice(markerIdx + "__TTS11__".length).trim());
+  }
+  throw new Error(`ttsElevenLabsSync fallback failed: ${(r.stderr || r.stdout || "").slice(-500)}`);
+}
+
 /**
- * Narrate one line with edge-tts (Python CLI). Cached by text+voice so re-recording a
- * chapter does not re-hit the TTS service. Returns { mp3, srt, duration }.
+ * Narrate one line with edge-tts (Python CLI) and automatic ElevenLabs pool fallback when
+ * Microsoft blocks the Bing Edge WebSocket (`NoAudioReceived`). Cached by text+voice so
+ * re-recording a chapter does not re-hit the TTS service. Returns { mp3, srt, duration }.
  */
-export function tts(text, outDir, { voice = "vi-VN-HoaiMyNeural", rate = "+4%", key }) {
+export function tts(
+  text,
+  outDir,
+  { voice = "vi-VN-HoaiMyNeural", rate = "+4%", key, allowElevenLabsFallback = true, preferElevenLabs = false, ...elevenOpts } = {},
+) {
   fs.mkdirSync(outDir, { recursive: true });
+  const languageCode = elevenOpts.languageCode ?? (/^en/i.test(String(voice)) ? "en" : "vi");
+  if (preferElevenLabs || process.env.RECORDER_PREFER_ELEVENLABS === "1" || (allowElevenLabsFallback && edgeTtsBrokenInProcess)) {
+    return ttsElevenLabsSync(text, outDir, { ...elevenOpts, key, languageCode });
+  }
   const id = key ?? Buffer.from(`${voice}|${rate}|${text}`).toString("base64url").slice(0, 40);
   const mp3 = path.join(outDir, `${id}.mp3`);
   const srt = path.join(outDir, `${id}.srt`);
   const stamp = path.join(outDir, `${id}.txt`);
   const fresh = fs.existsSync(mp3) && fs.existsSync(stamp) && fs.readFileSync(stamp, "utf8") === `${voice}|${rate}|${text}`;
   if (!fresh) {
-    for (let attempt = 1; ; attempt++) {
+    let lastStderr = "";
+    let ok = false;
+    for (let attempt = 1; attempt <= 2; attempt++) {
       const r = spawnSync(
         "python",
         ["-m", "edge_tts", "--voice", voice, `--rate=${rate}`, "--text", text, "--write-media", mp3, "--write-subtitles", srt],
         { encoding: "utf8", windowsHide: true },
       );
-      if (r.status === 0 && fs.statSync(mp3).size > 1000) break;
-      if (attempt >= 3) throw new Error(`edge-tts failed (${voice}): ${(r.stderr || "").slice(-400)}`);
+      if (r.status === 0 && fs.existsSync(mp3) && fs.statSync(mp3).size > 1000) {
+        ok = true;
+        break;
+      }
+      lastStderr = r.stderr || "";
+    }
+    if (!ok) {
+      if (allowElevenLabsFallback) {
+        edgeTtsBrokenInProcess = true;
+        return ttsElevenLabsSync(text, outDir, { ...elevenOpts, key, languageCode });
+      }
+      throw new Error(`edge-tts failed (${voice}): ${lastStderr.slice(-400)}`);
     }
     fs.writeFileSync(stamp, `${voice}|${rate}|${text}`);
   }
   return { mp3, srt, duration: probeDuration(mp3) };
+}
+
+/**
+ * Shared async TTS orchestrator (`ttsElevenLabs` ↔ `edge-tts` bidirectional fallback).
+ * Prefers `ttsElevenLabs` by default (`prefer = "elevenlabs"`) so Microsoft `NoAudioReceived`
+ * WebSocket blocks never add retry latency, and falls back to `edge-tts` if the key pool is unavailable.
+ */
+export async function ttsAuto(
+  text,
+  outDir,
+  { voice = "vi-VN-HoaiMyNeural", rate = "+4%", key, prefer = "elevenlabs", ...elevenOpts } = {},
+) {
+  const languageCode = elevenOpts.languageCode ?? (/^en/i.test(String(voice)) ? "en" : "vi");
+  if (prefer === "edge") {
+    try {
+      return tts(text, outDir, { voice, rate, key, allowElevenLabsFallback: false });
+    } catch {
+      return await ttsElevenLabs(text, outDir, { ...elevenOpts, key, languageCode });
+    }
+  }
+  try {
+    return await ttsElevenLabs(text, outDir, { ...elevenOpts, key, languageCode });
+  } catch {
+    return tts(text, outDir, { voice, rate, key, allowElevenLabsFallback: false });
+  }
 }
 
 const ELEVENLABS_POOL_PATH = path.join(toolRoot, "P0006-Video-Lab/data/studio_elevenlabs_pool.json");

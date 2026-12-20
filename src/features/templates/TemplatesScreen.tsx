@@ -1,11 +1,12 @@
 import { useCallback, useMemo } from "react";
-import { ExternalLink, LayoutTemplate } from "lucide-react";
+import { LayoutTemplate } from "lucide-react";
 import {
   DIRECTORY_CELL_TRUNCATE,
   DirectoryTableBodyCell,
   HubBulkActionButton,
   HubDirectoryCardHeader,
   HubDirectoryCardLeadingIcon,
+  HubDirectoryEmptyCell,
   HubDirectoryInteractiveCard,
   HubDirectorySearchHighlightText,
   applyStandardDirectoryColumnHints,
@@ -28,8 +29,8 @@ const TEMPLATE_COLUMN_META = applyStandardDirectoryColumnHints(
   {
     name: col("Name", "hub-users-col--ldp-template-name", "name", "col.directory.name", "11rem", { headerEmoji: "🏷️" }),
     description: col("Description", "hub-users-col--ldp-template-desc", "path", "col.directory.notes", "22rem", { headerEmoji: "🧾" }),
-    pages: col("Pages", "hub-users-col--ldp-template-pages", "lines", "col.directory.pages", "6rem", { headerEmoji: "📄" }),
-    sections: col("Sections", "hub-users-col--ldp-template-sections", "lines", "col.directory.number", "7rem", { headerEmoji: "🧩" }),
+    pages: col("Pages", "hub-users-col--ldp-template-pages", "lines", "col.directory.pages", "6.75rem", { headerEmoji: "📄" }),
+    sections: col("Sections", "hub-users-col--ldp-template-sections", "lines", "col.directory.number", "8rem", { headerEmoji: "🧩" }),
     sites: col("Sites", "hub-users-col--ldp-template-sites", "tools", "col.directory.links", "11rem", { headerEmoji: "🌐" }),
   },
   {
@@ -75,11 +76,14 @@ function renderTemplateCell(
   siteNames: ReadonlyMap<string, string>,
 ) {
   const { key, colClass } = col;
-  const text = (value: string, cls: string) => (
-    <span className={`${DIRECTORY_CELL_TRUNCATE} ${cls}`}>
-      {value && terms.length ? <HubDirectorySearchHighlightText text={value} terms={[...terms]} /> : value || "—"}
-    </span>
-  );
+  const text = (value: string, cls: string) =>
+    value ? (
+      <span className={`${DIRECTORY_CELL_TRUNCATE} ${cls}`}>
+        {terms.length ? <HubDirectorySearchHighlightText text={value} terms={[...terms]} /> : value}
+      </span>
+    ) : (
+      <HubDirectoryEmptyCell className={`${DIRECTORY_CELL_TRUNCATE} ${cls}`} />
+    );
   switch (key) {
     case "name":
       return <DirectoryTableBodyCell key={key} colClass={colClass}>{text(row.id, "hub-users-name-title")}</DirectoryTableBodyCell>;
@@ -163,7 +167,7 @@ export function TemplatesScreen({
     <LdpDirectoryScreen<CatalogTemplate, TemplateColumnKey>
       screen="templates"
       tabActive={tabActive}
-      title="Templates"
+      title="Template"
       titleIcon={LayoutTemplate}
       titleEmojiGlyph="🧱"
       titleIconClass="text-indigo-300"
@@ -192,7 +196,7 @@ export function TemplatesScreen({
           {
             key: "open-site",
             label: "Open first site",
-            icon: ExternalLink,
+            emoji: "↗️",
             disabled: !firstSite,
             title: firstSite ? `Open ${firstSite.url}` : "No site uses this template yet",
             onClick: () => firstSite && window.open(firstSite.url, "_blank", "noopener"),
@@ -249,7 +253,7 @@ function TemplateRail({
       actions={
         firstSite ? (
           <HubBulkActionButton
-            icon={<ExternalLink size={14} aria-hidden />}
+            icon={<span className="inline-flex text-[13px] leading-none" aria-hidden>↗️</span>}
             label="Open site"
             title={`Open ${firstSite.url}`}
             tone="amber"
@@ -261,7 +265,7 @@ function TemplateRail({
     >
       <div className="ldp-rail__scroll hub-split-scroll">
         <LdpRailSection title="📝 Description">
-          <p className="ldp-rail__text">{row.description || "—"}</p>
+          <p className="ldp-rail__text">{row.description || null}</p>
         </LdpRailSection>
         <LdpRailSection title="📌 Facts">
           <LdpRailFacts

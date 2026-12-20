@@ -1,0 +1,79 @@
+{
+  "voice": "vi-VN-HoaiMyNeural",
+  "rate": "+8%",
+  "captionFix": {
+    "stealth chấm infi hai tám chấm com gạch chéo intro": "stealth.infi28.com/intro",
+    "e không không không một": "E0001",
+    "e không không không hai": "E0002",
+    "p không không hai mươi": "P0020",
+    "h t t p": "HTTP",
+    "socks năm": "SOCKS5",
+    "hai ép a": "2FA"
+  },
+  "intro": {
+    "kicker": "Video hướng dẫn",
+    "title": "Stealth Browser Console",
+    "sub": "Hồ sơ CloakBrowser Độc lập · Tự động hóa Workflow · Tiện ích E0001/E0002",
+    "say": "Chào bạn! Đây là Stealth Browser Console — trung tâm quản lý hàng trăm hồ sơ trình duyệt CloakBrowser độc lập, tách biệt hoàn toàn vân tay phần cứng, Proxy, Cookie và kịch bản tự động hóa ngay trên máy tính của bạn.",
+    "en": "Welcome to Stealth Browser Console — your local command center for isolated CloakBrowser antidetect profiles, proxies, and browser automation."
+  },
+  "chapters": {
+    "install": {
+      "say": "Chương một: Quản lý hồ sơ trình duyệt và cấu hình Proxy, vân tay phần cứng riêng biệt.",
+      "en": "Chapter 1: Isolated Browser Profiles, Custom Proxies & Hardware Fingerprints."
+    },
+    "workflows": {
+      "say": "Chương hai: Thiết kế kịch bản tự động hóa kéo thả và kho mẫu Workflow Store dùng ngay.",
+      "en": "Chapter 2: Visual Workflow Editor & Ready-to-Run Workflow Store Templates."
+    },
+    "system": {
+      "say": "Chương ba: Quản lý tiện ích mở rộng E0001, E0002, sao lưu dữ liệu và tự động cập nhật một chạm.",
+      "en": "Chapter 3: Bundled E0001/E0002 Extensions, Profile Backups & 1-Click Auto-Update."
+    }
+  },
+  "scenes": {
+    "profiles-overview": {
+      "label": "Danh sách hồ sơ & Console trực tiếp",
+      "say": "Màn hình Profiles hiển thị toàn bộ danh sách hồ sơ theo nhóm, trạng thái trình duyệt đang mở, địa chỉ IP Proxy, ghi chú và bảng nhật ký History, Console theo thời gian thực ở cột bên phải.",
+      "vi": "Quản lý danh sách hồ sơ theo nhóm, trạng thái mở, địa chỉ IP/Proxy và nhật ký Console trực tiếp.",
+      "en": "Organize profiles by group with live browser state, proxy IP badges, and a real-time Console rail."
+    },
+    "profile-modal": {
+      "label": "Cấu hình Proxy & Vân tay phần cứng",
+      "say": "Bấm vào hồ sơ hoặc nút tạo mới để gắn Proxy h t t p hoặc socks năm, kiểm tra địa chỉ IP đầu ra tức thì, tùy chỉnh thông số phần cứng WebGL, Canvas, múi giờ và tiện ích đi kèm.",
+      "vi": "Gắn Proxy HTTP/SOCKS5, kiểm tra vị trí IP đầu ra tức thì và tùy chỉnh vân tay phần cứng riêng.",
+      "en": "Assign HTTP/SOCKS5 proxies, verify exit IP geolocation in one click, and customize hardware fingerprints."
+    },
+    "workflow-editor": {
+      "label": "Trình dựng kịch bản Workflow Editor",
+      "say": "Chuyển sang tab Workflow Editor để lắp ghép chuỗi thao tác tự động như mở trang, nhấp chuột, nhập liệu, trích xuất dữ liệu và chạy thử trực tiếp trên hồ sơ đã chọn.",
+      "vi": "Xây dựng chuỗi thao tác điều hướng, nhấp chuột, nhập liệu và chạy thử trực tiếp trên hồ sơ.",
+      "en": "Author multi-step navigation, click, input, and extraction flows and test-run them on selected profiles."
+    },
+    "workflow-store": {
+      "label": "Kho mẫu kịch bản Workflow Store",
+      "say": "Trong Workflow Store, bạn có sẵn các mẫu kịch bản nuôi tài khoản, kiểm tra phiên đăng nhập và vận hành trình duyệt nền không chiếm chuột hay cửa sổ đang làm việc.",
+      "vi": "Kho mẫu kịch bản có sẵn cho nuôi tài khoản, kiểm tra đăng nhập và chạy trình duyệt nền Headless.",
+      "en": "Install ready-to-run templates for account warm-up, session checks, and zero-focus headless execution."
+    },
+    "system-extensions": {
+      "label": "Tiện ích E0001, E0002 & Web Store",
+      "say": "Mục System Extensions tích hợp sẵn tiện ích e không không không một hiển thị nhãn hồ sơ và e không không không hai đồng bộ Cookie, mã hai ép a với Data Box p không không hai mươi.",
+      "vi": "Bật/tắt nhanh E0001 Profile Watermark, E0002 Browser Operator (Cookie/2FA) và tiện ích Chrome Web Store.",
+      "en": "Toggle built-in E0001 Profile Watermark, E0002 Browser Operator (Cookie/2FA bridge), and Web Store add-ons."
+    },
+    "system-backup": {
+      "label": "Sao lưu hồ sơ & Cập nhật 1 chạm",
+      "say": "Cuối cùng, mục System Backup giúp sao lưu toàn bộ cấu hình hồ sơ, kiểm tra sức khỏe nhân trình duyệt và lấy link cập nhật phiên bản mới một chạm ngay trên thanh tiêu đề.",
+      "vi": "Sao lưu/khôi phục dữ liệu hồ sơ an toàn và cập nhật phiên bản mới 1 chạm ngay trên thanh Header.",
+      "en": "Export or restore profile data safely and trigger 1-click desktop updates directly from the Header."
+    }
+  },
+  "outro": {
+    "kicker": "Bắt đầu ngay",
+    "title": "stealth.infi28.com/intro",
+    "sub": "Tải bộ cài Windows 64-bit và xem hướng dẫn chi tiết từng bước",
+    "say": "Tất cả đã sẵn sàng! Truy cập stealth chấm infi hai tám chấm com gạch chéo intro để tải bộ cài Windows mới nhất và bắt đầu ngay hôm nay.",
+    "en": "Download the latest Windows 64-bit installer and full guide at stealth.infi28.com/intro."
+  }
+}

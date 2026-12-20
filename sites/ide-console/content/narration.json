@@ -1,0 +1,78 @@
+{
+  "voice": "vi-VN-HoaiMyNeural",
+  "rate": "+8%",
+  "captionFix": {
+    "i d e chấm infi hai tám chấm com gạch chéo intro": "ide.infi28.com/intro",
+    "codex hai tám": "codex:0028",
+    "không đến một trăm": "0–100",
+    "hơn hai trăm": "200+",
+    "năm giờ": "5h",
+    "chín router": "9Router"
+  },
+  "intro": {
+    "kicker": "Video hướng dẫn",
+    "title": "IDE Console",
+    "sub": "Hợp nhất 200+ Tài khoản AI IDE · Thăm dò Hạn mức · Chuyển phiên 1 chạm",
+    "say": "Chào bạn! Đây là IDE Console — trung tâm điều phối hợp nhất cho Antigravity, Cursor, Claude Code, Gemini CLI và Codex Gateway. Chỉ trong hơn một phút, mình sẽ đi qua kho tài khoản mã hóa, thăm dò hạn mức thực tế và chuyển phiên đăng nhập một chạm.",
+    "en": "Welcome to IDE Console — the unified sovereign cockpit for Antigravity, Cursor, Claude Code, Gemini CLI, and Codex Gateway."
+  },
+  "chapters": {
+    "accounts": {
+      "say": "Chương một: Kho tài khoản mã hóa và nạp phiên OAuth nền.",
+      "en": "Chapter 1: Encrypted Account Vault & Headless OAuth Enrollment."
+    },
+    "quota": {
+      "say": "Chương hai: Giám sát hạn mức năm giờ, tuần và điều phối 9Router.",
+      "en": "Chapter 2: Live 5h/Weekly Quota Telemetry & 9Router Failover."
+    },
+    "sessions": {
+      "say": "Chương ba: Chuyển phiên đăng nhập trực tiếp và cổng lọc Upstream.",
+      "en": "Chapter 3: Instant Session Switching & Upstream Protocol Gate."
+    }
+  },
+  "scenes": {
+    "accounts-overview": {
+      "label": "Kho tài khoản & healthScore",
+      "say": "Màn hình Accounts tự động đồng bộ hơn hai trăm tài khoản mã hóa, đối chiếu Data Box và hồ sơ Stealth, rồi chấm điểm sức khỏe từ không đến một trăm để bạn bấm Auto Switch Best ngay lập tức.",
+      "vi": "Đồng bộ 200+ tài khoản mã hóa AES-256-GCM, đối chiếu P0020 & Stealth kèm điểm healthScore 0–100.",
+      "en": "Syncs 200+ AES-256-GCM accounts with P0020 & Stealth metadata and 0–100 healthScore ranking."
+    },
+    "account-detail-modal": {
+      "label": "Chi tiết hạn mức từng mô hình",
+      "say": "Bấm vào bất kỳ dòng nào để mở bảng chi tiết: xem hạng gói, phần trăm hạn mức còn lại của từng mô hình, mã kho Data Box và nút chuyển phiên hoặc thăm dò nhanh.",
+      "vi": "Xem hạng gói, phần trăm hạn mức từng mô hình Claude / Gemini / Codex và thao tác 1 chạm.",
+      "en": "Inspect plan tiers, per-model Claude / Gemini / Codex remaining percentages, and 1-click actions."
+    },
+    "stealth-enroll-dialog": {
+      "label": "Nạp OAuth PKCE nền qua Stealth",
+      "say": "Với Stealth Enroll, bạn chỉ cần nhập tên nền tảng và mã hồ sơ như codex hai tám. IDE Console tự mở trình duyệt ở chế độ nền, lấy khóa OAuth PKCE mà không cần gõ lại mật khẩu.",
+      "vi": "Nhập <platform>:<profile> để lấy khóa OAuth2 PKCE nền từ hồ sơ Stealth không cần mật khẩu.",
+      "en": "Enter <platform>:<profile> to complete headless OAuth2 PKCE enrollment with zero password entry."
+    },
+    "quota-workspace": {
+      "label": "Thăm dò hạn mức 5h/Tuần & Wakeup",
+      "say": "Sang tab Quota để theo dõi đồng hồ đặt lại của từng mô hình. Bạn có thể bấm Probe đọc hạn mức thực tế trên cả năm nền tảng, hoặc bấm Wakeup Pool kích hoạt sớm chu kỳ làm mới năm giờ.",
+      "vi": "Thăm dò hạn mức trực tiếp trên cả 5 nền tảng IDE hoặc gửi 1-token SSE khởi động chu kỳ 5 giờ.",
+      "en": "Probe live quota across all 5 IDE platforms or fire a 1-token SSE ping to start the 5h reset window."
+    },
+    "sessions-workspace": {
+      "label": "7 Runtime trực tiếp & 9Router",
+      "say": "Tab Sessions giám sát thời gian thực tài khoản đang chạy trên bảy môi trường, đồng bộ cấu hình kỹ năng đa IDE và tự động sắp xếp thứ tự ưu tiên trên 9Router theo điểm sức khỏe.",
+      "vi": "Giám sát 7 runtime trực tiếp, đồng bộ Skills/MCP đa IDE và cân bằng ưu tiên failover 9Router.",
+      "en": "Monitor 7 live runtimes, mirror cross-IDE Skills/MCP configs, and rebalance 9Router failover priorities."
+    },
+    "upstream-gate": {
+      "label": "Cổng lọc giao thức Upstream",
+      "say": "Cuối cùng, tab Upstream đối chiếu kho mã nguồn gốc, chỉ giữ lại các bản vá giao thức quan trọng và tự động chặn toàn bộ thành phần giao diện ngoại lai.",
+      "vi": "Cổng lọc CRITICAL_SYSTEM_ONLY chỉ nhận bản vá giao thức lõi, chặn tự động mọi rác giao diện.",
+      "en": "CRITICAL_SYSTEM_ONLY gate surfaces core protocol updates while blocking third-party UI bloat."
+    }
+  },
+  "outro": {
+    "kicker": "Bắt đầu ngay",
+    "title": "ide.infi28.com",
+    "sub": "Tải bộ cài Windows hoặc mở giao diện điều phối ngay trên trình duyệt",
+    "say": "Tất cả đã sẵn sàng! Truy cập i d e chấm infi hai tám chấm com gạch chéo intro để tải bộ cài Windows và xem hướng dẫn chi tiết từng bước.",
+    "en": "Get the Windows installer and full step-by-step guide at ide.infi28.com/intro."
+  }
+}

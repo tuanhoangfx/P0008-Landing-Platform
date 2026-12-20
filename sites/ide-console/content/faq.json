@@ -1,0 +1,26 @@
+[
+  {
+    "q": "IDE Console lưu trữ OAuth token và khóa tài khoản ở đâu? Có an toàn không?",
+    "a": "Mọi dữ liệu nhạy cảm (`refresh_token`, `access_token`, phiên IDE) được mã hóa bằng **AES-256-GCM** ngay trên ổ cứng cục bộ (`~/.antigravity_cockpit` và `~/.ide_console`), tuyệt đối không tải khóa lên đám mây bên thứ ba.",
+    "q_en": "Where does IDE Console store OAuth tokens and credentials? Is it secure?",
+    "a_en": "All sensitive tokens (`refresh_token`, `access_token`, IDE session blobs) are encrypted locally on disk with **AES-256-GCM** (`~/.antigravity_cockpit` and `~/.ide_console`) and are never uploaded to third-party clouds."
+  },
+  {
+    "q": "Tính năng Stealth Enroll hoạt động thế nào mà không cần gõ lại mật khẩu?",
+    "a": "Khi bạn nhập mã hồ sơ như `antigravity:0022` hoặc `codex:0028`, IDE Console mở hồ sơ **Stealth Browser (P0003)** tương ứng ở chế độ nền (`headless`), tận dụng phiên trình duyệt đã đăng nhập sẵn để duyệt OAuth2 / PKCE `S256` và nhận token mới mà không làm gián đoạn chuột hay cửa sổ đang mở.",
+    "q_en": "How does Stealth Enroll add accounts without typing passwords?",
+    "a_en": "When you pass a target like `antigravity:0022` or `codex:0028`, IDE Console launches that **Stealth Browser (P0003)** profile in headless background mode, reuses its active web session to complete OAuth2 / PKCE `S256`, and captures a fresh token without stealing focus."
+  },
+  {
+    "q": "IDE Console phối hợp với 9Router (:20128) như thế nào?",
+    "a": "Bấm nút **Sync 9Router Health** (hoặc gọi `/api/sync-9router-health`), IDE Console sẽ xếp hạng toàn bộ kết nối `antigravity`, `gemini-cli` và `codex` theo điểm sức khỏe `healthScore` thực tế, đẩy tài khoản khỏe nhất lên `priority = 1` và đẩy lùi các kết nối đang chạm giới hạn `429`.",
+    "q_en": "How does IDE Console integrate with 9Router (:20128)?",
+    "a_en": "Clicking **Sync 9Router Health** (or calling `/api/sync-9router-health`) ranks every `antigravity`, `gemini-cli`, and `codex` provider connection by live `healthScore`, promoting the healthiest accounts to `priority = 1` and demoting rate-limited `429` nodes."
+  },
+  {
+    "q": "Làm sao để cập nhật IDE Console khi có bản phát hành mới?",
+    "a": "Ứng dụng tự động kiểm tra feed `latest.yml` trên GitHub Releases (`tuanhoangfx/IDE-Console`). Khi có phiên bản mới, chỉ cần bấm huy hiệu phiên bản trên thanh **Header** để tải về và khởi động lại trong 1 chạm.",
+    "q_en": "How do I update IDE Console when a new release ships?",
+    "a_en": "The desktop app checks `latest.yml` on GitHub Releases (`tuanhoangfx/IDE-Console`) automatically. Click the version badge in the **Header** to download and restart in one click."
+  }
+]

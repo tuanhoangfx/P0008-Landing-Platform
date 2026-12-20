@@ -1,0 +1,99 @@
+{
+  "at": "2026-11-11T08:55:08.194Z",
+  "duration": 136,
+  "chapters": [
+    {
+      "start": 0,
+      "text": "Giới thiệu"
+    },
+    {
+      "start": 12.901,
+      "text": "Kho Tài khoản & Stealth OAuth"
+    },
+    {
+      "start": 44.975666000000004,
+      "text": "Hạn mức 5h/Tuần & 9Router"
+    },
+    {
+      "start": 74.58666600000001,
+      "text": "Chuyển phiên & Cổng Upstream"
+    },
+    {
+      "start": 128.592666,
+      "text": "Tải về"
+    }
+  ],
+  "perChapter": {
+    "accounts": 32.07,
+    "quota": 29.61,
+    "sessions": 54.01
+  },
+  "segments": [
+    {
+      "kind": "intro",
+      "id": "intro",
+      "dur": 12.9,
+      "clicks": 0
+    },
+    {
+      "kind": "chapter",
+      "id": "accounts",
+      "dur": 3.6,
+      "clicks": 0
+    },
+    {
+      "kind": "scene",
+      "id": "accounts-overview",
+      "dur": 9.43,
+      "clicks": 0
+    },
+    {
+      "kind": "scene",
+      "id": "account-detail-modal",
+      "dur": 8.51,
+      "clicks": 1
+    },
+    {
+      "kind": "scene",
+      "id": "stealth-enroll-dialog",
+      "dur": 10.53,
+      "clicks": 2
+    },
+    {
+      "kind": "chapter",
+      "id": "quota",
+      "dur": 3.81,
+      "clicks": 0
+    },
+    {
+      "kind": "scene",
+      "id": "quota-workspace",
+      "dur": 25.8,
+      "clicks": 1
+    },
+    {
+      "kind": "chapter",
+      "id": "sessions",
+      "dur": 3.78,
+      "clicks": 0
+    },
+    {
+      "kind": "scene",
+      "id": "sessions-workspace",
+      "dur": 25.4,
+      "clicks": 1
+    },
+    {
+      "kind": "scene",
+      "id": "upstream-gate",
+      "dur": 24.82,
+      "clicks": 1
+    },
+    {
+      "kind": "outro",
+      "id": "outro",
+      "dur": 7.41,
+      "clicks": 0
+    }
+  ]
+}

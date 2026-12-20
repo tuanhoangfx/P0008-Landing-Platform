@@ -1,0 +1,46 @@
+{
+  "$schema": "https://unpkg.com/knip@5/schema.json",
+  "entry": [
+    "src/main.tsx",
+    "src/App.tsx",
+    "engine/build-site.mjs",
+    "engine/catalog.mjs",
+    "engine/dev-site.mjs",
+    "engine/client/pages/*.js",
+    "sites/*/capture/*.mjs",
+    "scripts/*.mjs"
+  ],
+  "project": [
+    "src/**/*.{ts,tsx}",
+    "engine/**/*.{mjs,js}"
+  ],
+  "ignore": [
+    "src/**/*.test.ts",
+    "src/**/*.test.tsx",
+    ".probe/**",
+    "public/**"
+  ],
+  "ignoreBinaries": [
+    "powershell"
+  ],
+  "ignoreDependencies": [
+    "autoprefixer",
+    "postcss",
+    "tailwindcss",
+    "@fontsource-variable/inter",
+    "@fontsource/be-vietnam-pro",
+    "@tool-workspace/hub-identity",
+    "@tool-workspace/hub-ui"
+  ],
+  "ignoreExportsUsedInFile": true,
+  "exclude": [
+    "enumMembers",
+    "duplicates",
+    "exports",
+    "types"
+  ],
+  "ignoreUnresolved": [
+    "^/src/",
+    "^/@engine/"
+  ]
+}

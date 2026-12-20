@@ -1,7 +1,8 @@
 {
-  "tag": "v0.1.60",
-  "url": "https://github.com/tuanhoangfx/P0009-Auto-Livestream/releases/download/v0.1.60/P0009-Auto-Livestream-Setup-0.1.60.exe",
+  "tag": "v0.1.78",
+  "url": "https://github.com/tuanhoangfx/P0009-Auto-Livestream/releases/download/v0.1.78/P0009-Auto-Livestream-Setup-0.1.78.exe",
   "size": "129 MB",
-  "date": "2026-10-30",
-  "feedUrl": "https://github.com/tuanhoangfx/P0009-Auto-Livestream/releases/download/v0.1.60/latest.yml"
+  "date": "2026-11-12",
+  "sha256": "8770a4ab852e2539732672546034491e1f7e3b0ba3a1bd721469e722555f49a7",
+  "feedUrl": "https://github.com/tuanhoangfx/P0009-Auto-Livestream/releases/download/v0.1.78/latest.yml"
 }

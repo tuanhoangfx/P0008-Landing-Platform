@@ -1,0 +1,56 @@
+[
+  {
+    "id": "aes256-sovereign-vault",
+    "icon": "shield",
+    "title_vi": "Kho Khóa AES-256-GCM Cục bộ & Đối chiếu P0020",
+    "body_vi": "Đọc/ghi trực tiếp định dạng mã hóa `AES-256-GCM` tương thích ngược với `~/.antigravity_cockpit` bằng Node 22 thuần, đồng thời liên kết hai chiều với **Data Box (P0020)** và mã hồ sơ **Stealth Browser (P0003)**.",
+    "title_en": "Local AES-256-GCM Vault & P0020 Cross-Link",
+    "body_en": "Reads and writes `AES-256-GCM` encrypted account stores natively in Node 22 while cross-linking **Data Box (P0020)** metadata and **Stealth Browser (P0003)** profile slots.",
+    "source": "scripts/lib/cockpit-store-crypto.mjs"
+  },
+  {
+    "id": "protobuf-vscdb-switch",
+    "icon": "bolt",
+    "title_vi": "Chuyển phiên Protobuf state.vscdb & Codex CLI tức thì",
+    "body_vi": "Giải mã/ghi trực tiếp trường Protobuf wire-format field-6 trong SQLite `state.vscdb` của Antigravity/Cursor và ghi nguyên tử `~/.codex/auth.json` (kèm bản sao lưu `.bak`) giúp đổi tài khoản dưới `300ms`.",
+    "title_en": "Sub-300ms Protobuf state.vscdb & Codex CLI Switch",
+    "body_en": "Patches Protobuf wire-format field-6 inside Antigravity/Cursor SQLite `state.vscdb` and atomically updates `~/.codex/auth.json` (with `.bak` backup) in under `300ms`.",
+    "source": "scripts/lib/ide-vscdb-injector.mjs"
+  },
+  {
+    "id": "stealth-pkce-enroll",
+    "icon": "layers",
+    "title_vi": "Nạp OAuth2 / PKCE S256 nền từ Stealth Browser",
+    "body_vi": "Tự động thu hoạch OAuth `refresh_token` cho `Antigravity`, `Gemini CLI`, `Cursor`, `Claude Code` và `Codex Gateway` (`auth.openai.com` PKCE `S256`) từ hồ sơ trình duyệt chạy nền mà không bao giờ đụng tới hồ sơ khách hàng `8xxx` hay cửa sổ bạn đang mở.",
+    "title_en": "Headless Stealth OAuth2 / PKCE S256 Enrollment",
+    "body_en": "Harvests OAuth `refresh_token` credentials for `Antigravity`, `Gemini CLI`, `Cursor`, `Claude Code`, and `Codex Gateway` (`auth.openai.com` PKCE `S256`) headlessly while guarding `8xxx` and user-headed profiles.",
+    "source": "scripts/lib/stealth-oauth-enroll.mjs"
+  },
+  {
+    "id": "cloudcode-codex-quota",
+    "icon": "timeline",
+    "title_vi": "Thăm dò Hạn mức CloudCode & Codex + 1-Token SSE Wakeup",
+    "body_vi": "Kiểm tra trực tiếp hạn mức 3 bước Google CloudCode cùng cửa sổ `5h Session` / `Weekly` (`wham/usage`) của Codex theo yêu cầu, kèm tính năng bắn 1-token SSE khởi động trước bộ đếm làm mới hạn mức 5 giờ.",
+    "title_en": "Live CloudCode & Codex Quota + 1-Token SSE Wakeup",
+    "body_en": "Queries 3-stage Google CloudCode quota and OpenAI Codex `5h` / `Weekly` (`wham/usage`) windows on demand, plus 1-token SSE wakeup pings to start 5-hour quota reset timers early.",
+    "source": "host/server.mjs"
+  },
+  {
+    "id": "ninerouter-failover-sync",
+    "icon": "cpu",
+    "title_vi": "Đồng bộ Điểm Sức khỏe healthScore sang 9Router",
+    "body_vi": "Tự động chuyển hóa `healthScore` (`0–100`) của cả nhóm tài khoản `Antigravity`, `Gemini CLI` và `Codex Gateway` thành thứ tự ưu tiên failover `priority = 1..N` trên **9Router (:20128)**, tự hạ bậc các kết nối bị `429` hoặc `502`.",
+    "title_en": "9Router Failover Priority Sync via healthScore",
+    "body_en": "Translates composite `0–100` `healthScore` metrics across `Antigravity`, `Gemini CLI`, and `Codex Gateway` directly into **9Router (:20128)** `priority = 1..N` failover chains, demoting `429`/`502` nodes automatically.",
+    "source": "scripts/sync-cockpit-to-ide-console.mjs"
+  },
+  {
+    "id": "desktop-autoupdate-ssot",
+    "icon": "folder",
+    "title_vi": "Khay Hệ thống, Đồng bộ Đa IDE & Cập nhật 1 Chạm",
+    "body_vi": "Đóng gói chuẩn Electron Desktop (`@dev/hub-desktop-host-kit`) với menu khay hệ thống nhanh, đồng bộ 1 chạm Skills/MCP giữa `.cursor` và `.claude`, và nâng cấp trực tiếp từ GitHub Releases ngay trên thanh Header.",
+    "title_en": "System Tray, Cross-IDE Config Sync & 1-Click Update",
+    "body_en": "Built on the shared `@dev/hub-desktop-host-kit` Electron runtime with System Tray quick actions, 1-click `.cursor` ↔ `.claude` Skills/MCP mirroring, and Header auto-updates.",
+    "source": "electron/main.cjs"
+  }
+]

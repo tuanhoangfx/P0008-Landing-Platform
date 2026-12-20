@@ -6,18 +6,96 @@
  *  - a `staticSite` hosting entry builds from outside P0008 (a hand-rolled landing).
  * Warns (exit 0) about known migration debt: product-local landing code outside the platform.
  *
- *   node Tool/P0008-Landing-Platform/scripts/audit-sites.mjs [--json]
+ *   node Tool/P0008-Landing-Platform/scripts/audit-sites.mjs [--json] [--verify-live]
  */
 import fs from "node:fs";
 import path from "node:path";
+import { spawnSync } from "node:child_process";
 import { createContent, expandSections, renderPage, sectionsOf } from "../engine/render.mjs";
 import { devRoot, listSites, loadSite, platformRoot, sectionsDir } from "../engine/site.mjs";
 
 const { LENOVO_SPA_PRODUCTS } = await import(new URL(`file:///${path.join(devRoot, "Tool/scripts/lib/lenovo-spa-products.mjs").replace(/\\/g, "/")}`));
+const verifyLive = process.argv.includes("--verify-live");
 const failures = [];
 const warnings = [];
 const passes = [];
+const liveChecks = [];
 const rel = (p) => path.relative(devRoot, p).replace(/\\/g, "/");
+
+let cachedGhToken = null;
+function getGhToken() {
+  if (cachedGhToken !== null) return cachedGhToken;
+  const fromEnv = String(process.env.GH_TOKEN || process.env.GITHUB_TOKEN || "").trim();
+  if (fromEnv) {
+    cachedGhToken = fromEnv;
+    return cachedGhToken;
+  }
+  const res = spawnSync("gh", ["auth", "token"], { encoding: "utf8", shell: process.platform === "win32" });
+  cachedGhToken = res.status === 0 ? String(res.stdout || "").trim() : "";
+  return cachedGhToken;
+}
+
+async function checkGhPrivateReleaseAsset(downloadUrl) {
+  const m = String(downloadUrl).match(/^https:\/\/github\.com\/([^/]+\/[^/]+)\/releases\/download\/([^/]+)\/(.+)$/);
+  if (!m) return null;
+  const [, repo, tag, assetName] = m;
+  const token = getGhToken();
+  if (!token) return null;
+  try {
+    const res = await fetch(`https://api.github.com/repos/${repo}/releases/tags/${encodeURIComponent(tag)}`, {
+      headers: {
+        Accept: "application/vnd.github+json",
+        Authorization: `Bearer ${token}`,
+        "User-Agent": "P0008-AuditSites/1.0",
+      },
+    });
+    if (!res.ok) return null;
+    const relData = await res.json();
+    const asset = (relData.assets || []).find((a) => a.name === assetName && a.state === "uploaded");
+    if (!asset) return null;
+    return { repo, tag, assetName, size: asset.size };
+  } catch {
+    return null;
+  }
+}
+
+async function checkLiveUrl(url, { method = "HEAD", expectText = null, expectMinBytes = 0, expectExactBytes = 0 } = {}) {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 15000);
+  try {
+    const reqMethod = expectText ? "GET" : method;
+    let res = await fetch(url, { method: reqMethod, redirect: "follow", signal: controller.signal });
+    if (!expectText && reqMethod === "HEAD" && (res.status === 405 || res.status === 403)) {
+      res = await fetch(url, {
+        method: "GET",
+        headers: { Range: "bytes=0-0" },
+        redirect: "follow",
+        signal: controller.signal,
+      });
+    }
+    if (!res.ok && res.status !== 206) {
+      return { ok: false, reason: `HTTP ${res.status}` };
+    }
+    const lenHeader = Number(res.headers.get("content-length") || 0);
+    if (expectExactBytes > 0 && reqMethod === "HEAD" && lenHeader > 0 && lenHeader !== expectExactBytes) {
+      return { ok: false, reason: `content-length ${lenHeader} ≠ local ${expectExactBytes}` };
+    }
+    if (expectMinBytes > 0 && reqMethod === "HEAD" && lenHeader > 0 && lenHeader < expectMinBytes) {
+      return { ok: false, reason: `content-length ${lenHeader} < ${expectMinBytes}` };
+    }
+    if (expectText) {
+      const body = await res.text();
+      if (!body.includes(expectText)) {
+        return { ok: false, reason: `body missing expected "${expectText}"` };
+      }
+    }
+    return { ok: true, status: res.status, bytes: lenHeader };
+  } catch (err) {
+    return { ok: false, reason: err?.message || String(err) };
+  } finally {
+    clearTimeout(timer);
+  }
+}
 
 for (const id of listSites()) {
   const site = loadSite(id);
@@ -48,6 +126,29 @@ for (const id of listSites()) {
   }
   for (const s of ctx.steps) if (s.shot && !ctx.hasPublic(s.shot)) failures.push(`${id}: step ${s.id} shot ${s.shot} missing in public/`);
 
+  // Tutorial video & bilingual WebVTT subtitle coverage audit.
+  const siteLangs = c.langs ?? ["vi"];
+  const videoDir = path.join(site.dir, "public/video");
+  const tutorialMp4 = path.join(videoDir, "tutorial.mp4");
+  const hasTutorialVideo = fs.existsSync(tutorialMp4);
+  if (hasTutorialVideo) {
+    const mp4Bytes = fs.statSync(tutorialMp4).size;
+    if (mp4Bytes < 10_000) failures.push(`${id}: public/video/tutorial.mp4 is too small (${mp4Bytes}B)`);
+    const primaryLang = siteLangs[0] ?? "vi";
+    if (!ctx.hasPublic(`video/tutorial.${primaryLang}.vtt`)) {
+      failures.push(`${id}: tutorial.mp4 present without primary subtitle video/tutorial.${primaryLang}.vtt`);
+    }
+    for (const lang of siteLangs.slice(1)) {
+      if (!ctx.hasPublic(`video/tutorial.${lang}.vtt`)) {
+        warnings.push(`${id}: tutorial.mp4 missing bilingual subtitle video/tutorial.${lang}.vtt`);
+      }
+    }
+    if (!ctx.hasPublic("video/tutorial.chapters.vtt")) warnings.push(`${id}: tutorial.mp4 missing video/tutorial.chapters.vtt`);
+    if (!ctx.hasPublic("video/tutorial-poster.jpg")) warnings.push(`${id}: tutorial.mp4 missing video/tutorial-poster.jpg`);
+  } else if ((c.template ?? "product-guide") === "product-guide") {
+    warnings.push(`${id}: no public/video/tutorial.mp4 recorded yet`);
+  }
+
   // Hosting entry + product manifest agree with the site.
   const entry = LENOVO_SPA_PRODUCTS[c.registryKey];
   if (!entry) failures.push(`${id}: no "${c.registryKey}" in lenovo-spa-products.mjs`);
@@ -72,7 +173,74 @@ for (const id of listSites()) {
       if (!String(m.urls?.site ?? "").startsWith(c.origin + c.base)) failures.push(`${id}: ${m.code} urls.site should be ${c.origin}${c.base}`);
     }
   }
+
+  // Desktop release.json SSOT + optional live HTTP verification (--verify-live).
+  const releaseFile = path.join(site.dir, "content/release.json");
+  if (fs.existsSync(releaseFile)) {
+    const relJson = JSON.parse(fs.readFileSync(releaseFile, "utf8"));
+    for (const rk of ["tag", "url", "size", "sha256"]) {
+      if (!relJson[rk]) failures.push(`${id}: content/release.json missing "${rk}"`);
+    }
+    const relVersion = String(relJson.tag || "").replace(/^v/i, "");
+    const installerName = String(relJson.url || "").split("/").pop() || "installer.exe";
+    if (relJson.sha256 && !/^[a-f0-9]{64}$/i.test(String(relJson.sha256))) {
+      failures.push(`${id}: content/release.json invalid sha256 "${relJson.sha256}"`);
+    }
+    if (verifyLive) {
+      const baseSiteUrl = `${c.origin}${c.base}`;
+      const downloadPageUrl = `${baseSiteUrl}download/`;
+      const tutorialUrl = hasTutorialVideo ? `${baseSiteUrl}video/tutorial.mp4` : null;
+      const localMp4Bytes = hasTutorialVideo ? fs.statSync(tutorialMp4).size : 0;
+      liveChecks.push(
+        (async () => {
+          const dlRes = await checkLiveUrl(downloadPageUrl, { expectText: relVersion });
+          if (!dlRes.ok) {
+            failures.push(`${id} [live]: ${downloadPageUrl} failed (${dlRes.reason})`);
+          } else {
+            passes.push(`${id} [live] download page OK (${downloadPageUrl} @ v${relVersion})`);
+          }
+          if (tutorialUrl) {
+            const vidRes = await checkLiveUrl(tutorialUrl, { expectExactBytes: localMp4Bytes });
+            if (!vidRes.ok) {
+              failures.push(`${id} [live]: ${tutorialUrl} failed (${vidRes.reason})`);
+            } else {
+              passes.push(`${id} [live] tutorial video OK (${tutorialUrl} · ${(localMp4Bytes / 1048576).toFixed(2)} MB)`);
+            }
+          }
+          if (relJson.url) {
+            const instRes = await checkLiveUrl(relJson.url, { expectMinBytes: 1_000_000 });
+            if (!instRes.ok) {
+              const ghPriv = await checkGhPrivateReleaseAsset(relJson.url);
+              if (ghPriv) {
+                passes.push(`${id} [live] GitHub Release .exe OK via GH API (${installerName} · ${(ghPriv.size / 1048576).toFixed(1)} MB)`);
+              } else {
+                failures.push(`${id} [live]: installerUrl ${relJson.url} failed (${instRes.reason})`);
+              }
+            } else {
+              passes.push(`${id} [live] GitHub Release .exe OK (${installerName})`);
+            }
+          }
+          if (relJson.feedUrl) {
+            const feedRes = await checkLiveUrl(relJson.feedUrl, { expectText: `version: ${relVersion}` });
+            if (!feedRes.ok) {
+              const ghPrivFeed = await checkGhPrivateReleaseAsset(relJson.feedUrl);
+              if (!ghPrivFeed) {
+                failures.push(`${id} [live]: feedUrl ${relJson.feedUrl} failed (${feedRes.reason})`);
+              }
+            }
+          }
+        })(),
+      );
+    }
+  } else {
+    warnings.push(`${id}: no content/release.json`);
+  }
+
   passes.push(`${id} (${c.registryKey} → ${c.origin}${c.base})`);
+}
+
+if (liveChecks.length > 0) {
+  await Promise.all(liveChecks);
 }
 
 // Section library: every section documented, every marker resolvable, unused ones flagged.

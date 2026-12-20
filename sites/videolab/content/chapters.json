@@ -5,10 +5,10 @@
     "color": "#a78bfa",
     "title_vi": "Cài đặt",
     "kicker_vi": "Bắt đầu",
-    "summary_vi": "Tải bộ cài Windows, mở Video Lab và làm quen 6 khu vực làm việc: Studio, Reup, Cut, Mixer, Encode và System.",
+    "summary_vi": "Tải bộ cài Windows, mở Video Flow và làm quen 7 khu vực làm việc: Flow, Studio, Thumbnail, Reup, Cut, Mixer, Encode và System.",
     "title_en": "Install",
     "kicker_en": "Get started",
-    "summary_en": "Download the Windows installer, open Video Lab and explore the 6 workspaces: Studio, Reup, Cut, Mixer, Encode and System."
+    "summary_en": "Download the Windows installer, open Video Flow and explore the workspaces: Flow, Studio, Thumbnail, Reup, Cut, Mixer, Encode and System."
   },
   {
     "id": "studio",

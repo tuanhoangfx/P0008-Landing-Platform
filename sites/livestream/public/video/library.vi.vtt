@@ -1,0 +1,9 @@
+WEBVTT
+
+1
+00:00:00.220 --> 00:00:05.262
+Chương hai: Quản lý kho video Google Drive và tự động quét thông số kỹ thuật bằng FFmpeg.
+
+2
+00:00:06.032 --> 00:00:17.056
+Sang tab Library để thêm liên kết tệp hoặc thư mục Google Drive. Chỉ cần bấm Probe Metadata, FFmpeg sẽ tự động kiểm tra độ phân giải Full HD hay 4K, thời lượng và dung lượng trước khi đưa vào phát lặp.

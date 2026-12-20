@@ -1,0 +1,337 @@
+{
+  "heroShot": "accounts-overview",
+  "highlights": [
+    "accounts-overview",
+    "account-detail-modal",
+    "stealth-enroll-dialog",
+    "quota-workspace",
+    "sessions-workspace",
+    "upstream-gate"
+  ],
+  "pipeline": [
+    {
+      "chapter": "accounts",
+      "color": "#a78bfa"
+    },
+    {
+      "chapter": "quota",
+      "color": "#38bdf8"
+    },
+    {
+      "chapter": "sessions",
+      "color": "#34d399"
+    }
+  ],
+  "vi": {
+    "meta": {
+      "title": "IDE Console — Quản trị tài khoản OAuth2, Hạn mức CloudCode/Codex & Chuyển phiên Đa AI IDE trên Windows",
+      "description": "IDE Console hợp nhất tài khoản Antigravity, Cursor, Claude Code, Gemini CLI và Codex Gateway với mã hóa AES-256-GCM, thăm dò hạn mức thực tế, nạp OAuth nền từ Stealth Browser và cân bằng tải 9Router.",
+      "ogTitle": "IDE Console — Trung tâm Điều phối Tài khoản & Hạn mức Đa AI IDE trên Windows",
+      "ogDescription": "Quản lý hơn 200 tài khoản AI IDE, chuyển phiên state.vscdb & ~/.codex/auth.json dưới 300ms, thăm dò hạn mức 5h/Tuần và đồng bộ 9Router."
+    },
+    "hero": {
+      "pill": "Windows · Multi-IDE OAuth2 Vault · Quota & 9Router Failover",
+      "title": "Một trung tâm điều phối cho",
+      "titleEm": "toàn bộ tài khoản & phiên AI IDE",
+      "lead": "Hợp nhất Antigravity, Cursor, Claude Code, Gemini CLI và Codex Gateway trong kho mã hóa AES-256-GCM cục bộ — thăm dò hạn mức 5h/Tuần thực tế, nạp OAuth nền từ Stealth Browser và chuyển phiên đăng nhập chỉ trong 1 chạm.",
+      "primary": "Tải IDE Console (.exe)",
+      "secondary": "Xem hướng dẫn",
+      "stepsSuffix": "bước"
+    },
+    "stats": [
+      {
+        "count": 5,
+        "suffix": " hệ AI IDE",
+        "label": "Antigravity · Cursor · Claude · Gemini · Codex"
+      },
+      {
+        "text": "< 300 ms",
+        "label": "Chuyển phiên state.vscdb & ~/.codex/auth.json"
+      },
+      {
+        "text": "AES-256-GCM",
+        "label": "Mã hóa kho khóa cục bộ & liên kết P0020"
+      },
+      {
+        "text": "9Router Sync",
+        "label": "Tự động xếp hạng ưu tiên failover theo healthScore"
+      }
+    ],
+    "pipelineHead": {
+      "eyebrow": "Cách hoạt động",
+      "title": "Ba phân hệ chuyên sâu.",
+      "titleEm": "Một vòng lặp vận hành tự chủ.",
+      "lead": "Từ nạp phiên OAuth nền qua Stealth Browser, giám sát hạn mức 5h/Tuần đến chuyển đổi tức thì tài khoản khỏe nhất cho IDE và 9Router."
+    },
+    "pipelineNodes": [
+      {
+        "body": "Đồng bộ kho khóa AES-256-GCM hoặc nạp OAuth PKCE mới từ hồ sơ Stealth Browser (P0003) chạy nền, tự động khớp thông tin bảo hành từ Data Box (P0020).",
+        "out": "Xếp hạng healthScore 0–100 →"
+      },
+      {
+        "body": "Thăm dò hạn mức thực tế qua giao thức CloudCode 3 bước và Codex wham/usage, gửi 1-token SSE khởi động sớm chu kỳ đặt lại 5 giờ.",
+        "out": "Loại trừ tài khoản chạm trần 429 →"
+      },
+      {
+        "body": "Bấm Switch hoặc Auto-Switch Best để ghi thẳng phiên mới vào state.vscdb / ~/.codex/auth.json và đẩy bảng ưu tiên failover sang 9Router (:20128).",
+        "out": "Vận hành liên tục không gián đoạn ✓"
+      }
+    ],
+    "featuresHead": {
+      "eyebrow": "Tính năng",
+      "title": "Kiến trúc tự chủ,",
+      "titleEm": "tối ưu cho dàn AI Agent song song.",
+      "lead": "Loại bỏ hoàn toàn sự phụ thuộc vào trình biên dịch nặng nề hay thao tác đăng nhập thủ công lặp đi lặp lại giữa nhiều IDE."
+    },
+    "guideHead": {
+      "eyebrow": "Hướng dẫn nhanh",
+      "title": "Từ cài đặt đến",
+      "titleEm": "dàn tài khoản AI tự động chuyển đổi.",
+      "lead": "Cuộn xuống để đi qua từng màn hình — toàn bộ ảnh chụp được trích xuất trực tiếp từ ứng dụng thật.",
+      "more": "Xem đủ {n} bước hướng dẫn →"
+    },
+    "videoHead": {
+      "eyebrow": "Video hướng dẫn",
+      "title": "Xem một lượt,",
+      "titleEm": "vận hành ngay.",
+      "lead": "Trực quan hóa quy trình quản lý Accounts, Quota, Sessions và Upstream Gate."
+    },
+    "faqHead": {
+      "eyebrow": "Hỏi đáp",
+      "title": "Câu hỏi thường gặp"
+    },
+    "cta": {
+      "title": "Sẵn sàng cài đặt IDE Console?",
+      "body": "Bộ cài Windows 64-bit đóng gói sẵn Sovereign Host API (:6012), giao diện chuẩn Hub-UI, khay hệ thống nhanh và cơ chế tự cập nhật 1 chạm từ GitHub Releases.",
+      "primary": "Tải IDE Console",
+      "secondary": "Hướng dẫn cài đặt"
+    },
+    "guidePage": {
+      "title": "Hướng dẫn sử dụng IDE Console (Accounts, Quota, Sessions, 9Router) — từng bước, có ảnh thật",
+      "description": "Hướng dẫn chi tiết IDE Console: nạp OAuth nền từ Stealth Browser, kiểm tra hạn mức CloudCode/Codex 5h & Tuần, chuyển phiên IDE tức thì và đồng bộ 9Router.",
+      "ogTitle": "Hướng dẫn sử dụng IDE Console",
+      "eyebrow": "Hướng dẫn",
+      "stepsSuffix": "bước",
+      "h1": "Làm chủ IDE Console",
+      "h1Em": "trong vài phút.",
+      "lead": "Ba chương ngắn theo đúng trình tự thực tế: Kho Tài khoản & Stealth OAuth, Giám sát Hạn mức & 9Router, và Chuyển phiên Đa IDE.",
+      "videoEyebrow": "Video đầy đủ",
+      "videoTitle": "Xem toàn bộ trong vài phút",
+      "videoLead": "",
+      "stepsEyebrow": "Tất cả các bước",
+      "stepsTitle": "Toàn bộ hành trình,",
+      "stepsTitleEm": "một trang."
+    },
+    "downloadPage": {
+      "title": "Tải IDE Console (Antigravity · Cursor · Claude · Gemini · Codex) cho Windows",
+      "description": "Tải bộ cài IDE Console mới nhất cho Windows 10/11 64-bit. Kèm Sovereign Host API :6012, mã hóa AES-256-GCM và tự động cập nhật 1 chạm.",
+      "h1": "Tải IDE Console",
+      "latest": "Bản mới nhất",
+      "primary": "Tải bộ cài (.exe)",
+      "all": "Tất cả phiên bản",
+      "note": "Bấm nút để tải trực tiếp từ GitHub Releases kèm kiểm chứng mã băm SHA-256 và hỗ trợ tự cập nhật ngay trên thanh Header.",
+      "install": [
+        {
+          "title": "Chạy file `IDE-Console-Setup-….exe`",
+          "body": "Nếu Windows SmartScreen hiện thông báo, chọn *More info → Run anyway*."
+        },
+        {
+          "title": "Tự động khởi tạo môi trường",
+          "body": "Trình cài đặt tự thiết lập ứng dụng Desktop, Host API `:6012` cục bộ cùng lối tắt trên Desktop và Start Menu."
+        },
+        {
+          "title": "Mở IDE Console",
+          "body": "Ứng dụng tự động nhận diện kho `~/.antigravity_cockpit`, `~/.codex/auth.json` và 7 runtime AI trên máy để sẵn sàng chuyển đổi."
+        }
+      ],
+      "reqs": [
+        {
+          "label": "Hệ điều hành",
+          "value": "Windows 10 / 11 · 64-bit"
+        },
+        {
+          "label": "Nền tảng hỗ trợ",
+          "value": "Antigravity · Cursor · Claude Code · Gemini CLI · Codex"
+        },
+        {
+          "label": "Liên kết hệ sinh thái",
+          "value": "Stealth Browser (P0003) · Data Box (P0020) · 9Router"
+        },
+        {
+          "label": "Cập nhật",
+          "value": "1-Click Auto-Update trên thanh Header"
+        }
+      ],
+      "guideLink": "Xem hướng dẫn có ảnh →"
+    },
+    "rail": {
+      "top": "Giới thiệu",
+      "pipeline": "Cách hoạt động",
+      "features": "Tính năng",
+      "guide": "Hướng dẫn",
+      "video": "Video",
+      "faq": "Hỏi đáp",
+      "download": "Tải về",
+      "chapters": "Các chương",
+      "steps": "Tất cả các bước",
+      "chapterSteps": "Các bước",
+      "allChapters": "← Tất cả chương"
+    }
+  },
+  "en": {
+    "meta": {
+      "title": "IDE Console — Multi-IDE OAuth2 Vault, CloudCode/Codex Quota & Session Switcher for Windows",
+      "description": "IDE Console unifies Antigravity, Cursor, Claude Code, Gemini CLI, and Codex Gateway accounts with local AES-256-GCM encryption, live quota telemetry, headless Stealth OAuth enrollment, and 9Router failover balancing.",
+      "ogTitle": "IDE Console — Sovereign Multi-IDE Account & Quota Orchestrator for Windows",
+      "ogDescription": "Manage 200+ AI IDE accounts, switch state.vscdb & ~/.codex/auth.json sessions in under 300ms, probe 5h/Weekly quotas, and rebalance 9Router."
+    },
+    "hero": {
+      "pill": "Windows · Multi-IDE OAuth2 Vault · Quota & 9Router Failover",
+      "title": "One sovereign console for",
+      "titleEm": "every AI IDE account & session",
+      "lead": "Unify Antigravity, Cursor, Claude Code, Gemini CLI, and Codex Gateway inside a local AES-256-GCM vault — probe live 5h/Weekly quotas, enroll OAuth tokens headlessly via Stealth Browser, and switch active sessions in one click.",
+      "primary": "Download IDE Console (.exe)",
+      "secondary": "Read the guide",
+      "stepsSuffix": "steps"
+    },
+    "stats": [
+      {
+        "count": 5,
+        "suffix": " AI runtimes",
+        "label": "Antigravity · Cursor · Claude · Gemini · Codex"
+      },
+      {
+        "text": "< 300 ms",
+        "label": "Direct state.vscdb & ~/.codex/auth.json switch"
+      },
+      {
+        "text": "AES-256-GCM",
+        "label": "Local encrypted vault & P0020 cross-link"
+      },
+      {
+        "text": "9Router Sync",
+        "label": "Automated failover priority ranking by healthScore"
+      }
+    ],
+    "pipelineHead": {
+      "eyebrow": "How it works",
+      "title": "Three focused workspaces.",
+      "titleEm": "One closed-loop workflow.",
+      "lead": "From headless Stealth OAuth enrollment and 5h/Weekly quota telemetry to instant session switching across IDEs and 9Router."
+    },
+    "pipelineNodes": [
+      {
+        "body": "Sync your AES-256-GCM store or enroll fresh OAuth PKCE tokens from headless Stealth Browser (P0003) profiles, cross-linked with Data Box (P0020).",
+        "out": "Compute 0–100 healthScore →"
+      },
+      {
+        "body": "Probe live quotas via 3-stage CloudCode and Codex wham/usage endpoints, and fire 1-token SSE wakeup pings to start 5-hour reset windows early.",
+        "out": "Filter out 429 rate-limited nodes →"
+      },
+      {
+        "body": "Click Switch or Auto-Switch Best to patch state.vscdb / ~/.codex/auth.json directly and push failover priorities to 9Router (:20128).",
+        "out": "Zero-downtime coding ✓"
+      }
+    ],
+    "featuresHead": {
+      "eyebrow": "Features",
+      "title": "Sovereign local engine,",
+      "titleEm": "built for parallel AI agents.",
+      "lead": "Eliminate manual sign-in churn and blind rate-limit hits across every AI coding tool on your workstation."
+    },
+    "guideHead": {
+      "eyebrow": "Quick guide",
+      "title": "From install to",
+      "titleEm": "automated multi-IDE failover.",
+      "lead": "Scroll through each screen — every screenshot is captured directly from the live application.",
+      "more": "See all {n} steps →"
+    },
+    "videoHead": {
+      "eyebrow": "Video tutorial",
+      "title": "Watch once,",
+      "titleEm": "master the flow.",
+      "lead": "Visual walkthrough of Accounts, Quota, Sessions, and the Upstream Gate."
+    },
+    "faqHead": {
+      "eyebrow": "FAQ",
+      "title": "Frequently asked questions"
+    },
+    "cta": {
+      "title": "Ready to install IDE Console?",
+      "body": "Windows 64-bit installer bundling the local Sovereign Host API (:6012), Golden Hub-UI shell, System Tray controls, and 1-click GitHub Releases auto-updates.",
+      "primary": "Download IDE Console",
+      "secondary": "Install guide"
+    },
+    "guidePage": {
+      "title": "IDE Console guide (Accounts, Quota, Sessions, 9Router) — step by step, with real screenshots",
+      "description": "Step-by-step IDE Console guide: headless Stealth OAuth enrollment, live CloudCode/Codex 5h & Weekly quota probes, instant IDE switching, and 9Router sync.",
+      "ogTitle": "IDE Console user guide",
+      "eyebrow": "Guide",
+      "stepsSuffix": "steps",
+      "h1": "Master IDE Console",
+      "h1Em": "in minutes.",
+      "lead": "Three concise chapters following your daily workflow: Unified Vault & Stealth OAuth, Quota Telemetry & 9Router, and Multi-IDE Session Switching.",
+      "videoEyebrow": "Full video",
+      "videoTitle": "The complete walkthrough",
+      "videoLead": "",
+      "stepsEyebrow": "All steps",
+      "stepsTitle": "Every screen,",
+      "stepsTitleEm": "on one page."
+    },
+    "downloadPage": {
+      "title": "Download IDE Console (Antigravity · Cursor · Claude · Gemini · Codex) for Windows",
+      "description": "Download the latest IDE Console installer for Windows 10/11 64-bit with bundled Host API :6012, AES-256-GCM encryption, and 1-click auto-updates.",
+      "h1": "Download IDE Console",
+      "latest": "Latest release",
+      "primary": "Download installer (.exe)",
+      "all": "All versions",
+      "note": "Downloads directly from GitHub Releases with SHA-256 verification and 1-click Header auto-update support.",
+      "install": [
+        {
+          "title": "Run `IDE-Console-Setup-….exe`",
+          "body": "If Windows SmartScreen appears, click *More info → Run anyway*."
+        },
+        {
+          "title": "Automatic local setup",
+          "body": "Configures the Electron shell, local Host API `:6012`, and Desktop/Start Menu shortcuts automatically."
+        },
+        {
+          "title": "Launch IDE Console",
+          "body": "Detects `~/.antigravity_cockpit`, `~/.codex/auth.json`, and active IDE runtimes on your PC immediately."
+        }
+      ],
+      "reqs": [
+        {
+          "label": "System",
+          "value": "Windows 10 / 11 · 64-bit"
+        },
+        {
+          "label": "Supported IDEs",
+          "value": "Antigravity · Cursor · Claude Code · Gemini CLI · Codex"
+        },
+        {
+          "label": "Workspace Bridges",
+          "value": "Stealth Browser (P0003) · Data Box (P0020) · 9Router"
+        },
+        {
+          "label": "Updates",
+          "value": "1-Click Header Auto-Update"
+        }
+      ],
+      "guideLink": "See the illustrated guide →"
+    },
+    "rail": {
+      "top": "Overview",
+      "pipeline": "How it works",
+      "features": "Features",
+      "guide": "Guide",
+      "video": "Video",
+      "faq": "FAQ",
+      "download": "Download",
+      "chapters": "Chapters",
+      "steps": "All steps",
+      "chapterSteps": "Steps",
+      "allChapters": "← All chapters"
+    }
+  }
+}

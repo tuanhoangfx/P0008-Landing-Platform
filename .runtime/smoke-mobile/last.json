@@ -1,0 +1,76 @@
+{
+  "finishedAt": "2026-10-29T22:31:48.686Z",
+  "code": "P0008",
+  "profile": "9991",
+  "plane": "local",
+  "local": "http://127.0.0.1:3008",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "scenarios": {
+    "filterbar": {
+      "ok": true,
+      "evidence": "E:\\Dev\\Tool\\P0008-Landing-Platform\\.runtime\\smoke-mobile\\20261030-052121-filterbar-390x844",
+      "rowLayoutOk": true,
+      "searchTop": 64,
+      "toolbarTop": 64,
+      "toolbarWidth": 0,
+      "filtersTop": 103,
+      "actionsTop": 103,
+      "searchToolbarRow": true,
+      "strictRow1SameLine": true,
+      "hiddenRow1Extras": true,
+      "mobileExtraFiltersHidden": true,
+      "filtersDoNotOverlapActions": true,
+      "visibleFilterCount": 1,
+      "searchAboveToolbar": false,
+      "filtersActionsRow": true,
+      "toolsAboveBand": true,
+      "actionsRight": true,
+      "liveOverlapsSearch": false,
+      "headerMetaHiddenOnMobile": true,
+      "distinctDisplayAndFilterIcons": true,
+      "distinctFilterTriggerIconsWithinBar": true,
+      "filterTriggerLabels": [
+        "Filter by Usage=emoji:🌐"
+      ],
+      "vw": 390,
+      "popoverChecks": {
+        "ok": true,
+        "displayPopover": {
+          "tested": true,
+          "open": true,
+          "width": 295,
+          "left": 37,
+          "right": 332,
+          "top": 92,
+          "bottom": 756,
+          "fitsViewport": true
+        },
+        "filterPopover": {
+          "tested": true,
+          "open": true,
+          "width": 294,
+          "left": 20,
+          "right": 313,
+          "fitsViewport": true
+        }
+      }
+    },
+    "directory-row": {
+      "ok": true,
+      "evidence": "E:\\Dev\\Tool\\P0008-Landing-Platform\\.runtime\\smoke-mobile\\20261030-052125-directory-row-390x844",
+      "click": {
+        "clicked": true,
+        "kind": "TR"
+      },
+      "modal": {
+        "open": false,
+        "rowSelected": true
+      },
+      "mainOk": true
+    }
+  },
+  "ok": true
+}

@@ -1,6 +1,7 @@
 import {
   DIRECTORY_CELL_TRUNCATE,
   DirectoryTableBodyCell,
+  HubDirectoryEmptyCell,
   HubDirectorySearchHighlightText,
   type HubDirectoryColumnDef,
 } from "@tool-workspace/hub-ui";
@@ -9,9 +10,10 @@ import { sectionGroupEmoji, sectionGroupLabel } from "../../lib/section-groups";
 import type { SectionColumnKey } from "./section-columns";
 
 function Text({ text, terms, className }: { text: string; terms: readonly string[]; className: string }) {
+  if (!text) return <HubDirectoryEmptyCell className={`${DIRECTORY_CELL_TRUNCATE} ${className}`} />;
   return (
     <span className={`${DIRECTORY_CELL_TRUNCATE} ${className}`}>
-      {text && terms.length ? <HubDirectorySearchHighlightText text={text} terms={[...terms]} /> : text || "—"}
+      {terms.length ? <HubDirectorySearchHighlightText text={text} terms={[...terms]} /> : text}
     </span>
   );
 }
@@ -51,9 +53,11 @@ export function renderSectionCell(col: HubDirectoryColumnDef<SectionColumnKey>, 
     case "blocks":
       return (
         <DirectoryTableBodyCell key={key} colClass={colClass}>
-          <span className={`${DIRECTORY_CELL_TRUNCATE} hub-users-cell-muted`}>
-            {row.blocks.length ? row.blocks.join(", ") : "—"}
-          </span>
+          {row.blocks.length ? (
+            <span className={`${DIRECTORY_CELL_TRUNCATE} hub-users-cell-muted`}>{row.blocks.join(", ")}</span>
+          ) : (
+            <HubDirectoryEmptyCell className="hub-users-cell-muted" />
+          )}
         </DirectoryTableBodyCell>
       );
     case "keys":

@@ -1,0 +1,65 @@
+{
+  "voice": "vi-VN-HoaiMyNeural",
+  "rate": "+8%",
+  "captionFix": {
+    "livestream chấm infi hai tám chấm com gạch chéo intro": "livestream.infi28.com/intro",
+    "r t m p": "RTMP",
+    "ép ép m p e g": "FFmpeg",
+    "hai tư trên bảy": "24/7",
+    "bốn ca": "4K"
+  },
+  "intro": {
+    "kicker": "Video hướng dẫn",
+    "title": "Auto Livestream 24/7",
+    "sub": "Phát trực tiếp YouTube Đa kênh · Google Drive & Local · Nhân FFmpeg Đi kèm",
+    "say": "Chào bạn! Đây là Auto Livestream hai tư trên bảy — công cụ phát trực tiếp YouTube đa kênh liên tục ngay trên máy tính Windows, tích hợp sẵn nhân ép ép m p e g và kết nối trực tiếp với Google Drive hoặc ổ cứng cục bộ.",
+    "en": "Welcome to Auto Livestream 24/7 — continuous multi-channel YouTube broadcasting from Google Drive or local disk with bundled FFmpeg."
+  },
+  "chapters": {
+    "install": {
+      "say": "Chương một: Quản lý đa luồng phát trực tiếp hai tư trên bảy và cấu hình khóa r t m p bảo mật.",
+      "en": "Chapter 1: Multi-Channel 24/7 Broadcast Dashboard & Masked RTMP Keys."
+    },
+    "library": {
+      "say": "Chương hai: Quản lý kho video Google Drive và tự động quét thông số kỹ thuật bằng ép ép m p e g.",
+      "en": "Chapter 2: Google Drive Video Library & Automated FFmpeg Metadata Probing."
+    },
+    "system": {
+      "say": "Chương ba: Kiểm tra nhân ép ép m p e g đóng gói sẵn và tự động cập nhật phiên bản mới một chạm.",
+      "en": "Chapter 3: Bundled FFmpeg Runtime Verification & 1-Click Header Auto-Update."
+    }
+  },
+  "scenes": {
+    "streams-overview": {
+      "label": "Bảng điều khiển luồng phát 24/7",
+      "say": "Màn hình Streams hiển thị toàn bộ danh sách kênh đang phát trực tiếp, kênh hẹn giờ hoặc đang chờ, kèm thời lượng phát liên tục và bảng nhật ký Console theo dõi tốc độ khung hình theo thời gian thực ở cột bên phải.",
+      "vi": "Theo dõi đồng thời nhiều kênh phát trực tiếp 24/7 cùng nhật ký FFmpeg Console theo thời gian thực.",
+      "en": "Monitor concurrent 24/7 broadcast channels with real-time FFmpeg Console telemetry on the right rail."
+    },
+    "stream-detail": {
+      "label": "Cấu hình RTMP, Dự phòng & Hẹn giờ",
+      "say": "Bấm vào kênh phát để thiết lập máy chủ r t m p chính và dự phòng, dán khóa luồng được tự động che bảo mật, chọn danh sách phát từ Google Drive hoặc ổ đĩa cục bộ, chế độ lặp tuần tự hay ngẫu nhiên và hẹn giờ tự động lên sóng.",
+      "vi": "Thiết lập Primary/Backup RTMP, khóa luồng che bảo mật, nguồn phát Google Drive/Local và hẹn giờ.",
+      "en": "Configure Primary/Backup RTMP failover, masked Stream Keys, Drive/Local playlists, and scheduled start."
+    },
+    "library-overview": {
+      "label": "Kho video Google Drive & Probe FFmpeg",
+      "say": "Sang tab Library để thêm liên kết tệp hoặc thư mục Google Drive. Chỉ cần bấm Probe Metadata, ép ép m p e g sẽ tự động kiểm tra độ phân giải Full HD hay bốn ca, thời lượng và dung lượng trước khi đưa vào phát lặp.",
+      "vi": "Thêm liên kết Google Drive và bấm Probe Metadata để kiểm tra độ phân giải 1080p/4K và thời lượng.",
+      "en": "Link Google Drive files or folders and run Probe Metadata to verify 1080p/4K resolution and duration."
+    },
+    "system-overview": {
+      "label": "Nhân FFmpeg đi kèm & Cập nhật 1 chạm",
+      "say": "Cuối cùng, tab System xác nhận trạng thái nhân ép ép m p e g đã đóng gói sẵn bên trong bộ cài, xem nhật ký phiên bản và cập nhật ứng dụng một chạm ngay trên thanh tiêu đề.",
+      "vi": "Kiểm tra nhân FFmpeg đi kèm bộ cài, xem nhật ký phát hành và cập nhật phiên bản mới 1 chạm.",
+      "en": "Verify the bundled FFmpeg engine, inspect Release Notes, and update the app in one click from the Header."
+    }
+  },
+  "outro": {
+    "kicker": "Bắt đầu ngay",
+    "title": "livestream.infi28.com/intro",
+    "sub": "Tải bộ cài Windows 64-bit kèm sẵn FFmpeg và xem hướng dẫn từng bước",
+    "say": "Tất cả đã sẵn sàng! Truy cập livestream chấm infi hai tám chấm com gạch chéo intro để tải bộ cài Windows mới nhất và phát trực tiếp hai tư trên bảy ngay hôm nay.",
+    "en": "Download the Windows 64-bit installer with bundled FFmpeg at livestream.infi28.com/intro."
+  }
+}

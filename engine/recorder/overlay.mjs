@@ -22,7 +22,7 @@ const OVERLAY_CSS = `
   .card.on .bar { transform: none; }
   .card .logo { width: 96px; height: 96px; margin: 0 auto 8px; border-radius: 24px; background: linear-gradient(135deg, #312e81, #1e1b4b); display: grid; place-items: center; box-shadow: 0 30px 80px -10px rgba(99,102,241,.8); opacity: 0; transform: scale(.8); transition: all 900ms cubic-bezier(.22,1,.36,1); }
   .card.on .logo { opacity: 1; transform: none; }
-  .label { position: fixed; left: 32px; bottom: 32px; display: flex; align-items: center; gap: 14px; padding: 12px 20px 12px 14px; border-radius: 16px; background: rgba(10,12,24,.82); border: 1px solid rgba(255,255,255,.14); backdrop-filter: blur(12px); color: #eceef7; font: 600 20px/1.2 "Segoe UI Variable Text", "Segoe UI", sans-serif; box-shadow: 0 20px 50px -12px rgba(0,0,0,.7); opacity: 0; transform: translateY(16px); transition: all 600ms cubic-bezier(.22,1,.36,1); }
+  .label { position: fixed; left: 24px; bottom: 116px; max-width: 380px; display: flex; align-items: center; gap: 12px; padding: 10px 18px 10px 12px; border-radius: 14px; background: rgba(10,12,24,.84); border: 1px solid rgba(255,255,255,.14); backdrop-filter: blur(12px); color: #eceef7; font: 600 18px/1.22 "Segoe UI Variable Text", "Segoe UI", sans-serif; box-shadow: 0 20px 50px -12px rgba(0,0,0,.7); opacity: 0; transform: translateY(16px); transition: all 600ms cubic-bezier(.22,1,.36,1); }
   .label.on { opacity: 1; transform: none; }
   .label b { display: grid; place-items: center; min-width: 38px; height: 38px; padding: 0 8px; border-radius: 10px; font-size: 16px; color: var(--c, #a78bfa); background: color-mix(in srgb, var(--c, #a78bfa) 18%, transparent); }
   .focus { position: fixed; border-radius: 12px; border: 3px solid var(--c, #a78bfa); box-shadow: 0 0 0 9999px rgba(4,5,12,.38), 0 0 30px var(--c, #a78bfa); opacity: 0; transition: all 600ms cubic-bezier(.22,1,.36,1); }
@@ -85,11 +85,14 @@ function installOverlay([css, html]) {
       }
       c.classList.toggle("on", on);
     },
-    label(on, { n = "", text = "", color = "#a78bfa" } = {}) {
+    label(on, { n = "", badge = "", text = "", color = "#a78bfa" } = {}) {
       const l = $(".label");
       l.style.setProperty("--c", color);
       if (on) {
-        l.querySelector("b").textContent = n;
+        const badgeText = n || badge;
+        const bEl = l.querySelector("b");
+        bEl.textContent = badgeText;
+        bEl.style.display = badgeText ? "grid" : "none";
         l.querySelector("span").textContent = text;
       }
       l.classList.toggle("on", on);
@@ -134,7 +137,8 @@ async function centreOf(page, target) {
   await loc.scrollIntoViewIfNeeded({ timeout: 10_000 }).catch(() => {});
   const box = await loc.boundingBox();
   if (!box) throw new Error(`overlay: no box for ${typeof target === "string" ? target : "locator"}`);
-  return { loc, box, x: box.x + Math.min(box.width / 2, 60), y: box.y + box.height / 2 };
+  const xOffset = box.width > 360 ? Math.min(box.width / 2, 80) : box.width / 2;
+  return { loc, box, x: box.x + xOffset, y: box.y + box.height / 2 };
 }
 
 /**

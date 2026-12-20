@@ -1,5 +1,213 @@
 # Changelog
 
+## 2026-12-01 - Wire installHubChunkReloadGuard in SPA entrypoint
+
+- Version: `2.1.39`
+- Timestamp: 2026-12-01 16:59 (UTC+7)
+- Type: Patch
+- Status: Verified
+
+### Changes
+
+- Wire installHubChunkReloadGuard into client entry (and hubAppVersionPlugin on P0009) to satisfy verify-hub-perf-contract chunk-reload-guard-installed-in-entry.
+
+### Verification
+
+- verify-hub-perf-contract + tsc ok
+
+---
+## 2026-11-20 - Patch bump for completed agent task
+
+- Version: `2.1.38`
+- Timestamp: 2026-11-20 01:50 (UTC+7)
+- Type: Patch
+- Status: Draft
+
+### Changes
+
+- Automatic patch bump after completed P0008 task.
+
+### Verification
+
+- pending
+
+---
+## 2026-11-20 - Rebrand P0006-SITE videolab.infi28.com to Video Flow
+
+- Version: `2.1.37`
+- Timestamp: 2026-11-20 01:49 (UTC+7)
+- Type: Patch
+- Status: Verified
+
+### Changes
+
+- Update sites/videolab config, landing, features, chapters, FAQ, and flowbite favicon to Video Flow with Google Flow & Muse AI Pool
+
+### Verification
+
+- deploy-lenovo-static P0006-SITE LIVE 6.1.284
+
+---
+## 2026-11-17 - Patch bump for completed agent task
+
+- Version: `2.1.36`
+- Timestamp: 2026-11-17 21:14 (UTC+7)
+- Type: Patch
+- Status: Draft
+
+### Changes
+
+- Automatic patch bump after completed P0008 task.
+
+### Verification
+
+- pending
+
+---
+## 2026-11-12 - Add --verify-live HTTP gate for download pages, videos, and GitHub releases in audit-sites.mjs
+
+- Version: `2.1.35`
+- Timestamp: 2026-11-12 20:49 (UTC+7)
+- Type: Patch
+- Status: Verified
+
+### Changes
+
+- Added static content/release.json validation and --verify-live HTTP checks for /intro/download/, /intro/video/tutorial.mp4, and GitHub Release .exe/latest.yml assets across all 5 desktop landing sites.
+
+### Verification
+
+- node Tool/P0008-Landing-Platform/scripts/audit-sites.mjs --verify-live
+
+---
+## 2026-11-12 - Sync all 5 desktop product releases & 5 tutorial videos in P0008 catalog
+
+- Version: `2.1.34`
+- Timestamp: 2026-11-12 19:23 (UTC+7)
+- Type: Patch
+- Status: Verified
+
+### Changes
+
+- Synced release.json and tutorial video metadata across P0001, P0003, P0006, P0009, and P0010 on ldp.infi28.com.
+
+### Verification
+
+- audit-sites.mjs PASS
+
+---
+## 2026-11-12 - Record P0009 Auto Livestream 24/7 bilingual tutorial video & auto-sync remote video dir
+
+- Version: `2.1.33`
+- Timestamp: 2026-11-12 18:35 (UTC+7)
+- Type: Patch
+- Status: Verified
+
+### Changes
+
+- Added sites/livestream/content/narration.json and sites/livestream/capture/record-tutorial.mjs, recorded bilingual tutorial.mp4 + VI/EN/chapters WebVTT subtitles + poster, and updated deploy-lenovo-static.mjs to auto-include video/ when remote tutorial.mp4 is missing or size-mismatched.
+
+### Verification
+
+- audit-sites.mjs PASS (0 warnings)
+
+---
+## 2026-11-12 - Record P0003 Stealth Browser Console bilingual tutorial video
+
+- Version: `2.1.32`
+- Timestamp: 2026-11-12 16:43 (UTC+7)
+- Type: Patch
+- Status: Verified
+
+### Changes
+
+- Added sites/stealth/content/narration.json and sites/stealth/capture/record-tutorial.mjs, recorded 97.9s bilingual tutorial.mp4 + chapter MP4s + VI/EN/chapters WebVTT subtitles + poster.
+
+### Verification
+
+- node Tool/P0008-Landing-Platform/scripts/audit-sites.mjs PASS
+
+---
+## 2026-11-11 - Complete English WebVTT subtitles for Video Lab landing video and register P0008 Stealth browser smoke suite
+
+- Version: `2.1.31`
+- Timestamp: 2026-11-11 19:28 (UTC+7)
+- Type: Patch
+- Status: Verified
+
+### Changes
+
+- Added 6 time-aligned English WebVTT subtitle tracks (tutorial + 5 chapters) for sites/videolab upgrading P0006-SITE to Ready (vi+en) with 0 audit warnings, and registered P0008 suite in hub-ui-browser-smoke.mjs and stealth-smoke-hub.mjs
+
+### Verification
+
+- audit-sites PASS (0 videolab warnings) + stealth-smoke-hub --code P0008 PASS + live deploy https://videolab.infi28.com/intro/ & https://ldp.infi28.com
+
+---
+## 2026-11-11 - Unify tts/ttsAuto ElevenLabs fallback and add site video coverage audit
+
+- Version: `2.1.30`
+- Timestamp: 2026-11-11 19:11 (UTC+7)
+- Type: Patch
+- Status: Verified
+
+### Changes
+
+- Added bidirectional edge-tts <-> ttsElevenLabs fallback (tts + ttsAuto) in engine/recorder/media.mjs, added tutorial video & bilingual WebVTT coverage audit in scripts/audit-sites.mjs and engine/catalog.mjs, and surfaced Video status column, filter, KPI, and rail facts in SitesScreen.
+
+### Verification
+
+- node Tool/P0008-Landing-Platform/scripts/audit-sites.mjs && pnpm --dir Tool/P0008-Landing-Platform run typecheck
+
+---
+## 2026-11-11 - Add bilingual narrated video tutorial for IDE Console (sites/ide-console)
+
+- Version: `2.1.29`
+- Timestamp: 2026-11-11 16:13 (UTC+7)
+- Type: Patch
+- Status: Verified
+
+### Changes
+
+- Added narration.json, record-tutorial.mjs, tutorial.mp4 + accounts/quota/sessions chapter videos, bilingual VI/EN WebVTT subtitles, chapter markers, and poster frame for P0010-SITE (ide.infi28.com/intro).
+
+### Verification
+
+- node Tool/P0008-Landing-Platform/scripts/audit-sites.mjs && node Tool/P0008-Landing-Platform/engine/build-site.mjs --site ide-console
+
+---
+## 2026-11-11 - Wire knip deadcode audit across Landing Platform admin and engine
+
+- Version: `2.1.28`
+- Timestamp: 2026-11-11 15:10 (UTC+7)
+- Type: Patch
+- Status: Verified
+
+### Changes
+
+- Add knip.json + deadcode script covering src/**, engine/**, sites/*/capture/*.mjs, and scripts/*.mjs.
+
+### Verification
+
+- pnpm run deadcode && pnpm run typecheck
+
+---
+## 2026-11-11 - Add sites/ide-console bilingual landing & illustrated guide for P0010 IDE Console
+
+- Version: `2.1.27`
+- Timestamp: 2026-11-11 14:23 (UTC+7)
+- Type: Patch
+- Status: Verified
+
+### Changes
+
+- Created sites/ide-console (P0010-SITE -> https://ide.infi28.com/intro/) with VI+EN product guide, 6 real 1920x1080 @2x DPR Stealth screenshots, direct GitHub Release installer link, and P0008 catalog integration.
+
+### Verification
+
+- audit-sites.mjs PASS + build-site.mjs --site ide-console + build-home.mjs PASS
+
+---
 ## 2026-11-11 - Sync companion landing sites & shared Hub-UI directory chrome
 
 - Version: `2.1.26`

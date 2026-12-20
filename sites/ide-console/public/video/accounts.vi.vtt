@@ -1,0 +1,17 @@
+WEBVTT
+
+1
+00:00:00.220 --> 00:00:03.041
+Chương một: Kho tài khoản mã hóa và nạp phiên OAuth nền.
+
+2
+00:00:03.820 --> 00:00:12.467
+Màn hình Accounts tự động đồng bộ 200+ tài khoản mã hóa, đối chiếu Data Box và hồ sơ Stealth, rồi chấm điểm sức khỏe từ 0–100 để bạn bấm Auto Switch Best ngay lập tức.
+
+3
+00:00:13.253 --> 00:00:20.985
+Bấm vào bất kỳ dòng nào để mở bảng chi tiết: xem hạng gói, phần trăm hạn mức còn lại của từng mô hình, mã kho Data Box và nút chuyển phiên hoặc thăm dò nhanh.
+
+4
+00:00:21.761 --> 00:00:31.505
+Với Stealth Enroll, bạn chỉ cần nhập tên nền tảng và mã hồ sơ như codex:0028. IDE Console tự mở trình duyệt ở chế độ nền, lấy khóa OAuth PKCE mà không cần gõ lại mật khẩu.

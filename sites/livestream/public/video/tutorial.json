@@ -1,0 +1,87 @@
+{
+  "at": "2026-11-12T11:35:06.728Z",
+  "duration": 80.3,
+  "chapters": [
+    {
+      "start": 0,
+      "text": "Giới thiệu"
+    },
+    {
+      "start": 11.741,
+      "text": "Kênh phát 24/7"
+    },
+    {
+      "start": 39.16,
+      "text": "Thư viện Video"
+    },
+    {
+      "start": 56.776999999999994,
+      "text": "FFmpeg & Hệ thống"
+    },
+    {
+      "start": 72.785,
+      "text": "Tải về"
+    }
+  ],
+  "perChapter": {
+    "install": 27.42,
+    "library": 17.62,
+    "system": 16.01
+  },
+  "segments": [
+    {
+      "kind": "intro",
+      "id": "intro",
+      "dur": 11.74,
+      "clicks": 0
+    },
+    {
+      "kind": "chapter",
+      "id": "install",
+      "dur": 5.35,
+      "clicks": 0
+    },
+    {
+      "kind": "scene",
+      "id": "streams-overview",
+      "dur": 10.4,
+      "clicks": 0
+    },
+    {
+      "kind": "scene",
+      "id": "stream-detail",
+      "dur": 11.67,
+      "clicks": 1
+    },
+    {
+      "kind": "chapter",
+      "id": "library",
+      "dur": 5.81,
+      "clicks": 0
+    },
+    {
+      "kind": "scene",
+      "id": "library-overview",
+      "dur": 11.8,
+      "clicks": 1
+    },
+    {
+      "kind": "chapter",
+      "id": "system",
+      "dur": 6,
+      "clicks": 0
+    },
+    {
+      "kind": "scene",
+      "id": "system-overview",
+      "dur": 10.01,
+      "clicks": 1
+    },
+    {
+      "kind": "outro",
+      "id": "outro",
+      "dur": 7.52,
+      "clicks": 0
+    }
+  ]
+}

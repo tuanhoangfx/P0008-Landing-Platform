@@ -11,7 +11,7 @@
   "type": "Web",
   "owner": "Tool",
   "status": "Active",
-  "summary": "One static-site engine for every product landing + step-by-step guide (sites/<id>/). ldp.infi.io.vn is the Hub-UI admin of the library: Templates · Sections · Sites · System (read-only, catalog.json built from the files).",
+  "summary": "One static-site engine for every product landing + step-by-step guide (sites/<id>/). ldp.infi28.com is the Hub-UI admin of the library: Templates · Sections · Sites · System (read-only, catalog.json built from the files).",
   "stack": [
     "Vite",
     "React",
@@ -33,7 +33,7 @@
   },
   "health": {
     "status": "Active",
-    "note": "ldp.infi.io.vn = Hub-UI admin (public read-only catalog, ?screen= routes) + /preview/ section renders; sites deploy under their own <CODE>-SITE keys."
+    "note": "ldp.infi28.com = Hub-UI admin (public read-only catalog, ?screen= routes) + /preview/ section renders; sites deploy under their own <CODE>-SITE keys."
   },
   "docs": {
     "readme": "README.md",
@@ -42,7 +42,7 @@
     "ssot": "docs/LANDING-PLATFORM-SSOT.md"
   },
   "release": {
-    "version": "2.1.26",
+    "version": "2.1.39",
     "readiness": [
       "build",
       "audit-sites",
@@ -78,10 +78,10 @@
     "gate": "node Tool/P0008-Landing-Platform/scripts/audit-sites.mjs"
   },
   "versions": {
-    "current": "2.1.26",
+    "current": "2.1.39",
     "latestPublished": "2.1.26"
   },
-  "manifestUpdatedAt": "2026-11-10T22:34:49.282Z",
+  "manifestUpdatedAt": "2026-12-01T09:59:47.372Z",
   "commands": {
     "dev": "pnpm dev",
     "build": "pnpm build:home",
@@ -99,7 +99,7 @@
   "uiScreens": [
     {
       "screen": "templates",
-      "label": "Templates",
+      "label": "Template",
       "route": "/?screen=templates",
       "template": "directory",
       "layout": "split-workspace",
@@ -108,7 +108,7 @@
     },
     {
       "screen": "sections",
-      "label": "Sections",
+      "label": "Section",
       "route": "/?screen=sections",
       "template": "directory",
       "layout": "split-workspace",
@@ -117,7 +117,7 @@
     },
     {
       "screen": "sites",
-      "label": "Sites",
+      "label": "Site",
       "route": "/?screen=sites",
       "template": "directory",
       "layout": "split-workspace",

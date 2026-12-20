@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/** Build every site under sites/ and the ldp.infi.io.vn home index. */
+/** Build every site under sites/ and the ldp.infi28.com home index. */
 import { spawnSync } from "node:child_process";
 import path from "node:path";
 import { listSites, platformRoot } from "../engine/site.mjs";

@@ -1,184 +1,184 @@
 {
-  "generatedAt": "2026-11-10T22:34:50.423Z",
+  "generatedAt": "2026-12-03T14:17:15.700Z",
   "entries": [
     {
-      "version": "2.1.26",
+      "version": "2.1.39",
+      "date": "2026-12-01",
+      "at": "2026-12-01T16:59:00+07:00",
+      "title": "Wire installHubChunkReloadGuard in SPA entrypoint",
+      "bullets": [
+        "Wire installHubChunkReloadGuard into client entry (and hubAppVersionPlugin on P0009) to satisfy verify-hub-perf-contract chunk-reload-guard-installed-in-entry."
+      ],
+      "kind": "improve",
+      "userTitle": "Wire install Hub Chunk Reload Guard in SPA entrypoint",
+      "userSummary": "",
+      "userHighlights": [
+        "Wire install Hub Chunk Reload Guard into client entry to satisfy verify-hub-perf-contract chunk-r…"
+      ]
+    },
+    {
+      "version": "2.1.38",
+      "date": "2026-11-20",
+      "at": "2026-11-20T01:50:00+07:00",
+      "title": "Patch bump for completed agent task",
+      "bullets": [
+        "Automatic patch bump after completed P0008 task."
+      ],
+      "kind": "improve",
+      "userTitle": "Patch bump for completed agent task",
+      "userSummary": "",
+      "userHighlights": [
+        "Automatic patch bump after completed P0008 task."
+      ]
+    },
+    {
+      "version": "2.1.37",
+      "date": "2026-11-20",
+      "at": "2026-11-20T01:49:00+07:00",
+      "title": "Rebrand P0006-SITE videolab.infi28.com to Video Flow",
+      "bullets": [
+        "Update sites/videolab config, landing, features, chapters, FAQ, and flowbite favicon to Video Flow with Google Flow & Muse AI Pool"
+      ],
+      "kind": "improve",
+      "userTitle": "Rebrand P0006-SITE videolab.infi28.com to Video Flow",
+      "userSummary": "",
+      "userHighlights": [
+        "Update sites videolab config, landing, features, chapters, FAQ, and flowbite favicon to Video Flo…"
+      ]
+    },
+    {
+      "version": "2.1.36",
+      "date": "2026-11-17",
+      "at": "2026-11-17T21:14:00+07:00",
+      "title": "Patch bump for completed agent task",
+      "bullets": [
+        "Automatic patch bump after completed P0008 task."
+      ],
+      "kind": "improve",
+      "userTitle": "Patch bump for completed agent task",
+      "userSummary": "",
+      "userHighlights": [
+        "Automatic patch bump after completed P0008 task."
+      ]
+    },
+    {
+      "version": "2.1.35",
+      "date": "2026-11-12",
+      "at": "2026-11-12T20:49:00+07:00",
+      "title": "Add --verify-live HTTP gate for download pages, videos, and GitHub releases in audit-sites.mjs",
+      "bullets": [
+        "Added static content/release.json validation and --verify-live HTTP checks for /intro/download/, /intro/video/tutorial.mp4, and GitHub Release .exe/latest.yml assets across all 5 desktop landing sites."
+      ],
+      "kind": "improve",
+      "userTitle": "Add --verify-live HTTP gate for download pages, videos, and Git Hub r…",
+      "userSummary": "",
+      "userHighlights": [
+        "Added static content release.json validation and --verify-live HTTP checks for intro download , i…"
+      ]
+    },
+    {
+      "version": "2.1.34",
+      "date": "2026-11-12",
+      "at": "2026-11-12T19:23:00+07:00",
+      "title": "Sync all 5 desktop product releases & 5 tutorial videos in P0008 catalog",
+      "bullets": [
+        "Synced release.json and tutorial video metadata across P0001, P0003, P0006, P0009, and P0010 on ldp.infi28.com."
+      ],
+      "kind": "improve",
+      "userTitle": "Sync all 5 desktop product releases & 5 tutorial videos in P0008 catalog",
+      "userSummary": "",
+      "userHighlights": [
+        "Synced release.json and tutorial video metadata across P0001, P0003, P0006, P0009, and P0010 on l…"
+      ]
+    },
+    {
+      "version": "2.1.33",
+      "date": "2026-11-12",
+      "at": "2026-11-12T18:35:00+07:00",
+      "title": "Record P0009 Auto Livestream 24/7 bilingual tutorial video & auto-sync remote video dir",
+      "bullets": [
+        "Added sites/livestream/content/narration.json and sites/livestream/capture/record-tutorial.mjs, recorded bilingual tutorial.mp4 + VI/EN/chapters WebVTT subtitles + poster, and updated deploy-lenovo-static.mjs to auto-include video/ when remote tutorial.mp4 is missing or size-mismatched."
+      ],
+      "kind": "improve",
+      "userTitle": "Record P0009 Auto Livestream 24 7 bilingual tutorial video & auto-syn…",
+      "userSummary": "",
+      "userHighlights": [
+        "Added sites livestream content narration.json and , recorded bilingual tutorial.mp4 + VI EN chapt…"
+      ]
+    },
+    {
+      "version": "2.1.32",
+      "date": "2026-11-12",
+      "at": "2026-11-12T16:43:00+07:00",
+      "title": "Record P0003 Stealth Browser Console bilingual tutorial video",
+      "bullets": [
+        "Added sites/stealth/content/narration.json and sites/stealth/capture/record-tutorial.mjs, recorded 97.9s bilingual tutorial.mp4 + chapter MP4s + VI/EN/chapters WebVTT subtitles + poster."
+      ],
+      "kind": "improve",
+      "userTitle": "Record P0003 Stealth Browser Console bilingual tutorial video",
+      "userSummary": "",
+      "userHighlights": [
+        "Added sites stealth content narration.json and , recorded 97.9s bilingual tutorial.mp4 + chapter…"
+      ]
+    },
+    {
+      "version": "2.1.31",
       "date": "2026-11-11",
-      "at": "2026-11-11T04:21:00+07:00",
-      "title": "Sync companion landing sites & shared Hub-UI directory chrome",
+      "at": "2026-11-11T19:28:00+07:00",
+      "title": "Complete English WebVTT subtitles for Video Lab landing video and register P0008 Stealth browser smoke suite",
       "bullets": [
-        "Sync stealth/livestream/sync/videolab landing site assets, LdpDirectoryScreen section groups, and shared Hub-UI updates"
+        "Added 6 time-aligned English WebVTT subtitle tracks (tutorial + 5 chapters) for sites/videolab upgrading P0006-SITE to Ready (vi+en) with 0 audit warnings, and registered P0008 suite in hub-ui-browser-smoke.mjs and stealth-smoke-hub.mjs"
       ],
       "kind": "improve",
-      "userTitle": "Sync companion landing sites & shared Hub-UI directory chrome",
+      "userTitle": "Complete English Web VTT subtitles for Video Lab landing video and re…",
       "userSummary": "",
       "userHighlights": [
-        "Sync stealth livestream sync videolab landing site assets, Ldp Directory Screen section groups, a…"
+        "Added 6 time-aligned English Web VTT subtitle tracks for sites videolab upgrading P0006-SITE to R…"
       ]
     },
     {
-      "version": "2.1.25",
-      "date": "2026-11-09",
-      "at": "2026-11-09T18:20:00+07:00",
-      "title": "Multi-tab leader election & visited-tab containment sync",
+      "version": "2.1.30",
+      "date": "2026-11-11",
+      "at": "2026-11-11T19:11:00+07:00",
+      "title": "Unify tts/ttsAuto ElevenLabs fallback and add site video coverage audit",
       "bullets": [
-        "Sync shared hub-ui and hub-identity multi-tab leader election and HubVisitedTabPanel content-visibility containment"
+        "Added bidirectional edge-tts <-> ttsElevenLabs fallback (tts + ttsAuto) in engine/recorder/media.mjs, added tutorial video & bilingual WebVTT coverage audit in scripts/audit-sites.mjs and engine/catalog.mjs, and surfaced Video status column, filter, KPI, and rail facts in SitesScreen."
       ],
       "kind": "improve",
-      "userTitle": "Multi-tab leader election & visited-tab containment sync",
+      "userTitle": "Unify tts tts Auto Eleven Labs fallback and add site video coverage a…",
       "userSummary": "",
       "userHighlights": [
-        "Sync shared hub-ui and hub-identity multi-tab leader election and Hub Visited Tab Panel content-v…"
+        "Added bidirectional edge-tts <-> tts Eleven Labs fallback in , added tutorial video & bilingual W…"
       ]
     },
     {
-      "version": "2.1.24",
-      "date": "2026-11-09",
-      "at": "2026-11-09T02:17:00+07:00",
-      "title": "Perf: standardize Vite Chokidar runtime & sibling tool exclusions",
+      "version": "2.1.29",
+      "date": "2026-11-11",
+      "at": "2026-11-11T16:13:00+07:00",
+      "title": "Add bilingual narrated video tutorial for IDE Console (sites/ide-console)",
       "bullets": [
-        "Standardize Vite watch.ignored predicate and 30m idle/HMR guard via hubAppVersionPlugin."
+        "Added narration.json, record-tutorial.mjs, tutorial.mp4 + accounts/quota/sessions chapter videos, bilingual VI/EN WebVTT subtitles, chapter markers, and poster frame for P0010-SITE (ide.infi28.com/intro)."
       ],
       "kind": "improve",
-      "userTitle": "Standardize Vite Chokidar runtime & sibling tool exclusions",
+      "userTitle": "Add bilingual narrated video tutorial for IDE Console",
       "userSummary": "",
       "userHighlights": [
-        "Standardize Vite watch.ignored predicate and 30m idle HMR guard via hub App Version Plugin."
+        "Added narration.json, , tutorial.mp4 + accounts quota sessions chapter videos, bilingual VI EN We…"
       ]
     },
     {
-      "version": "2.1.23",
-      "date": "2026-11-04",
-      "at": "2026-11-04T01:28:00+07:00",
-      "title": "Search SSOT: accent-insensitive search for LdpDirectoryScreen",
+      "version": "2.1.28",
+      "date": "2026-11-11",
+      "at": "2026-11-11T15:10:00+07:00",
+      "title": "Wire knip deadcode audit across Landing Platform admin and engine",
       "bullets": [
-        "Use searchTextIncludes from @tool-workspace/hub-ui in LdpDirectoryScreen."
+        "Add knip.json + deadcode script covering src/, engine/, sites/*/capture/*.mjs, and scripts/*.mjs."
       ],
       "kind": "improve",
-      "userTitle": "Search shared UI: accent-insensitive search for Ldp Directory Screen",
+      "userTitle": "Wire knip deadcode audit across Landing Platform admin and engine",
       "userSummary": "",
       "userHighlights": [
-        "Use search Text Includes from @tool-workspace hub-ui in Ldp Directory Screen."
-      ]
-    },
-    {
-      "version": "2.1.22",
-      "date": "2026-11-03",
-      "at": "2026-11-03T17:01:00+07:00",
-      "title": "Canonicalize site.config.json origin to *.infi28.com and sync Stealth v9.2.144 release",
-      "bullets": [
-        "Updated all P0008 site.config.json origin URLs to canonical *.infi28.com and synced stealth v9.2.144 release metadata."
-      ],
-      "kind": "improve",
-      "userTitle": "Canonicalize site.config.json origin to *.infi28.com and sync Stealth…",
-      "userSummary": "",
-      "userHighlights": [
-        "Updated all P0008 site.config.json origin URLs to canonical *.infi28.com and synced stealth v9.2.…"
-      ]
-    },
-    {
-      "version": "2.1.21",
-      "date": "2026-11-03",
-      "at": "2026-11-03T05:39:00+07:00",
-      "title": "Link @tool-workspace/hub-identity via workspace:* canonical junction",
-      "bullets": [
-        "Switched @tool-workspace/hub-identity from file: copy to workspace:@dev/hub-identity@* canonical symlink/junction."
-      ],
-      "kind": "improve",
-      "userTitle": "Link @tool-workspace hub-identity via workspace:* canonical junction",
-      "userSummary": "",
-      "userHighlights": [
-        "Switched @tool-workspace hub-identity from file: copy to workspace:@dev hub-identity@* canonical…"
-      ]
-    },
-    {
-      "version": "2.1.20",
-      "date": "2026-11-03",
-      "at": "2026-11-03T04:42:00+07:00",
-      "title": "Link @tool-workspace/hub-ui via workspace:* canonical junction",
-      "bullets": [
-        "Switched @tool-workspace/hub-ui from physical .pnpm file: copy to workspace:* canonical symlink/junction (15/15 Hub-UI SSOT)."
-      ],
-      "kind": "improve",
-      "userTitle": "Link @tool-workspace hub-ui via workspace:* canonical junction",
-      "userSummary": "",
-      "userHighlights": [
-        "Switched @tool-workspace hub-ui from physical .pnpm file: copy to workspace:* canonical symlink j…"
-      ]
-    },
-    {
-      "version": "2.1.19",
-      "date": "2026-11-03",
-      "at": "2026-11-03T04:21:00+07:00",
-      "title": "Standardize Section directory cell typography & sync Vietnamese Inter SSOT",
-      "bullets": [
-        "Removed font-mono override on section-directory-cells.tsx blocks column and synced self-hosted Inter vietnamese + latin-ext woff2 assets."
-      ],
-      "kind": "improve",
-      "userTitle": "Standardize Section directory cell typography & sync Vietnamese Inter…",
-      "userSummary": "",
-      "userHighlights": [
-        "Removed font-mono override on blocks column and synced self-hosted Inter vietnamese + latin-ext w…"
-      ]
-    },
-    {
-      "version": "2.1.18",
-      "date": "2026-11-02",
-      "at": "2026-11-02T02:37:00+07:00",
-      "title": "Filter ElevenLabs TTS Pool to Free Accounts Only",
-      "bullets": [
-        "Updated getElevenLabsPoolKeys in engine/recorder/media.mjs to strictly filter for tier=free and allow_ecosystem_pool!=false."
-      ],
-      "kind": "improve",
-      "userTitle": "Filter Eleven Labs TTS Pool to Free Accounts Only",
-      "userSummary": "",
-      "userHighlights": [
-        "Updated get Eleven Labs Pool Keys in to strictly filter for tier=free and allow ecosystem pool!=f…"
-      ]
-    },
-    {
-      "version": "2.1.17",
-      "date": "2026-10-31",
-      "at": "2026-10-31T02:26:00+07:00",
-      "title": "Declarative Micro-Guide CLI & ElevenLabs Pool TTS Integration",
-      "bullets": [
-        "Added ttsElevenLabs (backed by P0006/P0020 796-key pool with automatic failover and silence trimming) to engine/recorder/media.mjs and built scripts/build-micro-guide.mjs + specs/claude-org-id.guide.json to record real authenticated web apps via headless Stealth and mux multi-voice 15s micro-guides with P0001 sidechain BGM and UI click SFX."
-      ],
-      "kind": "improve",
-      "userTitle": "Declarative Micro-Guide CLI & Eleven Labs Pool TTS Integration",
-      "userSummary": "",
-      "userHighlights": [
-        "Added tts Eleven Labs to and built + specs claude-org-id.guide.json to record real authenticated…"
-      ]
-    },
-    {
-      "version": "2.1.16",
-      "date": "2026-10-30",
-      "at": "2026-10-30T19:08:00+07:00",
-      "title": "Recorder BGM sidechain ducking, click SFX & burned-in subtitles",
-      "bullets": [
-        "Added P0001 landing BGM asset (bgm-p0001.mp3), mixVideoWithBgmAndClicks with sidechain ducking and tactile UI click SFX in media.mjs, and bilingual burned-in subtitle bar ctx.sub(on, { text, en }) in overlay.mjs."
-      ],
-      "kind": "improve",
-      "userTitle": "Recorder BGM sidechain ducking, click SFX & burned-in subtitles",
-      "userSummary": "",
-      "userHighlights": [
-        "Added P0001 landing BGM asset , mix Video With Bgm And Clicks with sidechain ducking and tactile…"
-      ]
-    },
-    {
-      "version": "2.1.15",
-      "date": "2026-10-30",
-      "at": "2026-10-30T06:09:00+07:00",
-      "title": "Strict 2-row Mobile FilterBar SSOT (default 2 primary filters + Row 1 Search/Toolbar nowrap)",
-      "bullets": [
-        "Keep Search and Toolbar on Row 1 on mobile and cap default unselected Row 2 filters to 2."
-      ],
-      "kind": "improve",
-      "userTitle": "Strict 2-row Mobile Filter Bar shared UI",
-      "userSummary": "",
-      "userHighlights": [
-        "Keep Search and Toolbar on Row 1 on mobile and cap default unselected Row 2 filters to 2."
+        "Add knip.json + deadcode script covering src , engine , sites * capture *.mjs, and scripts *.mjs."
       ]
     }
   ]

@@ -205,7 +205,8 @@ function tours(lenis) {
         t.classList.toggle("is-done", k < i);
         t.setAttribute("aria-selected", String(k === i));
       });
-      shots.forEach((img) => img.classList.toggle("is-on", img.dataset.for === id));
+      const activeShot = shots.find((img) => img.dataset.for === id) || null;
+      shots.forEach((img) => img.classList.toggle("is-on", img === activeShot));
       panels.forEach((p) => {
         const on = p.dataset.for === id;
         p.classList.toggle("is-on", on);
@@ -218,13 +219,47 @@ function tours(lenis) {
       // Keep the active tab centred without moving the page.
       strip?.scrollTo({ left: tab.offsetLeft - strip.clientWidth / 2 + tab.offsetWidth / 2, behavior: reduced ? "auto" : "smooth" });
       if (hl) {
-        const box = tab.dataset.hl?.split(",").map(Number);
-        hl.style.setProperty("--hl", getComputedStyle(tab).getPropertyValue("--c"));
-        if (box?.length === 4) {
-          const [x, y, w, h] = box;
-          Object.assign(hl.style, { left: `${x}%`, top: `${y}%`, width: `${w}%`, height: `${h}%` });
-          hl.classList.add("is-on");
-        } else hl.classList.remove("is-on");
+        const applyHighlight = () => {
+          if (cur !== i) return;
+          const box = tab.dataset.hl?.split(",").map(Number);
+          hl.style.setProperty("--hl", getComputedStyle(tab).getPropertyValue("--c"));
+          if (box?.length === 4) {
+            let [x, y, w, h] = box;
+            // Letterboxed element/dialog shots (.is-contain) have object-fit: contain + padding inside .frame__screen;
+            // project image-space percentages into the rendered image box so highlights never drift off target.
+            if (activeShot?.classList.contains("is-contain")) {
+              const screen = hl.parentElement;
+              const sw = screen?.clientWidth || 0;
+              const sh = screen?.clientHeight || 0;
+              const nw = activeShot.naturalWidth || Number(activeShot.getAttribute("width")) || 0;
+              const nh = activeShot.naturalHeight || Number(activeShot.getAttribute("height")) || 0;
+              if (sw > 0 && sh > 0 && nw > 0 && nh > 0) {
+                const cs = getComputedStyle(activeShot);
+                const padL = parseFloat(cs.paddingLeft) || 0;
+                const padR = parseFloat(cs.paddingRight) || 0;
+                const padT = parseFloat(cs.paddingTop) || 0;
+                const padB = parseFloat(cs.paddingBottom) || 0;
+                const cw = Math.max(1, sw - padL - padR);
+                const ch = Math.max(1, sh - padT - padB);
+                const imgRatio = nw / nh;
+                const boxRatio = cw / ch;
+                const rw = imgRatio > boxRatio ? cw : ch * imgRatio;
+                const rh = imgRatio > boxRatio ? cw / imgRatio : ch;
+                const ox = padL + (cw - rw) / 2;
+                const oy = padT + (ch - rh) / 2;
+                x = ((ox + (x / 100) * rw) / sw) * 100;
+                y = ((oy + (y / 100) * rh) / sh) * 100;
+                w = (((w / 100) * rw) / sw) * 100;
+                h = (((h / 100) * rh) / sh) * 100;
+              } else if (!activeShot.complete) {
+                activeShot.addEventListener("load", applyHighlight, { once: true });
+              }
+            }
+            Object.assign(hl.style, { left: `${x.toFixed(2)}%`, top: `${y.toFixed(2)}%`, width: `${w.toFixed(2)}%`, height: `${h.toFixed(2)}%` });
+            hl.classList.add("is-on");
+          } else hl.classList.remove("is-on");
+        };
+        applyHighlight();
       }
     };
 

@@ -1,7 +1,7 @@
 [
   {
     "q": "Nếu 1 ảnh trong Studio kéo dài 20 phút và bật Loop FX thì hiệu ứng có lặp đủ 20 phút không?",
-    "a": "Có. Khi bật **Loop FX** (trên thanh Keyframe hoặc trong Output Settings), cả Live Preview lẫn FFmpeg Export đều chia cảnh thành các chu kỳ ~2 giây với chuyển động **Ping-Pong** (`Zoom In ↔ Zoom Out`, `Pan Left ↔ Pan Right`). Với 1 ảnh kéo dài 20 phút (`1,200s`), Video Lab tạo khối chuẩn 4 chu kỳ có sẵn `xfade` khép kín rồi nhân bản bằng `-c copy` đủ **600 chu kỳ suốt 20 phút** chỉ trong vài giây render.",
+    "a": "Có. Khi bật **Loop FX** (trên thanh Keyframe hoặc trong Output Settings), cả Live Preview lẫn FFmpeg Export đều chia cảnh thành các chu kỳ ~2 giây với chuyển động **Ping-Pong** (`Zoom In ↔ Zoom Out`, `Pan Left ↔ Pan Right`). Với 1 ảnh kéo dài 20 phút (`1,200s`), Video Flow tạo khối chuẩn 4 chu kỳ có sẵn `xfade` khép kín rồi nhân bản bằng `-c copy` đủ **600 chu kỳ suốt 20 phút** chỉ trong vài giây render.",
     "q_en": "If a single image in Studio lasts 20 minutes with Loop FX enabled, will it loop for the full 20 minutes?",
     "a_en": "Yes. With **Loop FX** enabled (on the Keyframe bar or in Output Settings), both Live Preview and FFmpeg Export subdivide the scene into ~2-second cycles with **Ping-Pong** motion (`Zoom In ↔ Zoom Out`, `Pan Left ↔ Pan Right`). A 20-minute image (`1,200s`) builds a seamless 4-cycle `xfade` block and stream-copies (`-c copy`) all **600 cycles across the full 20 minutes** in just seconds."
   },
@@ -12,9 +12,9 @@
     "a_en": "In **Reup**, paste TikTok, Douyin, YouTube or Facebook URLs to download videos, or switch to **AI Reup** to transcribe speech with Faster-Whisper STT, translate, synthesize a new AI voiceover and blur/burn subtitles. In **Cut**, trim head/tail, extract In/Out ranges, split long videos into N chunks or auto-split by scene/silence, then send straight to **Mixer**."
   },
   {
-    "q": "Video Lab chạy trên máy nào và có cần cài thêm FFmpeg không?",
+    "q": "Video Flow chạy trên máy nào và có cần cài thêm FFmpeg không?",
     "a": "Windows 10 hoặc 11 bản 64-bit. **FFmpeg và Worker xử lý video đã được đóng gói sẵn bên trong bộ cài**, bạn không cần cài đặt thêm bất kỳ phần mềm phụ thuộc nào.",
-    "q_en": "What does Video Lab run on, and do I need to install FFmpeg?",
+    "q_en": "What does Video Flow run on, and do I need to install FFmpeg?",
     "a_en": "Windows 10 or 11, 64-bit. **FFmpeg and the video worker ship inside the installer**, so there is nothing extra to install."
   },
   {
@@ -24,10 +24,10 @@
     "a_en": "Yes. Studio uses zero-copy local file paths, a disk-backed `256px` thumbnail cache, horizontal Keyframe timeline virtualization and automatic `ffconcat` pixel-format normalization to handle **1,000+ scenes** mixing `.jpg`, `.png` and `.webp`."
   },
   {
-    "q": "Máy có card NVIDIA / Intel / AMD thì Video Lab tăng tốc như thế nào?",
-    "a": "Video Lab tự thử **NVENC, Quick Sync và AMF** bằng một lần encode mẫu và chọn bộ mã hoá phần cứng nhanh nhất chạy được (nếu không có GPU sẽ tự quay về `libx264`). Lý do và bộ mã hoá đang dùng luôn hiển thị rõ trong khung **Console** và tab **System**.",
+    "q": "Máy có card NVIDIA / Intel / AMD thì Video Flow tăng tốc như thế nào?",
+    "a": "Video Flow tự thử **NVENC, Quick Sync và AMF** bằng một lần encode mẫu và chọn bộ mã hoá phần cứng nhanh nhất chạy được (nếu không có GPU sẽ tự quay về `libx264`). Lý do và bộ mã hoá đang dùng luôn hiển thị rõ trong khung **Console** và tab **System**.",
     "q_en": "How does GPU acceleration work on NVIDIA, Intel or AMD?",
-    "a_en": "Video Lab test-encodes with **NVENC, Quick Sync and AMF** and picks the fastest hardware encoder available, falling back cleanly to `libx264`. The active encoder is always visible in **Console** and **System**."
+    "a_en": "Video Flow test-encodes with **NVENC, Quick Sync and AMF** and picks the fastest hardware encoder available, falling back cleanly to `libx264`. The active encoder is always visible in **Console** and **System**."
   },
   {
     "q": "Ứng dụng có tự cập nhật khi có phiên bản mới không?",

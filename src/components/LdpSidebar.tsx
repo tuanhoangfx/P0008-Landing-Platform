@@ -14,9 +14,9 @@ import type { AppScreen } from "../lib/screens";
 import { LdpDisplayPrefs } from "./LdpDisplayPrefs";
 
 export const NAV_STRUCTURE: readonly NavScreenNavItem<AppScreen>[] = [
-  { kind: "screen", screen: "templates", label: "Templates", icon: LayoutTemplate, iconTone: "indigo" },
-  { kind: "screen", screen: "sections", label: "Sections", icon: Blocks, iconTone: "emerald" },
-  { kind: "screen", screen: "sites", label: "Sites", icon: Globe, iconTone: "amber" },
+  { kind: "screen", screen: "templates", label: "Template", icon: LayoutTemplate, iconTone: "indigo" },
+  { kind: "screen", screen: "sections", label: "Section", icon: Blocks, iconTone: "emerald" },
+  { kind: "screen", screen: "sites", label: "Site", icon: Globe, iconTone: "amber" },
   { kind: "screen", screen: "system", label: "System", icon: Settings2, iconTone: "cyan" },
 ];
 

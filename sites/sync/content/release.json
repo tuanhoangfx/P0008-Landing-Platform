@@ -1,7 +1,8 @@
 {
-  "tag": "v3.1.92",
-  "url": "https://github.com/tuanhoangfx/Desk-Console/releases/download/v3.1.92/Desk-Console-Setup-3.1.92.exe",
-  "size": "136 MB",
-  "date": "2026-10-30",
-  "feedUrl": "https://github.com/tuanhoangfx/Desk-Console/releases/download/v3.1.92/latest.yml"
+  "tag": "v3.1.312",
+  "url": "https://github.com/tuanhoangfx/Desk-Console/releases/download/v3.1.312/Desk-Console-Setup-3.1.312.exe",
+  "size": "108 MB",
+  "date": "2026-11-29",
+  "sha256": "15bce8844231048f15a5760c4f1c89d1d32e9796dcdcf081eba82b98bc5609ae",
+  "feedUrl": "https://github.com/tuanhoangfx/Desk-Console/releases/download/v3.1.312/latest.yml"
 }

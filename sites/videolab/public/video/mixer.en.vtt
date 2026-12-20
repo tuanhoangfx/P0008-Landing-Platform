@@ -1,0 +1,49 @@
+WEBVTT
+
+1
+00:00:00.350 --> 00:00:05.618
+Chapter two: Mixer — batch-combine Intro, Main, and Outro clips into dozens of unique videos.
+
+2
+00:00:06.690 --> 00:00:09.081
+Switch to Mixer and click New.
+
+3
+00:00:09.031 --> 00:00:13.712
+Add your Intro, Outro, and Main clips — organized cleanly into separate tabs.
+
+4
+00:00:22.957 --> 00:00:24.274
+Save the pool.
+
+5
+00:00:24.224 --> 00:00:28.859
+Video Lab immediately inspects each clip's duration, resolution, and codec format.
+
+6
+00:00:29.955 --> 00:00:38.737
+In the Setting rail, pick sequential or random mixing, how many Main clips per video, total output count, and parallel worker threads.
+
+7
+00:00:47.874 --> 00:00:49.309
+Click Start.
+
+8
+00:00:49.259 --> 00:00:53.894
+Videos render in parallel with real-time per-row progress right inside the Output table.
+
+9
+00:00:54.992 --> 00:00:56.074
+Done!
+
+10
+00:00:56.024 --> 00:00:58.795
+Every row is a finished video file.
+
+11
+00:00:58.795 --> 00:01:03.830
+Run logs stay in the History panel, while full FFmpeg diagnostics live in Console.
+
+12
+00:01:04.959 --> 00:01:10.993
+Click any row to inspect the exact source clips used, mix mode, and render time for that output.

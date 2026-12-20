@@ -7,7 +7,8 @@
     "body_vi": "Chạy bộ cài **P0009-Auto-Livestream-Setup.exe** trên Windows (đã kèm sẵn FFmpeg). Màn hình **Streams** hiển thị danh sách toàn bộ kênh phát cùng trạng thái trực tiếp (**RUNNING**, **SCHEDULED**, **IDLE**), thời lượng đã phát và bảng **History / Console** theo dõi log FFmpeg theo thời gian thực ở cột phải.",
     "title_en": "Multi-channel 24/7 livestream dashboard",
     "body_en": "Run **P0009-Auto-Livestream-Setup.exe** on Windows (FFmpeg is bundled inside). The **Streams** screen lists every broadcast channel with its live state (**RUNNING**, **SCHEDULED**, **IDLE**), elapsed uptime, and a real-time FFmpeg **History / Console** rail on the right.",
-    "shot": "shots/streams-overview.webp"
+    "shot": "shots/streams-overview.webp",
+    "highlight": { "x": 12.4, "y": 22.8, "w": 62.8, "h": 74.5 }
   },
   {
     "id": "stream-detail",
@@ -17,7 +18,8 @@
     "body_vi": "Chọn một kênh để cấu hình **Primary / Backup RTMP URL**, dán **Stream Key** (tự động che bảo mật trên giao diện), chọn nguồn phát từ **Google Drive** hoặc **Local Disk**, chế độ lặp (**Sequential / Random**) và khởi chạy ngay hoặc hẹn giờ tự động phát.",
     "title_en": "Configure masked RTMP keys, backup failover & schedules",
     "body_en": "Select a channel to set its **Primary / Backup RTMP URL**, paste a masked **Stream Key**, choose **Google Drive** or **Local Disk** media sources, pick **Sequential / Random** looping, and start immediately or schedule an automated broadcast.",
-    "shot": "shots/stream-detail.webp"
+    "shot": "shots/stream-detail.webp",
+    "highlight": { "x": 17.0, "y": 14.4, "w": 66.0, "h": 71.1 }
   },
   {
     "id": "library-overview",
@@ -27,7 +29,8 @@
     "body_vi": "Mở tab **Library** để thêm liên kết tệp hoặc cả thư mục Google Drive. Bấm **Probe Metadata** để FFmpeg kiểm tra độ phân giải (`1920x1080`, `4K`), thời lượng và dung lượng tệp trước khi đưa vào danh sách phát 24/7.",
     "title_en": "Manage Google Drive media & probe FFmpeg metadata",
     "body_en": "Open the **Library** tab to add individual Google Drive video links or scan entire Drive folders. Run **Probe Metadata** to verify resolution (`1920x1080`, `4K`), duration, and file size with FFmpeg before queuing 24/7.",
-    "shot": "shots/library-overview.webp"
+    "shot": "shots/library-overview.webp",
+    "highlight": { "x": 12.4, "y": 22.8, "w": 85.8, "h": 74.5 }
   },
   {
     "id": "system-overview",
@@ -37,6 +40,7 @@
     "body_vi": "Tab **System** xác nhận trạng thái nhân `ffmpeg.exe` đi kèm bộ cài, hiển thị nhật ký phát hành (**Release Notes**) và hỗ trợ tự động cập nhật phiên bản mới 1 chạm ngay trên thanh Header.",
     "title_en": "Verify bundled FFmpeg engine & 1-Click Auto-Update",
     "body_en": "The **System** tab verifies the bundled `ffmpeg.exe` binary, displays **Release Notes**, and supports 1-click in-app updates right from the Header bar.",
-    "shot": "shots/system-overview.webp"
+    "shot": "shots/system-overview.webp",
+    "highlight": { "x": 21.0, "y": 6.0, "w": 76.1, "h": 91.0 }
   }
 ]

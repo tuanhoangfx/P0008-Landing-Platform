@@ -1,0 +1,35 @@
+1
+00:00:00,220 --> 00:00:11,191
+Chào bạn! Đây là Auto Livestream 24/7 — công cụ phát trực tiếp YouTube đa kênh liên tục ngay trên máy tính Windows, tích hợp sẵn nhân FFmpeg và kết nối trực tiếp với Google Drive hoặc ổ cứng cục bộ.
+
+2
+00:00:11,961 --> 00:00:16,532
+Chương một: Quản lý đa luồng phát trực tiếp 24/7 và cấu hình khóa RTMP bảo mật.
+
+3
+00:00:17,311 --> 00:00:26,924
+Màn hình Streams hiển thị toàn bộ danh sách kênh đang phát trực tiếp, kênh hẹn giờ hoặc đang chờ, kèm thời lượng phát liên tục và bảng nhật ký Console theo dõi tốc độ khung hình theo thời gian thực ở cột bên phải.
+
+4
+00:00:27,711 --> 00:00:38,604
+Bấm vào kênh phát để thiết lập máy chủ RTMP chính và dự phòng, dán khóa luồng được tự động che bảo mật, chọn danh sách phát từ Google Drive hoặc ổ đĩa cục bộ, chế độ lặp tuần tự hay ngẫu nhiên và hẹn giờ tự động lên sóng.
+
+5
+00:00:39,380 --> 00:00:44,422
+Chương hai: Quản lý kho video Google Drive và tự động quét thông số kỹ thuật bằng FFmpeg.
+
+6
+00:00:45,192 --> 00:00:56,216
+Sang tab Library để thêm liên kết tệp hoặc thư mục Google Drive. Chỉ cần bấm Probe Metadata, FFmpeg sẽ tự động kiểm tra độ phân giải Full HD hay 4K, thời lượng và dung lượng trước khi đưa vào phát lặp.
+
+7
+00:00:56,997 --> 00:01:02,221
+Chương ba: Kiểm tra nhân FFmpeg đóng gói sẵn và tự động cập nhật phiên bản mới một chạm.
+
+8
+00:01:03,000 --> 00:01:12,221
+Cuối cùng, tab System xác nhận trạng thái nhân FFmpeg đã đóng gói sẵn bên trong bộ cài, xem nhật ký phiên bản và cập nhật ứng dụng một chạm ngay trên thanh tiêu đề.
+
+9
+00:01:13,005 --> 00:01:19,745
+Tất cả đã sẵn sàng! Truy cập livestream.infi28.com/intro để tải bộ cài Windows mới nhất và phát trực tiếp 24/7 ngay hôm nay.

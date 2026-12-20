@@ -1,0 +1,29 @@
+WEBVTT
+
+1
+00:00:00.350 --> 00:00:05.264
+Chapter three: Encode — normalize any batch of clips to a single social-ready standard.
+
+2
+00:00:06.317 --> 00:00:10.264
+In Encode, click New and select the clips you want to standardize.
+
+3
+00:00:14.518 --> 00:00:21.826
+In the Setting rail, choose a target profile — such as vertical 9:16 — parallel worker count, and output folder.
+
+4
+00:00:24.226 --> 00:00:25.661
+Click Start.
+
+5
+00:00:25.611 --> 00:00:31.083
+When a dedicated GPU is available, Video Lab automatically accelerates encoding on hardware.
+
+6
+00:00:32.184 --> 00:00:37.759
+Once finished, Video Lab summarizes the batch and lets you open the output folder or stay on Encode.
+
+7
+00:00:49.297 --> 00:00:53.987
+Every clip now shares identical frame rate, resolution, and audio specs — zero freezes when splicing.

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * ldp.infi.io.vn build (registry key P0008 in Tool/scripts/lib/lenovo-spa-products.mjs).
+ * ldp.infi28.com build (registry key P0008 in Tool/scripts/lib/lenovo-spa-products.mjs).
  *
  *   1. engine/catalog.mjs   → dist/preview/** (each section rendered alone by the engine), dist/catalog.json, dist/404.html
  *   2. prebuild metadata    → public/release-notes.json + public/tool.manifest.json (version chip / deploy probe)

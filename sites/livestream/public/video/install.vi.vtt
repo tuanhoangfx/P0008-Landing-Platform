@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.220 --> 00:00:04.791
+Chương một: Quản lý đa luồng phát trực tiếp 24/7 và cấu hình khóa RTMP bảo mật.
+
+2
+00:00:05.570 --> 00:00:15.183
+Màn hình Streams hiển thị toàn bộ danh sách kênh đang phát trực tiếp, kênh hẹn giờ hoặc đang chờ, kèm thời lượng phát liên tục và bảng nhật ký Console theo dõi tốc độ khung hình theo thời gian thực ở cột bên phải.
+
+3
+00:00:15.970 --> 00:00:26.863
+Bấm vào kênh phát để thiết lập máy chủ RTMP chính và dự phòng, dán khóa luồng được tự động che bảo mật, chọn danh sách phát từ Google Drive hoặc ổ đĩa cục bộ, chế độ lặp tuần tự hay ngẫu nhiên và hẹn giờ tự động lên sóng.

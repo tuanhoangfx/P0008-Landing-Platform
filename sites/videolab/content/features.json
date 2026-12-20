@@ -1,5 +1,14 @@
 [
   {
+    "id": "google-flow-muse-pool",
+    "icon": "bolt",
+    "title_vi": "Google Flow & Muse AI Multi-Account Pool",
+    "body_vi": "Tự động điều phối đa tài khoản **Google Flow (Veo 3.1 Lite/Fast/Quality, Omni 1.2, Nano Banana)** và **Muse AI Video (0 Flow cr)** chạy ngầm headless CDP: tự gắn ảnh nhân vật/bối cảnh qua tag `@host`, `@studio_set`, nối cảnh **+ Chain Next** từ frame cuối, tự động xoay vòng tài khoản theo Top Credits và đồng bộ trực tiếp với **P0020 Data Box**.",
+    "title_en": "Google Flow & Muse AI Multi-Account Pool",
+    "body_en": "Orchestrate multi-account **Google Flow (Veo 3.1 Lite/Fast/Quality, Omni 1.2, Nano Banana)** and **Muse AI Video (0 Flow cr)** over headless CDP: bind reusable character/location reference images via `@host` & `@studio_set`, chain sequential shots with **+ Chain Next**, auto-route by Top Credits and sync with **P0020 Data Box**.",
+    "source": "src/features/flow/FlowScreen.tsx · worker/pipeline/flow_cdp.py · muse_cdp.py"
+  },
+  {
     "id": "loop-fx-pingpong",
     "icon": "film",
     "title_vi": "Studio Loop FX & Ping-Pong suốt 20 phút",

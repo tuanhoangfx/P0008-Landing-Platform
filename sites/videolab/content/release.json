@@ -1,8 +1,8 @@
 {
-  "tag": "v6.1.173",
-  "url": "https://github.com/tuanhoangfx/Video-Lab-Releases/releases/download/v6.1.173/Video-Lab-Setup-6.1.173.exe",
+  "tag": "v6.1.337",
+  "url": "https://github.com/tuanhoangfx/Video-Lab-Releases/releases/download/v6.1.337/Video-Flow-Setup-6.1.337.exe",
   "size": "248 MB",
-  "date": "2026-11-10",
-  "sha256": "4ba86d4afc0e1bbde84e3c5456e3fae0f02f6e22802cf09ad5c37f2b651a227d",
-  "feedUrl": "https://github.com/tuanhoangfx/Video-Lab-Releases/releases/download/v6.1.173/latest.yml"
+  "date": "2026-11-26",
+  "sha256": "30731acfda991ac530e669e4e8b083b6029861bfe32992d3be87264d15e1d8e7",
+  "feedUrl": "https://github.com/tuanhoangfx/Video-Lab-Releases/releases/download/v6.1.337/latest.yml"
 }

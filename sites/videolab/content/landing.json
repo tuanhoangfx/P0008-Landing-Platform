@@ -10,27 +10,27 @@
   ],
   "vi": {
     "meta": {
-      "title": "Video Lab — Studio dựng cảnh Loop FX, AI Reup, Smart Cut, Mixer & Encode hàng loạt trên Windows",
-      "description": "Video Lab hợp nhất Studio dựng cảnh có 322 giọng đọc AI & Loop FX, tải đa nền tảng & AI Video Reup, Smart Cut 1→N, Mixer ghép Intro–Main–Outro hàng loạt và Encode chuẩn hoá GPU vào một ứng dụng Windows.",
-      "ogTitle": "Video Lab — Trọn dây chuyền sản xuất video tự động trên Windows",
-      "ogDescription": "Studio dựng cảnh Loop FX, AI Reup, Smart Cut 1→N, Mixer ghép hàng loạt, Encode chuẩn hoá GPU — chạy ngay trên máy bạn."
+      "title": "Video Flow — Google Flow & Muse AI Pool, Studio dựng cảnh Loop FX, AI Reup, Smart Cut, Mixer & Encode hàng loạt",
+      "description": "Video Flow hợp nhất Google Flow & Muse AI Multi-Account Pool, Studio dựng cảnh có 322 giọng đọc AI & Loop FX, tải đa nền tảng & AI Video Reup, Smart Cut 1→N, Mixer ghép Intro–Main–Outro hàng loạt và Encode chuẩn hoá GPU.",
+      "ogTitle": "Video Flow — Trọn dây chuyền sản xuất video AI tự động trên Windows",
+      "ogDescription": "Google Flow & Muse AI Pool, Studio dựng cảnh Loop FX, AI Reup, Smart Cut 1→N, Mixer ghép hàng loạt, Encode chuẩn hoá GPU — chạy ngay trên máy bạn."
     },
     "hero": {
-      "pill": "Windows · Studio · AI Reup · Smart Cut · Mixer · Encode",
+      "pill": "Windows · Google Flow & Muse AI · Studio · AI Reup · Smart Cut · Mixer · Encode",
       "title": "Một bảng điều khiển cho trọn",
-      "titleEm": "dây chuyền sản xuất video",
-      "lead": "Dựng cảnh từ hàng nghìn ảnh với hiệu ứng lặp Loop FX, tải & lồng tiếng lại video bằng AI Reup, tách clip thông minh 1→N, ghép Intro – Main – Outro hàng loạt và chuẩn hoá bằng GPU.",
-      "primary": "Tải Video Lab (.exe)",
+      "titleEm": "dây chuyền sản xuất video AI",
+      "lead": "Điều phối đa tài khoản Google Flow (Veo 3.1 / Omni / Nano Banana) & Muse AI, dựng cảnh từ hàng nghìn ảnh với Loop FX, lồng tiếng lại bằng AI Reup, tách clip 1→N, ghép Intro – Main – Outro hàng loạt và chuẩn hoá GPU.",
+      "primary": "Tải Video Flow (.exe)",
       "secondary": "Xem hướng dẫn",
       "stepsSuffix": "bước"
     },
     "stats": [
       { "count": 322, "label": "giọng đọc AI + Loop FX Ping-Pong" },
-      { "text": "AI Reup & Cut", "label": "Whisper STT · dịch · tách cảnh 1→N" },
+      { "text": "Flow & Muse AI", "label": "Veo 3.1 · Muse 0cr · Cast @tag · + Chain" },
       { "prefix": "1–", "count": 8, "label": "luồng FFmpeg & GPU song song" },
       { "count": 100, "suffix": "%", "label": "xử lý trực tiếp trên ổ đĩa" }
     ],
-    "pipelineHead": { "eyebrow": "Cách hoạt động", "title": "Năm công cụ chuyên biệt.", "titleEm": "Một luồng liền mạch.", "lead": "Từ dựng cảnh Studio, tải & lồng tiếng AI Reup, cắt tách Smart Cut đến ghép hàng loạt Mixer và chuẩn hoá Encode — mỗi bước chuyển kết quả sang bước kế tiếp chỉ với 1 cú nhấp chuột." },
+    "pipelineHead": { "eyebrow": "Cách hoạt động", "title": "Trọn bộ công cụ chuyên biệt.", "titleEm": "Một luồng liền mạch.", "lead": "Từ tạo cảnh AI trên Google Flow & Muse, dựng cảnh Studio, tải & lồng tiếng AI Reup, cắt tách Smart Cut đến ghép hàng loạt Mixer và chuẩn hoá Encode — mỗi bước chuyển kết quả sang bước kế tiếp chỉ với 1 cú nhấp chuột." },
     "pipelineNodes": [
       { "body": "Ảnh (.jpg/.png/.webp) + kịch bản + 322 giọng đọc + chế độ lặp chuyển cảnh Loop FX (Ping-Pong motion suốt cảnh dài 20 phút).", "out": "Gửi sang Mixer →" },
       { "body": "Tải video TikTok/Douyin/YouTube/FB và chạy AI Video Reup: Faster-Whisper STT nhận diện lời thoại, dịch thuật, lồng tiếng AI và burn phụ đề.", "out": "Chuyển sang Cut / Mixer →" },
@@ -38,20 +38,20 @@
       { "body": "Ghép Intro, Main, Outro theo thứ tự hoặc ngẫu nhiên, chạy 1–8 luồng song song bằng Stream Copy hoặc Unified Mix.", "out": "Kiểm tra cấu hình giải mã →" },
       { "body": "Đưa mọi clip về một profile tải lên (9:16, 16:9, 1:1, 4K) kèm Lab Pin để ghép không bao giờ đứng hình.", "out": "MP4 sẵn sàng đăng ✓" }
     ],
-    "featuresHead": { "eyebrow": "Tính năng", "title": "Tốc độ phần cứng,", "titleEm": "tự động hoá trọn gói.", "lead": "Mọi công đoạn dựng cảnh, Reup AI, cắt tách và ghép video hàng loạt được tối ưu sẵn trong Video Lab." },
+    "featuresHead": { "eyebrow": "Tính năng", "title": "Tốc độ phần cứng,", "titleEm": "tự động hoá trọn gói.", "lead": "Mọi công đoạn tạo cảnh Google Flow & Muse AI, dựng cảnh Studio, Reup AI, cắt tách và ghép video hàng loạt được tối ưu sẵn trong Video Flow." },
     "guideHead": { "eyebrow": "Hướng dẫn nhanh", "title": "Từ cài đặt đến", "titleEm": "lô video hoàn chỉnh.", "lead": "Cuộn xuống để đi qua từng màn hình — ảnh chụp thực tế từ ứng dụng.", "more": "Xem đủ {n} bước hướng dẫn →" },
     "videoHead": { "eyebrow": "Video hướng dẫn", "title": "Xem một lượt,", "titleEm": "làm theo ngay.", "lead": "Có phụ đề tiếng Việt và chia chương — bấm vào thanh thời gian để nhảy tới phần bạn cần." },
     "faqHead": { "eyebrow": "Hỏi đáp", "title": "Câu hỏi thường gặp" },
-    "cta": { "title": "Sẵn sàng cài đặt Video Lab?", "body": "Bộ cài Windows 64-bit, đã kèm sẵn FFmpeg và Worker xử lý video. Hỗ trợ tự động cập nhật 1 chạm ngay trên thanh Header.", "primary": "Tải Video Lab", "secondary": "Hướng dẫn cài đặt" },
+    "cta": { "title": "Sẵn sàng cài đặt Video Flow?", "body": "Bộ cài Windows 64-bit, đã kèm sẵn FFmpeg và Worker xử lý video. Hỗ trợ tự động cập nhật 1 chạm ngay trên thanh Header.", "primary": "Tải Video Flow", "secondary": "Hướng dẫn cài đặt" },
     "guidePage": {
-      "title": "Hướng dẫn sử dụng Video Lab (Studio, AI Reup, Cut, Mixer, Encode) — từng bước, có ảnh thật",
-      "description": "Hướng dẫn Video Lab từng bước: cài đặt, dựng cảnh Loop FX trong Studio, tải & lồng tiếng AI Reup, cắt tách Smart Cut, ghép hàng loạt trong Mixer và chuẩn hoá bằng Encode.",
-      "ogTitle": "Hướng dẫn sử dụng Video Lab",
+      "title": "Hướng dẫn sử dụng Video Flow (Flow, Studio, AI Reup, Cut, Mixer, Encode) — từng bước, có ảnh thật",
+      "description": "Hướng dẫn Video Flow từng bước: cài đặt, tạo video Google Flow & Muse AI, dựng cảnh Loop FX trong Studio, tải & lồng tiếng AI Reup, cắt tách Smart Cut, ghép hàng loạt trong Mixer và chuẩn hoá bằng Encode.",
+      "ogTitle": "Hướng dẫn sử dụng Video Flow",
       "eyebrow": "Hướng dẫn",
       "stepsSuffix": "bước",
-      "h1": "Làm chủ Video Lab",
+      "h1": "Làm chủ Video Flow",
       "h1Em": "trong mười phút.",
-      "lead": "Bảy chương ngắn theo đúng thứ tự công việc: cài đặt, Studio dựng cảnh, AI Reup, Smart Cut, Mixer ghép hàng loạt, Encode chuẩn hoá và System.",
+      "lead": "Các chương ngắn theo đúng thứ tự công việc: cài đặt, Flow, Studio dựng cảnh, AI Reup, Smart Cut, Mixer ghép hàng loạt, Encode chuẩn hoá và System.",
       "videoEyebrow": "Video đầy đủ",
       "videoTitle": "Xem toàn bộ trong vài phút",
       "videoLead": "",
@@ -60,21 +60,21 @@
       "stepsTitleEm": "một trang."
     },
     "downloadPage": {
-      "title": "Tải Video Lab (Studio · AI Reup · Cut · Mixer · Encode) cho Windows",
-      "description": "Tải bộ cài Video Lab mới nhất cho Windows 10/11 64-bit. Đã kèm FFmpeg, tăng tốc GPU và tự động cập nhật 1 chạm.",
-      "h1": "Tải Video Lab",
+      "title": "Tải Video Flow (Google Flow · Muse AI · Studio · AI Reup · Cut · Mixer · Encode) cho Windows",
+      "description": "Tải bộ cài Video Flow mới nhất cho Windows 10/11 64-bit. Đã kèm FFmpeg, tăng tốc GPU và tự động cập nhật 1 chạm.",
+      "h1": "Tải Video Flow",
       "latest": "Bản mới nhất",
       "primary": "Tải bộ cài (.exe)",
       "all": "Tất cả phiên bản",
       "note": "Bấm nút để tải. File được tải trực tiếp từ GitHub Releases và hỗ trợ tự động cập nhật ngay trong ứng dụng.",
       "install": [
         { "title": "Chạy file `Video-Lab-Setup-….exe`", "body": "Nếu Windows SmartScreen hiện cảnh báo, bấm *More info → Run anyway*." },
-        { "title": "Làm theo trình cài đặt", "body": "Chọn thư mục cài (mặc định là được) rồi bấm Install. Bộ cài tự tạo biểu tượng trên Desktop và Start Menu." },
-        { "title": "Mở Video Lab", "body": "Khởi động ứng dụng: thanh bên trái có đủ **Studio**, **Reup**, **Cut**, **Mixer**, **Encode** và **System** sẵn sàng làm việc." }
+        { "title": "Làm theo trình cài đặt", "body": "Chọn thư mục cài (mặc định là được) rồi bấm Install. Bộ cài tự tạo biểu tượng Video Flow trên Desktop và Start Menu." },
+        { "title": "Mở Video Flow", "body": "Khởi động ứng dụng: thanh bên trái có đủ **Flow**, **Studio**, **Thumbnail**, **Reup**, **Cut**, **Mixer**, **Encode** và **System** sẵn sàng làm việc." }
       ],
       "reqs": [
         { "label": "Hệ điều hành", "value": "Windows 10 / 11 · 64-bit" },
-        { "label": "Đi kèm", "value": "FFmpeg · Worker AI Reup · Studio Loop FX" },
+        { "label": "Đi kèm", "value": "FFmpeg · Flow/Muse CDP · AI Reup · Studio Loop FX" },
         { "label": "Tăng tốc GPU", "value": "NVIDIA NVENC · Intel QSV · AMD AMF" },
         { "label": "Cập nhật", "value": "1-Click Auto-Update trên thanh Header" }
       ],
@@ -84,27 +84,27 @@
   },
   "en": {
     "meta": {
-      "title": "Video Lab — Studio Loop FX, AI Reup, Smart Cut, Batch Mixer & GPU Encode for Windows",
-      "description": "Video Lab unifies a narrated scene Studio with 322 AI voices & Loop FX, multi-platform Downloader & AI Video Reup, Smart Cut 1→N, batch Intro–Main–Outro Mixer and GPU Encode in one Windows desktop app.",
-      "ogTitle": "Video Lab — Complete automated video production pipeline on Windows",
-      "ogDescription": "Studio with Loop FX, AI Reup, Smart Cut 1→N, batch Mixer and GPU Encode — right on your own machine."
+      "title": "Video Flow — Google Flow & Muse AI Pool, Studio Loop FX, AI Reup, Smart Cut, Batch Mixer & GPU Encode for Windows",
+      "description": "Video Flow unifies Google Flow & Muse AI multi-account automation, a narrated scene Studio with 322 AI voices & Loop FX, multi-platform Downloader & AI Video Reup, Smart Cut 1→N, batch Intro–Main–Outro Mixer and GPU Encode.",
+      "ogTitle": "Video Flow — Complete automated AI video production pipeline on Windows",
+      "ogDescription": "Google Flow & Muse AI Pool, Studio with Loop FX, AI Reup, Smart Cut 1→N, batch Mixer and GPU Encode — right on your own machine."
     },
     "hero": {
-      "pill": "Windows · Studio · AI Reup · Smart Cut · Mixer · Encode",
+      "pill": "Windows · Google Flow & Muse AI · Studio · AI Reup · Smart Cut · Mixer · Encode",
       "title": "One desktop console for your",
-      "titleEm": "entire video pipeline",
-      "lead": "Build scenes from 1,000+ images with continuous Loop FX transitions, download & dub videos with AI Reup, split clips 1→N with Smart Cut, batch-join Intro – Main – Outro and normalise with your GPU.",
-      "primary": "Download Video Lab (.exe)",
+      "titleEm": "entire AI video pipeline",
+      "lead": "Orchestrate multi-account Google Flow (Veo 3.1 / Omni / Nano Banana) & Muse AI, build scenes from 1,000+ images with Loop FX transitions, dub videos with AI Reup, split clips 1→N, batch-join Intro – Main – Outro and normalise on GPU.",
+      "primary": "Download Video Flow (.exe)",
       "secondary": "Read the guide",
       "stepsSuffix": "steps"
     },
     "stats": [
       { "count": 322, "label": "AI voices + Ping-Pong Loop FX" },
-      { "text": "AI Reup & Cut", "label": "Whisper STT · translate · 1→N split" },
+      { "text": "Flow & Muse AI", "label": "Veo 3.1 · Muse 0cr · Cast @tag · + Chain" },
       { "prefix": "1–", "count": 8, "label": "parallel FFmpeg & GPU workers" },
       { "count": 100, "suffix": "%", "label": "local disk processing" }
     ],
-    "pipelineHead": { "eyebrow": "How it works", "title": "Five focused tools.", "titleEm": "One seamless flow.", "lead": "From Studio scene building, AI Reup dubbing and Smart Cut splitting to batch Mixer joining and Encode normalisation — every screen hands its output to the next in one click." },
+    "pipelineHead": { "eyebrow": "How it works", "title": "Focused production tools.", "titleEm": "One seamless flow.", "lead": "From Google Flow & Muse AI generation, Studio scene building, AI Reup dubbing and Smart Cut splitting to batch Mixer joining and Encode normalisation — every screen hands its output to the next in one click." },
     "pipelineNodes": [
       { "body": "Images (.jpg/.png/.webp) + script + 322 AI voices + continuous Loop FX transitions (Ping-Pong motion across 20-minute scenes).", "out": "Send to Mixer →" },
       { "body": "Download TikTok/Douyin/YouTube/FB videos and run AI Video Reup: Faster-Whisper STT transcription, translation, AI voiceover and subtitle burn-in.", "out": "Send to Cut / Mixer →" },
@@ -112,20 +112,20 @@
       { "body": "Join Intro, Main and Outro in order or at random across 1–8 parallel workers via Stream Copy or Unified Mix.", "out": "Pre-checks decoder profiles →" },
       { "body": "Bring every clip to one upload profile (9:16, 16:9, 1:1, 4K) with Lab Pin reuse so joined videos never freeze.", "out": "MP4 ready to post ✓" }
     ],
-    "featuresHead": { "eyebrow": "Features", "title": "Hardware speed,", "titleEm": "end-to-end automation.", "lead": "Everything you need for scene composition, AI video localization, smart splitting and batch mixing in one console." },
+    "featuresHead": { "eyebrow": "Features", "title": "Hardware speed,", "titleEm": "end-to-end automation.", "lead": "Everything you need for Google Flow & Muse AI generation, scene composition, AI video localization, smart splitting and batch mixing in one console." },
     "guideHead": { "eyebrow": "Quick guide", "title": "From install to", "titleEm": "your first batch of videos.", "lead": "Scroll to walk through each screen — every screenshot comes from the app itself.", "more": "See all {n} steps →" },
     "videoHead": { "eyebrow": "Video tutorial", "title": "Watch once,", "titleEm": "follow along.", "lead": "Narrated in Vietnamese with chapters — click the timeline to jump to the part you need." },
     "faqHead": { "eyebrow": "FAQ", "title": "Frequently asked questions" },
-    "cta": { "title": "Ready to install Video Lab?", "body": "Windows 64-bit installer with FFmpeg and video worker included. Supports 1-click auto-updates right from the Header.", "primary": "Download Video Lab", "secondary": "Install guide" },
+    "cta": { "title": "Ready to install Video Flow?", "body": "Windows 64-bit installer with FFmpeg and video worker included. Supports 1-click auto-updates right from the Header.", "primary": "Download Video Flow", "secondary": "Install guide" },
     "guidePage": {
-      "title": "Video Lab guide (Studio, AI Reup, Cut, Mixer, Encode) — step by step, with real screenshots",
-      "description": "Step-by-step Video Lab guide: install, build Loop FX scenes in Studio, download & dub with AI Reup, split with Smart Cut, batch-join in Mixer and normalise with Encode.",
-      "ogTitle": "Video Lab guide",
+      "title": "Video Flow guide (Flow, Studio, AI Reup, Cut, Mixer, Encode) — step by step, with real screenshots",
+      "description": "Step-by-step Video Flow guide: install, generate with Google Flow & Muse AI, build Loop FX scenes in Studio, download & dub with AI Reup, split with Smart Cut, batch-join in Mixer and normalise with Encode.",
+      "ogTitle": "Video Flow guide",
       "eyebrow": "Guide",
       "stepsSuffix": "steps",
-      "h1": "Learn Video Lab",
+      "h1": "Learn Video Flow",
       "h1Em": "in ten minutes.",
-      "lead": "Seven short chapters in the order you'll use them: install, Studio, AI Reup, Smart Cut, Mixer, Encode and System.",
+      "lead": "Short chapters in the order you'll use them: install, Flow, Studio, AI Reup, Smart Cut, Mixer, Encode and System.",
       "videoEyebrow": "Full video",
       "videoTitle": "The whole tour in a few minutes",
       "videoLead": "Narrated in Vietnamese, with chapters.",
@@ -134,21 +134,21 @@
       "stepsTitleEm": "on one page."
     },
     "downloadPage": {
-      "title": "Download Video Lab (Studio · AI Reup · Cut · Mixer · Encode) for Windows",
-      "description": "Get the latest Video Lab installer for Windows 10/11 64-bit. FFmpeg included, GPU-accelerated, with 1-click auto-updates.",
-      "h1": "Download Video Lab",
+      "title": "Download Video Flow (Google Flow · Muse AI · Studio · AI Reup · Cut · Mixer · Encode) for Windows",
+      "description": "Get the latest Video Flow installer for Windows 10/11 64-bit. FFmpeg included, GPU-accelerated, with 1-click auto-updates.",
+      "h1": "Download Video Flow",
       "latest": "Latest release",
       "primary": "Download installer (.exe)",
       "all": "All versions",
       "note": "The file downloads straight from GitHub Releases and supports 1-click in-app auto-updates.",
       "install": [
         { "title": "Run `Video-Lab-Setup-….exe`", "body": "If Windows SmartScreen warns you, click *More info → Run anyway*." },
-        { "title": "Follow the installer", "body": "Pick a folder (the default is fine) and click Install. Desktop and Start Menu shortcuts are created automatically." },
-        { "title": "Open Video Lab", "body": "Launch the app: the left sidebar holds **Studio**, **Reup**, **Cut**, **Mixer**, **Encode** and **System** ready to go." }
+        { "title": "Follow the installer", "body": "Pick a folder (the default is fine) and click Install. Video Flow Desktop and Start Menu shortcuts are created automatically." },
+        { "title": "Open Video Flow", "body": "Launch the app: the left sidebar holds **Flow**, **Studio**, **Thumbnail**, **Reup**, **Cut**, **Mixer**, **Encode** and **System** ready to go." }
       ],
       "reqs": [
         { "label": "System", "value": "Windows 10 / 11 · 64-bit" },
-        { "label": "Included", "value": "FFmpeg · AI Reup Worker · Studio Loop FX" },
+        { "label": "Included", "value": "FFmpeg · Flow/Muse CDP · AI Reup · Studio Loop FX" },
         { "label": "GPU acceleration", "value": "NVIDIA NVENC · Intel QSV · AMD AMF" },
         { "label": "Updates", "value": "1-Click Header Auto-Update" }
       ],

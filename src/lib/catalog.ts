@@ -47,6 +47,13 @@ export type CatalogSite = {
   chapters: number;
   features: number;
   faq: number;
+  hasTutorialVideo?: boolean;
+  videoDurationSec?: number | null;
+  langsVtt?: string[];
+  hasChaptersVtt?: boolean;
+  hasVideoPoster?: boolean;
+  chapterVideos?: number;
+  videoUrl?: string | null;
   lead: string;
   ogImage: string;
   devPort: number | null;

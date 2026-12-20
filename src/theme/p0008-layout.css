@@ -1,13 +1,13 @@
 /*
  * P0008 Landing Platform admin — tab layout override (skill p00xx-clone-hub-shell § "{tool}-layout.css").
- * Shell gutter = P0002/P0024 split family (frame 0.75rem, header bleed 1.5rem). Split grid/pane/rail classes
+ * Shell gutter = 1.5rem P0010 / hub-ui SSOT (frame & header bleed aligned to --app-tab-header-px). Split grid/pane/rail classes
  * come from hub-ui `hub-profile-split-layout.css`; this file only extends its flex chain to P0008 screen ids.
  */
 
 /* ---------------------------------------------------------------- shell gutter */
 .ldp-hub-app {
   --ldp-chrome-bleed: var(--app-tab-header-px, 1.5rem);
-  --ldp-frame-gutter: 0.75rem;
+  --ldp-frame-gutter: var(--app-tab-header-px, 1.5rem);
 }
 
 .ldp-hub-app .app-tab-header {
