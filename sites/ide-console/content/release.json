@@ -1,8 +1,8 @@
 {
-  "tag": "v1.0.281",
-  "url": "https://github.com/tuanhoangfx/IDE-Console/releases/download/v1.0.281/IDE-Console-Setup-1.0.281.exe",
+  "tag": "v1.0.283",
+  "url": "https://github.com/tuanhoangfx/IDE-Console/releases/download/v1.0.283/IDE-Console-Setup-1.0.283.exe",
   "size": "90 MB",
   "date": "2026-12-20",
-  "sha256": "49d76f0656a0296d1c6bff0af760abd625c502d1b7f13f9a39b54ff1bcc0bf6e",
-  "feedUrl": "https://github.com/tuanhoangfx/IDE-Console/releases/download/v1.0.281/latest.yml"
+  "sha256": "233b7baec3246a5282e561fa54b5fad6d92e70aaab3e63ddac07d1d618127e5f",
+  "feedUrl": "https://github.com/tuanhoangfx/IDE-Console/releases/download/v1.0.283/latest.yml"
 }
