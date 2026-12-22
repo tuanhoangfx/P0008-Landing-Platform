@@ -21,3 +21,6 @@ sites/*/public/video/*.jpg
 dist-desktop/
 release/
 *.tsbuildinfo
+
+# SSOT binary & build artifact guards
+dist-deploy-*.tgz
