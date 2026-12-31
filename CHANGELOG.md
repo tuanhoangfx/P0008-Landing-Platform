@@ -1,5 +1,149 @@
 # Changelog
 
+## 2026-12-31 - Adopt shared ESLint config and lint:src
+
+- Version: `2.1.48`
+- Timestamp: 2026-12-31 14:13 (UTC+7)
+- Type: Patch
+- Status: Verified
+
+### Changes
+
+- Add eslint.config.js using createHubEslintConfig and lint:src script for P0008 src hygiene.
+
+### Verification
+
+- pnpm --dir Tool/P0008-Landing-Platform run lint:src (0 errors) + tsc exit 0
+
+---
+## 2026-12-31 - Patch bump for completed agent task
+
+- Version: `2.1.47`
+- Timestamp: 2026-12-31 13:55 (UTC+7)
+- Type: Patch
+- Status: Draft
+
+### Changes
+
+- Automatic patch bump after completed P0008 task.
+
+### Verification
+
+- pending
+
+---
+## 2026-12-31 - Patch bump for completed agent task
+
+- Version: `2.1.46`
+- Timestamp: 2026-12-31 13:53 (UTC+7)
+- Type: Patch
+- Status: Draft
+
+### Changes
+
+- Automatic patch bump after completed P0008 task.
+
+### Verification
+
+- pending
+
+---
+## 2026-12-31 - Patch bump for completed agent task
+
+- Version: `2.1.45`
+- Timestamp: 2026-12-31 13:51 (UTC+7)
+- Type: Patch
+- Status: Draft
+
+### Changes
+
+- Automatic patch bump after completed P0008 task.
+
+### Verification
+
+- pending
+
+---
+## 2026-12-31 - Patch bump for completed agent task
+
+- Version: `2.1.44`
+- Timestamp: 2026-12-31 12:16 (UTC+7)
+- Type: Patch
+- Status: Draft
+
+### Changes
+
+- Automatic patch bump after completed P0008 task.
+
+### Verification
+
+- pending
+
+---
+## 2026-12-31 - Enforce SSOT HubBulkActionButton hint cards across landing screens
+
+- Version: `2.1.43`
+- Timestamp: 2026-12-31 12:15 (UTC+7)
+- Type: Patch
+- Status: Verified
+
+### Changes
+
+- Add rich SSOT hint cards to HubBulkActionButton controls in SectionsScreen, SitesScreen, and TemplatesScreen.
+
+### Verification
+
+- tsc --noEmit (0), hub-modal-chrome-gate (ok)
+
+---
+## 2026-12-31 - Patch bump for completed agent task
+
+- Version: `2.1.42`
+- Timestamp: 2026-12-31 12:13 (UTC+7)
+- Type: Patch
+- Status: Draft
+
+### Changes
+
+- Automatic patch bump after completed P0008 task.
+
+### Verification
+
+- pending
+
+---
+## 2026-12-31 - Patch bump for completed agent task
+
+- Version: `2.1.41`
+- Timestamp: 2026-12-31 12:10 (UTC+7)
+- Type: Patch
+- Status: Draft
+
+### Changes
+
+- Automatic patch bump after completed P0008 task.
+
+### Verification
+
+- pending
+
+---
+## 2026-12-31 - Patch bump for completed agent task
+
+- Version: `2.1.40`
+- Timestamp: 2026-12-31 12:05 (UTC+7)
+- Type: Patch
+- Status: Draft
+
+### Changes
+
+- Automatic patch bump after completed P0008 task.
+
+### Verification
+
+- pending
+
+---
 ## 2026-12-01 - Wire installHubChunkReloadGuard in SPA entrypoint
 
 - Version: `2.1.39`

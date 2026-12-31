@@ -256,6 +256,16 @@ function TemplateRail({
             icon={<span className="inline-flex text-[13px] leading-none" aria-hidden>↗️</span>}
             label="Open site"
             title={`Open ${firstSite.url}`}
+            hint={{
+              title: "Open Example Site",
+              titleGlyph: { emoji: "↗️" },
+              description: "Open the first live landing site using this template in a new tab.",
+              optionsLabel: "Template",
+              lines: [
+                { label: "ID", detail: row.id },
+                { label: "URL", detail: firstSite.url },
+              ],
+            }}
             tone="amber"
             variant="ghost"
             onClick={() => window.open(firstSite.url, "_blank", "noopener")}

@@ -189,6 +189,16 @@ function SectionRail({ row }: { row: CatalogSection | null }) {
           icon={<span className="inline-flex text-[13px] leading-none" aria-hidden>↗️</span>}
           label="Open preview"
           title={`Open ${row.previewUrl} in a new tab`}
+          hint={{
+            title: "Open Preview",
+            titleGlyph: { emoji: "↗️" },
+            description: "Open this section live preview route in a new browser tab.",
+            optionsLabel: "Section",
+            lines: [
+              { label: "Name", detail: row.name },
+              { label: "Route", detail: row.previewUrl },
+            ],
+          }}
           tone="emerald"
           variant="ghost"
           onClick={() => openPreview(row)}

@@ -5,7 +5,7 @@
   "name": "Landing Platform",
   "deployTarget": "lenovo-static",
   "release": {
-    "version": "2.1.39",
+    "version": "2.1.48",
     "readiness": [
       "build",
       "audit-sites",
@@ -22,5 +22,9 @@
     "app": "https://ldp.infi28.com",
     "prodProbe": "https://ldp.infi28.com/"
   },
-  "manifestUpdatedAt": "2026-12-01T09:59:47.372Z"
+  "manifestUpdatedAt": "2026-12-31T07:13:53.818Z",
+  "versions": {
+    "current": "2.1.48",
+    "latestPublished": "2.1.26"
+  }
 }

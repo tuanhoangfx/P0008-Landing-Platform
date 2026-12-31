@@ -274,6 +274,16 @@ function SiteRail({ row }: { row: CatalogSite | null }) {
           icon={<span className="inline-flex text-[13px] leading-none" aria-hidden>↗️</span>}
           label="Open site"
           title={`Open ${row.url}`}
+          hint={{
+            title: "Open Site",
+            titleGlyph: { emoji: "↗️" },
+            description: "Open the published landing page URL in a new browser tab.",
+            optionsLabel: "Site",
+            lines: [
+              { label: "Domain", detail: row.domain },
+              { label: "URL", detail: row.url },
+            ],
+          }}
           tone="amber"
           variant="ghost"
           onClick={() => openSite(row)}
